@@ -1,0 +1,12 @@
+{
+  "frames": 4290,
+  "bytes": 89997238,
+  "paired": 631,
+  "method": "Decode all frames, compare reversal pairs between 108.5s and 129.5s inclusive, outward time = 146s minus inward time. Crop 2080x1744 at (1440,156). Area downsample to 260x218 grayscale. Mean absolute error in 8-bit units.",
+  "alignedMean": 0.1839167422524987,
+  "alignedMax": 0.7348270995059986,
+  "offsetOneSecondMean": 5.836841354751618,
+  "unit": "8-bit luma",
+  "shiftRule": "move reference one second later, or earlier when at or beyond 37s",
+  "scope": "This is an image comparison. Signed data and selected full-resolution marks receive separate exact and pixel-level checks."
+}
