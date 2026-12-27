@@ -1,0 +1,14 @@
+{
+  "sha256": "422774d4c0f633b443fa5ec93e01126862fbf0ab597e38fa2c29751ec2c9f278",
+  "frames": 960,
+  "pts_unit": "1/12288",
+  "distinct_labels": 768,
+  "clock_checks": 840,
+  "stamp_distance_lower_bound": 873,
+  "clock_min_margin_pixels": 1983,
+  "clock_worst_error_pixels": 135,
+  "adjacent_controls_below_five": 809,
+  "avg_RGB_MAE": 2.2865302191840278,
+  "max_RGB_MAE": 2.6915670010288064,
+  "worst_frame": 729
+}

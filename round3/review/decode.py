@@ -82,7 +82,7 @@ def run(args):
     labels=[clock(a['j']) for a in rows]
     assert len(set(labels))==len(labels)
     ffbase=check_pts(movie,len(expected))
-    font=ImageFont.truetype(str(STAMP_FONT),94)
+    font=ImageFont.truetype(str(STAMP_FONT),94,layout_engine=ImageFont.Layout.BASIC)
     masks=[mask(v,font) for v in labels]
     pos=[i for i,a in enumerate(rows) if a['j']>0]
     bound=digit_separation([labels[i] for i in pos],[masks[i] for i in pos])

@@ -1,0 +1,10 @@
+{
+  "accepted": "06a1a099a9bd814a92987250f45203fe94add0f973f52b5a0f2a522c1fdaf1ab",
+  "vermilion": "422774d4c0f633b443fa5ec93e01126862fbf0ab597e38fa2c29751ec2c9f278",
+  "records_equal_except_rgba": 769,
+  "changed_headers": 769,
+  "matched_positive_thumbnails": 768,
+  "check": "all RGB bytes from row 16 at 192x108, before encoding, except the boundary",
+  "matched_bytes": 40697856,
+  "sha256": "df7eaa984ff0d01b9283287bcc4d9e0a81ccc35c4ad2e9b877e6f5463c9e54bb"
+}

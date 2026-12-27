@@ -19,7 +19,7 @@ def main():
     assert check_pts(movie,960)==expected['pts_unit']
     # Use the nominal schedule directly, independent of steps.jsonl.
     labels=[clock(j) for j in range(2,1537,2)]
-    font=ImageFont.truetype(str(STAMP_FONT),94)
+    font=ImageFont.truetype(str(STAMP_FONT),94,layout_engine=ImageFont.Layout.BASIC)
     masks=[mask(v,font) for v in labels]
     assert len(set(labels))==768
     bound=digit_separation(labels,masks)
