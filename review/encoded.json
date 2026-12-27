@@ -1,0 +1,120 @@
+{
+  "ok": true,
+  "movie": "ECHO.mp4",
+  "bytes": 221836974,
+  "sha256": "0fd14add15d220824cdf88f9a79090dc558bcc9267f140e876b8308f84b78a3a",
+  "decoder": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "width": 3840,
+  "height": 2160,
+  "scope": "Three native-size decoded frames. Geometry from the storyboard. Expected phases use popcount and (3,4), with a half-turn on slots 128 through 255 of the fault panel. Return ports test blank glyphs and direction only.",
+  "units": "Gaps in 8-bit gray levels. Angles compare the bright-pixel moment with the classified ray. Length error is the deviation of normalized tip brightness from zero or one.",
+  "limits": {
+    "minRayGap": 96,
+    "maxAngleErrorDegrees": 5,
+    "minStrokeGap": 48,
+    "maxLengthClassError": 0.25,
+    "minReturnRingGap": 70,
+    "maxBlankRay": 24
+  },
+  "train": {
+    "timeSeconds": 43,
+    "tested": 1024,
+    "signsCorrect": 1024,
+    "signedLengthsCorrect": 1024,
+    "minStrokeGap": {
+      "value": 93,
+      "slot": 209,
+      "sample": 3
+    },
+    "maxLengthClassError": {
+      "value": 0.021,
+      "slot": 195,
+      "sample": 3
+    },
+    "alternativeMismatches": {
+      "unsignedSamples": 512,
+      "repeatedSource": 736
+    },
+    "invalid": 0,
+    "examples": []
+  },
+  "needles": {
+    "timeSeconds": 103,
+    "tested": 512,
+    "cleanCorrect": 256,
+    "faultCorrect": 256,
+    "minRayGap": {
+      "value": 251.325,
+      "panel": "fault",
+      "slot": 229
+    },
+    "maxAngleErrorDegrees": {
+      "value": 0.328,
+      "panel": "clean",
+      "slot": 195
+    },
+    "alternativeMismatches": {
+      "duplicateCleanPanel": 128,
+      "discardHalfTurns": 256,
+      "constantPhase": 376
+    },
+    "invalid": 0,
+    "examples": []
+  },
+  "returns": {
+    "timeSeconds": 106,
+    "tested": 4,
+    "invalid": 0,
+    "ports": [
+      {
+        "panel": "clean",
+        "port": "source",
+        "expected": "source direction",
+        "measured": "source direction",
+        "innerRing": 3.017,
+        "outerRing": 174.361,
+        "peak": 252.2,
+        "rayGap": 250.933,
+        "angleErrorDegrees": 0.026
+      },
+      {
+        "panel": "clean",
+        "port": "root detail",
+        "expected": "blank",
+        "measured": "blank",
+        "innerRing": 137.778,
+        "outerRing": 0,
+        "peak": 0,
+        "rayGap": 0,
+        "angleErrorDegrees": null
+      },
+      {
+        "panel": "fault",
+        "port": "source",
+        "expected": "blank",
+        "measured": "blank",
+        "innerRing": 138.061,
+        "outerRing": 0,
+        "peak": 0,
+        "rayGap": 0,
+        "angleErrorDegrees": null
+      },
+      {
+        "panel": "fault",
+        "port": "root detail",
+        "expected": "source direction",
+        "measured": "source direction",
+        "innerRing": 3.167,
+        "outerRing": 174.111,
+        "peak": 251.533,
+        "rayGap": 250.133,
+        "angleErrorDegrees": 0.051
+      }
+    ]
+  },
+  "mutationRejections": {
+    "reversedStroke": 1,
+    "reversedNeedle": 1,
+    "duplicateFaultShafts": 128
+  }
+}

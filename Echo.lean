@@ -18,6 +18,7 @@ import Echo.FiniteTest
 import Echo.History
 import Echo.Kit
 import Echo.Link
+import Echo.OneGate
 import Echo.Optics
 import Echo.Oscillator
 import Echo.Projection
