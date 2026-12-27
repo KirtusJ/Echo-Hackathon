@@ -96,4 +96,5 @@ def main (args : List String) : IO Unit := do
     p1 := a
   IO.eprintln s!"checked {73*126150} ports, {nonzero} exact nonzero, {resolved} above 1e-12, {lost} tiny sign failures"
   IO.eprintln s!"peak error × 1e16 {worst*1e16} for port, {worstSum*1e16} for charge"
+  if lost != 0 then throw (IO.userError "tiny sign")
   if worst > 1.0e-12 || worstSum > 1.0e-12 then throw (IO.userError "tolerance")
