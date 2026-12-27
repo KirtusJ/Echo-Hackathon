@@ -129,7 +129,8 @@ def run(args):
     assert summary['clock_min_margin_pixels']>0 and summary['max_RGB_MAE']<5
     assert 2*summary['clock_worst_error_pixels']<bound
     if not bench:
-        (BASE/'review/decoded.json').write_text(json.dumps(summary,indent=2)+'\n')
+        out='vermilion.json' if metadata.get('edition')=='vermilion' else 'decoded.json'
+        (BASE/'review'/out).write_text(json.dumps(summary,indent=2)+'\n')
 
 
 if __name__=='__main__':

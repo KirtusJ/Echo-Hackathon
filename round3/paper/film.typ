@@ -1,0 +1,27 @@
+#let base="../../brand/vermilion/identity/"
+#let ink=rgb("#191817")
+#let red=rgb("#B8341F")
+#let paper=rgb("#F6F3EB")
+#let label(t)=text(font:"IBM Plex Mono",size:26pt,tracking:1.45pt,t)
+#set page(width:1920pt,height:1080pt,margin:0pt,fill:paper)
+#set text(font:"Inter",fill:ink,lang:"en")
+#place(top+left,dx:98pt,dy:72pt,image(base+"signature.svg",width:304pt))
+#place(top+right,dx:-98pt,dy:95pt,label("A FICTIONAL ONTOLOGY      /      III"))
+#place(top+left,dx:98pt,dy:173pt,line(length:1724pt,stroke:2pt+ink))
+#place(top+left,dx:96pt,dy:281pt,text(font:"Bodoni Moda",size:202pt,tracking:-8pt)[The first #emph[second]])
+#place(top+left,dx:102pt,dy:575pt,text(fill:red,label("BIG BANG      /      IDEAL RADIATION")))
+#place(top+left,dx:98pt,dy:752pt,line(length:1724pt,stroke:2pt+ink))
+#place(top+left,dx:98pt,dy:809pt,text(size:56pt,font:"Bodoni Moda",fill:red)[#emph[t] = 0 s])
+#place(top+left,dx:516pt,dy:821pt,block(width:1300pt)[
+  #set text(size:39pt,tracking:-.55pt)
+  #set par(leading:.62em)
+  Density diverges. The contrast tends to zero.\
+  The radiation equations apply only for positive time.
+])
+#place(bottom+right,dx:-99pt,dy:-47pt,label("00    /    01"))
+#pagebreak()
+#set page(width:1920pt,height:154pt,margin:0pt,fill:none)
+#place(top+left,dx:73pt,dy:55pt,image(base+"signature-white.svg",width:198pt))
+#place(top+left,dx:324pt,dy:67pt,text(font:"IBM Plex Mono",size:21pt,fill:white)[III   /   IDEAL RADIATION    ·    FALSE COLOUR])
+#place(top+right,dx:-318pt,dy:66pt,text(font:"Inter",size:24pt,fill:rgb("#ffdf76"))[\+  Overdense])
+#place(top+right,dx:-76pt,dy:66pt,text(font:"Inter",size:24pt,fill:rgb("#aadaff"))[−  Underdense])
