@@ -258,6 +258,83 @@
       "evidence": "15236e8a5b9cd8e0c7e8c88242560b7201ce15f8dafec4d49e8ee1de71e35f83",
       "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=31",
       "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "extension/conditional-table",
+      "statement": "d412a56b022137e3a58e48abd05ac612d965e96f9e65d0d393136a78ec57c665",
+      "evidence": "bda97a18151e7d2489b33d2c226444f3ca1d8d9b57e62ef7eac006b6e704ec00",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=8",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "extension/cosine-step",
+      "statement": "b54de6da94e8ee68995e6ffbe14bd75ecdc462e96779433714017daee97da123",
+      "evidence": "8129c9c14c5448a2a365d51ac2013a01d487637c9f9554d6630bf2e33ee51fca",
+      "verdict": "PROVED  domain=Integers scale=1 summands=0 used_mask=0x00 strict_summand=false products=9",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "extension/false-exterior",
+      "statement": "db61436e3ccfa2205e95e0bf987e41dd4b6639dddd761c173f2862874718f18d",
+      "evidence": "e1d78a2baeeec78f1dddfc321e52eb2760c1c951c7397ea7ad94a6fa07a0fc48",
+      "verdict": "REFUTED  domain=Reals products=4",
+      "mutant": "REJECTED  Point"
+    },
+    {
+      "id": "extension/false-joint",
+      "statement": "fc4da3e2682ee702edfdcccba8c6082e57b3f3da735f897eb772667d40403dec",
+      "evidence": "318e83bb3903679cc92a984d96efcab0b9a13bf13024e3910f6c3713768361af",
+      "verdict": "REFUTED  domain=Reals products=0",
+      "mutant": "REJECTED  Counterexample"
+    },
+    {
+      "id": "extension/filter-gap",
+      "statement": "d27269829ea3dcca401b148428f5f8c29d52e90dceb40fb474e96f05ff98106c",
+      "evidence": "eaa0bde7cd67a0903baab601540e663d008ef82e2c64c68176b4939fc372e0b0",
+      "verdict": "PROVED  domain=Reals scale=1 summands=1 used_mask=0x01 strict_summand=false products=134",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "extension/filter-vector",
+      "statement": "e971bc3461f2727680f68d57ebac4a365c7d7ee0cfceb0147cf73c2e335ddbc3",
+      "evidence": "124f3911caf89f2a09503450f06d1ff9eb2f5e00d9df6f2b62c90aa04347ccec",
+      "verdict": "PROVED  domain=Reals scale=1 summands=1 used_mask=0x01 strict_summand=false products=20",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "extension/finite-positive",
+      "statement": "2179f2cfea3daecaefea8a48a4cc4e53f2f98fb6ceb53057b8ba0392512df468",
+      "evidence": "d2b72fb44721e34bb9fa03dde19c449ab3e8e304acbdac9d6e241796a4641a25",
+      "verdict": "PROVED  domain=Reals scale=1 summands=1 used_mask=0x01 strict_summand=true products=4",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "extension/oscillator-chart",
+      "statement": "a8812c4af3b6f4481ef173edbba9766f26f185923a98cbae414155a2981e7362",
+      "evidence": "7ffa4eec4afa384fd00a929e8e3bd04e2d78e647c20331b0c713f467ddc72c09",
+      "verdict": "PROVED  domain=Reals scale=1 summands=1 used_mask=0x01 strict_summand=false products=24",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "extension/oscillator",
+      "statement": "b66fc2ab34909cff03d97f84396a4fc77ac2cb4def07463dd063f51cbb8a2e04",
+      "evidence": "87b632e16e4e9a3fa828d51eece3b17f6ecfe41e06954d73edfc26425178b2ce",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=15",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "extension/stationary-volume",
+      "statement": "78448efbb2787cff5df7e506b22b8a49467a0a6fa263b9b9719f097df00b0fb1",
+      "evidence": "6a557ccefa4f7822a1ee924b30b06e7bf58e7c6b0e3a4c03e5d5ad0d43b37bb3",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=24",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "extension/superposition",
+      "statement": "634ee84d18e756d2bde717176bbf4d601cf132fd3d588976d490c94707d9751c",
+      "evidence": "e98e57e5c2804d19abee5503ff1185c8bc80629e171fc36808ec4b49dc2e6a00",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=15",
+      "mutant": "REJECTED  Syntax"
     }
   ],
   "limit": "INCONCLUSIVE  bounded search found no evidence"

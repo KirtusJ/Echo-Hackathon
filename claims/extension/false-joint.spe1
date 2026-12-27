@@ -1,0 +1,8 @@
+SPX1
+SPO1 R a b
+ge a
+ge b
+ge 1 a -
+ge 1 b -
+goal ge 1 a b + -
+at 1 1

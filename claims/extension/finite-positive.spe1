@@ -1,0 +1,7 @@
+SPE1
+SPO1 R r
+gt 7 r * 8 -
+goal gt 34 112 r * + 162 -
+at 2
+scale 1
+term 16 0

@@ -22,11 +22,11 @@ See `gapless_packed`, `gapless_binary`, `binary_gapless` and `schedule_iff`. The
 
 ## A pulse needs an envelope
 
-One frame consists of four scalar samples $(a,b,-a,-b)$. Whole-frame delays preserve the orientation of both quadratures. Every path can carry a different pair. Exactly one path contributes to each slot and the first two samples recover both components. After $4\cdot 2^n$ ticks the stream is silent. See `sample`, `recover` and `quiet`.
+One frame consists of four scalar samples $(a,b,-a,-b)$. Whole-frame delays preserve the orientation of both quadratures. For the readout test we allow a separately supplied pair at every path. Exactly one path contributes to each slot and the first two samples recover both components. After $4\cdot 2^n$ ticks the stream is silent. See `sample`, `recover` and `quiet`.
 
 A global trace satisfying $f(t+2)=-f(t)$ has $f(t+4q)=f(t)$ for every natural $q$. A nonzero finite train cannot satisfy that global law. The switched envelope is essential. In the unmodulated equal split, every occupied slot has the same pair. Reading that pair alone cannot distinguish histories. Timing, including a shared origin, supplies the addresses. See `period_alias`, `needs_envelope` and `equal_train`.
 
-The forward recurrence starts at one pulse. A balanced gate with a blank second input sends its first output immediately and its second through a delay line. After any subset of stages, the occupied slots are the subset sums of those stages. The two translated input blocks at the next stage are disjoint. Thus a shared delay can serve every active fork at that stage. The resulting signal agrees with the [History register](history.md) including silent slots. See `slots_step`, `unique_branch`, `first_pulse`, `branch_step`, `launch_train` and `train_matches`.
+The forward recurrence starts at one pulse. A balanced gate with a blank second input sends its first output immediately and its second through a delay line. After any subset of stages, the occupied slots are the subset sums of those stages. This slot set and its translate by the next delay are disjoint. Intermediate sets may be sparse. Thus a shared delay can serve every active fork at that stage. The resulting signal agrees with the [History register](history.md) including silent slots. See `slots_step`, `unique_branch`, `first_pulse`, `branch_step`, `launch_train` and `train_matches`.
 
 ## When may a reverse gate fire?
 
@@ -68,7 +68,7 @@ $$
 A(p(S))\le A(S)+L \qquad \text{for every }S.
 $$
 
-If this fails, change just the required future payload. The first requested output sample must change although the input up to that time is unchanged. Conversely, an indexed read of a stored sample implements each request whenever the inequality holds. See `routing_iff`.
+If this fails, change just the first component of the required future payload. The first requested output sample must change although the input up to that time is unchanged. Conversely, an indexed read of a stored sample implements each request whenever the inequality holds. See `routing_iff`.
 
 Flipping bit $i$ is an involution moving each word one Hamming step. It costs exactly $d_i$ slots of lag. The least uniform lag supporting every route selecting a source within one step is $2^{n-1}$ for $n>0$. See `toggle_latency` and `local_latency`. The quantifier allows a different processor for each route. It assumes arbitrary independent payloads. An equal train does not by itself witness the lower bound. Unrestricted copying need not be lossless.
 

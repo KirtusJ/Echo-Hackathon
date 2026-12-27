@@ -23,6 +23,10 @@ The signal identities were transcribed as explicit postfix expression trees. The
 
 See [the independent bench record](bench/README.md) for 17 additional problems. The bench author also worked on the Lean Bell sector and saw the proposal. This is a second calculation, without blind personnel independence.
 
+## Extension sector
+
+Eleven further claims test arguments introduced after the first challenge. The three oscillator checks are the invariant form, the elliptic chart and determinant transport. A point outside the elliptic interval refutes global positivity. The filter gap and vector identities test the sharp pure-state distance. The cosine step checks the signed integer recurrence used for density. The finite positivity certificate checks the strict CHSH margin given a lower estimate for the square root. It does not prove that estimate. The plan calculation cancels the absolute-value slack between two classes, while a pair of admissible marginal contrasts disproves automatic joint feasibility. The superposition file checks the real-coordinate distance expansion used by the recorder bound. The general theorems are in Lean.
+
 ## Honest incompleteness
 
 The statement in `limit/half.spo1` has real domain and premise $2x=1$. Its conclusion $4x^2=1$ follows in [Lean](../Echo/Boundary.lean). No integer point can witness that premise. The receiver format requires an integer feasibility witness even for real claims. The pinned producer returns INCONCLUSIVE. No failed search counts against the theorem.

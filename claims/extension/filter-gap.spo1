@@ -1,0 +1,3 @@
+SPO1 R a b c d e f t
+eq t t * c c * d d * + + 1 -
+goal eq 1 t + a * c e * d f * + - 1 t + a * c e * d f * + - * 1 t + b * c f * d e * - - 1 t + b * c f * d e * - - * + 1 t + e * c a * d b * - - 1 t + e * c a * d b * - - * 1 t + f * c b * d a * + - 1 t + f * c b * d a * + - * + - 2 t * 1 t + * a a * b b * + e e * f f * + - * -

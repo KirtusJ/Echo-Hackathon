@@ -1,0 +1,2 @@
+SPO1 R a b d p q
+goal eq d p p * * a 2 b * q * + d q q * * + * p b d q * + * p b d q * + * * - p p * a d * b b * - * -

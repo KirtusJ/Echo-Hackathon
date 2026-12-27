@@ -1,0 +1,5 @@
+SPE1
+SPO1 R a b q
+goal eq b b * q b * a - q b * a - * + q b * q b * a - * - a a * b b * + q a * b * - -
+at 0 0 0
+scale 1

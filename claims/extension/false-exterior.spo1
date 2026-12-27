@@ -1,0 +1,3 @@
+SPO1 R a b q
+gt q 2 -
+goal ge a a * b b * + q a * b * -
