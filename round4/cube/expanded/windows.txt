@@ -1,0 +1,41 @@
+const BANDS = 16
+const STRIDE = 18672816
+const HOPS = 36
+fn offset(b) {
+    if b == 0 { return 127872 }
+    if b == 1 { return 4493568 }
+    if b == 2 { return 5742000 }
+    if b == 3 { return 6530736 }
+    if b == 4 { return 7248528 }
+    if b == 5 { return 7784064 }
+    if b == 6 { return 8280864 }
+    if b == 7 { return 8653104 }
+    if b == 8 { return 9080592 }
+    if b == 9 { return 9508080 }
+    if b == 10 { return 9880320 }
+    if b == 11 { return 10377120 }
+    if b == 12 { return 10912656 }
+    if b == 13 { return 11630448 }
+    if b == 14 { return 12419184 }
+    if b == 15 { return 13667616 }
+    stop("worker index")
+}
+fn extent(b) {
+    if b == 0 { return 4877280 }
+    if b == 1 { return 1760016 }
+    if b == 2 { return 1300320 }
+    if b == 3 { return 1229376 }
+    if b == 4 { return 1047120 }
+    if b == 5 { return 1008384 }
+    if b == 6 { return 883824 }
+    if b == 7 { return 939072 }
+    if b == 8 { return 939072 }
+    if b == 9 { return 883824 }
+    if b == 10 { return 1008384 }
+    if b == 11 { return 1047120 }
+    if b == 12 { return 1229376 }
+    if b == 13 { return 1300320 }
+    if b == 14 { return 1760016 }
+    if b == 15 { return 4877328 }
+    stop("worker index")
+}

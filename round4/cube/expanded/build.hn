@@ -1,0 +1,26 @@
+use windows
+# Give the full paths to the stock Canary and Humboldt executables.
+fn checkrun(cmd) {
+    report = command(cmd,"")
+    if kind(report) == 0 { stop("command failed") }
+    n = len(report)-1
+    if n < 0 { stop("no command status") }
+    if report[n] != 0 { stop("worker build failed ", report[0:n]) }
+    return 0
+}
+fn worker(c,h,b) {
+    name = join("band",decimal(b))
+    src = join(name,".rows")
+    obj = join(name,".canary")
+    exe = join(name,".exe")
+    flag = "\0--steps\01000000000000"
+    checkrun(join(c,"\0make\0",src,"\0-o\0",obj,flag))
+    checkrun(join(c,"\0check\0",obj,flag))
+    checkrun(join(c,"\0humboldt\0",obj,"\0",h,"\0-o\0",exe,flag))
+    put(name," accepted\n")
+    return 0
+}
+fn main(compiler,binder) {
+    for b in 0 .. BANDS { worker(compiler,binder,b) }
+    return 0
+}

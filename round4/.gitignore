@@ -17,3 +17,4 @@ model/frames.bin
 !*.hn
 !*.hb
 cube/frames.bin
+cube/expanded/expanded.bin

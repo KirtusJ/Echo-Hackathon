@@ -1,0 +1,16 @@
+# Humboldt packages the checks as a small CSV.
+fn main() {
+    data = read("frames.bin")
+    if kind(data) == 0 { stop("frame read") }
+    if len(data) != 690894192 { stop("frame size") }
+    put("step,active_ports,signed_error_femto,power_error_femto,back_error_femto,status\n")
+    for j in 0 .. 37 {
+        a = host(5,"validity",data,j)
+        b = host(5,"sumerror",data,j,0)
+        c = host(5,"sumerror",data,j,1)
+        d = host(5,"backerror",data,j)
+        e = host(5,"status",data,j)
+        put(decimal(j),",",decimal(a),",",decimal(b),",",decimal(c),",",decimal(d),",",decimal(e),"\n")
+    }
+    return 0
+}

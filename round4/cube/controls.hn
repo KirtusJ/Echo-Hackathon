@@ -1,0 +1,19 @@
+# Each trial reads a separate mutable in-memory copy. No file writes.
+fn trial(id) {
+    a = read("frames.bin")
+    if kind(a) == 0 { stop("frame read") }
+    if len(a) != 690894192 { stop("frame size") }
+    if id == 4 { return host(5,"status",a[0:len(a)-8],1) }
+    if host(5,"disturb",a,id) != id { stop("disturb") }
+    if id == 5 { return host(5,"status",a,3) }
+    return host(5,"status",a,1)
+}
+fn main() {
+    put("test,status_bits\n")
+    for id in 1 .. 6 {
+        bits = trial(id)
+        if bits == 0 { stop("undetected corruption") }
+        put(decimal(id),",",decimal(bits),"\n")
+    }
+    return 0
+}

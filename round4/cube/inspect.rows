@@ -1,0 +1,296 @@
+# ECHO IV | cubic field controls, one step per call.
+# The error channels report absolute values in units of 1e-15, floored.
+const FAIL = 9000000000000000000
+const N = 86361774
+const SLAB = 2334102
+const SIDE = 73
+const R = 36
+
+# A nonzero arrival must have a predecessor reachable in step-1 hops.
+# This implies support, odd/even parity and admissible directions,
+# including all six extreme sites at the final step.
+fn validity(a: read f64[n], n, step) -> u64
+    if n != N -> bad
+    if step > R -> bad
+    i = step * SLAB
+    end = i + SLAB
+    x = 0
+    y = 0
+    z = 0
+    d = 0
+    active = 0
+  link more
+    if i >= end -> done
+    if i >= n -> bad
+    f: f64 = a[i]
+    if f != f -> bad
+    if f == 0.0 -> next
+    if step != 0 -> test
+    if f != 1.0 -> bad
+    if x != R -> bad
+    if y != R -> bad
+    if z != R -> bad
+    -> count
+  link test
+    u = x
+    v = y
+    w = z
+    if d == 0 -> px
+    if d == 1 -> py
+    if d == 2 -> pz
+    if d == 3 -> mx
+    if d == 4 -> my
+    w += 1
+    -> dist
+  link px
+    if u == 0 -> bad
+    u -= 1
+    -> dist
+  link py
+    if v == 0 -> bad
+    v -= 1
+    -> dist
+  link pz
+    if w == 0 -> bad
+    w -= 1
+    -> dist
+  link mx
+    u += 1
+    -> dist
+  link my
+    v += 1
+  link dist
+    if u > R -> overx
+    u = R - u
+    -> nexty
+  link overx
+    u -= R
+  link nexty
+    if v > R -> overy
+    v = R - v
+    -> nextz
+  link overy
+    v -= R
+  link nextz
+    if w > R -> overz
+    w = R - w
+    -> combine
+  link overz
+    w -= R
+  link combine
+    u += v
+    u += w
+    if u >= step -> bad
+    v = step - u
+    v = v & 1
+    if v == 0 -> bad
+  link count
+    active += 1
+  link next
+    i += 1
+    d += 1
+    if d < 6 -> more
+    d = 0
+    x += 1
+    if x < SIDE -> more
+    x = 0
+    y += 1
+    if y < SIDE -> more
+    y = 0
+    z += 1
+    -> more
+  link done
+    if step != 0 -> ok
+    if active != 6 -> bad
+  link ok
+    return active
+  link bad
+    return FAIL
+
+fn sumerror(a: read f64[n], n, step, power) -> u64
+    if n != N -> bad
+    if step > R -> bad
+    i = step * SLAB
+    end = i + SLAB
+    s: f64 = 0.0
+    c: f64 = 0.0
+  link more
+    if i >= end -> done
+    if i >= n -> bad
+    f: f64 = a[i]
+    if f != f -> bad
+    t: f64 = abs f
+    if t > 3.0 -> bad
+    if power == 0 -> add
+    f = f * f
+  link add
+    f = f - c
+    t = s + f
+    c = t - s
+    c = c - f
+    s = t
+    i += 1
+    -> more
+  link done
+    s = s - 6.0
+    s = abs s
+    if s > 1.0 -> bad
+    s = s * 1000000000000000.0
+    k: i64 = whole s
+    return k
+  link bad
+    return FAIL
+
+# Pull the six next ports to their common old site. Recover in reverse
+# accumulation order to check local signed transport and collision.
+fn backerror(a: read f64[n], n, step) -> u64
+    if n != N -> bad
+    if step > R -> bad
+    if step == 0 -> zero
+    prior = step - 1
+    i = prior * SLAB
+    i += 32418
+    end = step * SLAB
+    x = 1
+    y = 1
+    layer = 1
+    worst: f64 = 0.0
+  link more
+    if i >= end -> done
+    if i > 83995695 -> bad
+    p: f64 = a[i + 2334108]
+    q: f64 = a[i + 2334541]
+    r: f64 = a[i + 2366078]
+    s: f64 = a[i + 2334099]
+    t: f64 = a[i + 2333668]
+    u: f64 = a[i + 2302133]
+    z: f64 = u + t
+    z = z + s
+    z = z + r
+    z = z + q
+    z = z + p
+    z = z / 3.0
+    d: f64 = a[i]
+    d = d + s
+    d = d - z
+    d = abs d
+    if d != d -> bad
+    if d <= worst -> two
+    worst = d
+  link two
+    d = a[i + 1]
+    d = d + t
+    d = d - z
+    d = abs d
+    if d != d -> bad
+    if d <= worst -> three
+    worst = d
+  link three
+    d = a[i + 2]
+    d = d + u
+    d = d - z
+    d = abs d
+    if d != d -> bad
+    if d <= worst -> four
+    worst = d
+  link four
+    d = a[i + 3]
+    d = d + p
+    d = d - z
+    d = abs d
+    if d != d -> bad
+    if d <= worst -> five
+    worst = d
+  link five
+    d = a[i + 4]
+    d = d + q
+    d = d - z
+    d = abs d
+    if d != d -> bad
+    if d <= worst -> six
+    worst = d
+  link six
+    d = a[i + 5]
+    d = d + r
+    d = d - z
+    d = abs d
+    if d != d -> bad
+    if d <= worst -> next
+    worst = d
+  link next
+    i += 6
+    x += 1
+    if x < 72 -> more
+    x = 1
+    i += 12
+    y += 1
+    if y < 72 -> more
+    y = 1
+    i += 876
+    layer += 1
+    if layer < 72 -> more
+    layer = 1
+    i += 63948
+    -> more
+  link done
+    if worst > 3.0 -> bad
+    worst = worst * 1000000000000000.0
+    k: i64 = whole worst
+    return k
+  link zero
+    return 0
+  link bad
+    return FAIL
+
+fn status(a: read f64[n], n, step) -> u64
+    bits = 0
+    x = validity(a,n,step)
+    if x < FAIL -> signed
+    bits += 1
+  link signed
+    x = sumerror(a,n,step,0)
+    if x < 16 -> energy
+    bits += 2
+  link energy
+    x = sumerror(a,n,step,1)
+    if x < 16 -> inverse
+    bits += 4
+  link inverse
+    x = backerror(a,n,step)
+    if x < 4 -> done
+    bits += 8
+  link done
+    return bits
+
+# The first three mutations affect the +z launch arrival. The fifth
+# swaps two admissible arrivals at step 3 without changing the site power.
+fn disturb(a: write f64[n], n, task) -> u64
+    if n != N -> bad
+    v: f64 = a[3533126]
+    zero: f64 = 0.0
+    if task == 1 -> sign
+    if task == 2 -> direction
+    if task == 3 -> jump
+    if task == 5 -> swap
+    -> bad
+  link sign
+    v = zero - v
+    a[3533126] = v
+    return 1
+  link direction
+    a[3533129] = v
+    a[3533126] = zero
+    return 2
+  link jump
+    a[3565100] = v
+    a[3533126] = zero
+    return 3
+  link swap
+    p: f64 = a[8169360]
+    q: f64 = a[8169362]
+    if p == q -> bad
+    a[8169360] = q
+    a[8169362] = p
+    return 5
+  link bad
+    return 0

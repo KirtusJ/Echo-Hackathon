@@ -1,0 +1,9 @@
+# Humboldt does byte allocation, size checks, and file output.
+fn main() {
+    a = bytes(690894192)
+    n = host(5,"evolve",a)
+    if n*8 != len(a) { stop("cube evolution") }
+    ok = write("frames.bin",a)
+    if kind(ok) == 0 { stop("cube write") }
+    return 0
+}

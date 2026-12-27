@@ -1,0 +1,8 @@
+# This checked worker returns the destination window only.
+fn main(data) {
+    tmp = join(data)
+    words = host(5,"sweep",tmp)
+    if words*8 != len(tmp) { stop("unexpected worker input") }
+    put(tmp[len(tmp)/2:len(tmp)])
+    return 0
+}

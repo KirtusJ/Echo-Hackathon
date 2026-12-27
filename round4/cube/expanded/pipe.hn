@@ -1,0 +1,29 @@
+use windows
+
+# Transport only. The worker sees two contiguous windows of equal length.
+# Keep writes from earlier workers, including those in overlaps.
+fn dispatch(a,epoch,b) {
+    pos = epoch*STRIDE + offset(b)
+    end = pos + extent(b)
+    pair = join(a[pos:end],a[pos+STRIDE:end+STRIDE])
+    name = join(".\\band",decimal(b),".exe\0run\0shift.hn\0-\0--allow\0functions\0--memory\080000000")
+    result = command(name,pair)
+    if kind(result) == 0 { stop("worker failed ",decimal(b)) }
+    n = len(result)-1
+    if n < 0 { stop("worker output missing") }
+    if result[n] != 0 { stop("worker status ",decimal(result[n])) }
+    if n != extent(b) { stop("bad output size ",decimal(n)) }
+    paste(a,pos+STRIDE,result[0:n])
+    return 0
+}
+fn main() {
+    data = bytes(STRIDE*(1+HOPS))
+    words = host(5,"point",data)
+    if words*8 != len(data) { stop("archive initialization") }
+    for epoch in 0 .. HOPS {
+        for b in 0 .. BANDS { dispatch(data,epoch,b) }
+    }
+    ok = write("expanded.bin",data)
+    if kind(ok) == 0 { stop("archive write") }
+    return 0
+}
