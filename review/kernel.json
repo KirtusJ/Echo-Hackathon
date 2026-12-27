@@ -1,0 +1,2816 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "modules": 31,
+  "printed": 316,
+  "rows": [
+    {
+      "module": "Echo/Exact",
+      "sha256": "788d54fa77cd02b71b68c4328a224a8ae9df127db2fd5331e890cb692ae60dde",
+      "imports": [],
+      "axioms": [
+        {
+          "name": "Echo.Exact.conservation",
+          "uses": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Exact.count",
+          "uses": [
+            "propext"
+          ]
+        },
+        {
+          "name": "Echo.Exact.clean",
+          "uses": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Exact.scar",
+          "uses": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/History",
+      "sha256": "a3cfeb961cd8bbf6495d3b3045eb908f6b71f5269b3e1fea9eab1ce2ee5204c2",
+      "imports": [],
+      "axioms": [
+        {
+          "name": "Echo.History.probe_ports",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.detector_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.detector_hamming",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.measured_hamming",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.measured_metric",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.parity_alias",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.omission_alias",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.measured_relabel",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.rigidity",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.shear_reversible",
+          "uses": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.shear_stretches",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.minimal_menu",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.augmented_metric",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.augmented_diameter",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.augmented_gap",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.extra_probe_obstruction",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.aggregate_blind",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.local_speed",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.reachable_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.propagation",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.unrestricted_jump",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.gather_split",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.split_gather",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.full_echo",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.equal_split",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.split_power",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.gather_power",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.leaf_cost",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.register_cost",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.phase_defect",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.History.fault_invisible",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Carrier",
+      "sha256": "9219ab9fe4b1abf2242f0a9082ecebb149f7c25cbb0a2885e00bfd4a64ddf848",
+      "imports": [],
+      "axioms": [
+        {
+          "name": "Echo.Carrier.sampleEquiv",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.tick_samples",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.J_sq",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.four_ticks",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.one_sample_insufficient",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.coordinateEquiv",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.readC_J",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.readC_act",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.processor_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.common_tick_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.mirror_breaks_tick",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.calibrated_quadratic",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.divider_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.cross_example",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.lossless_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.phase_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.positive_additive",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.ray_square",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.axis_square",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.square_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.quadrature_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.quadrature_square",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.no_raw_probability",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.tick_insufficient",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.skew_equal_split",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.rational_insufficient",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.dyadic_bounds",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.dyadic_gap",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Carrier.equal_insufficient",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/FiniteMenu",
+      "sha256": "348e3a13e60c31b3632d815eb1ebe92321598f9cb68588a6a300b4fc1c0d3c15",
+      "imports": [
+        "Echo/Carrier"
+      ],
+      "axioms": [
+        {
+          "name": "Echo.FiniteMenu.one_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.FiniteMenu.wrong_setting",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.FiniteMenu.no_order",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.FiniteMenu.third_forces_half",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.FiniteMenu.one_setting",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.FiniteMenu.small_scale",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.FiniteMenu.scale_between",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.FiniteMenu.forced",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.FiniteMenu.two_settings",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Coherence",
+      "sha256": "0b981ae5e0387f031d910c6060aae741d9c29ad3e86e3f05f5d5e0924aedc4fa",
+      "imports": [],
+      "axioms": [
+        {
+          "name": "Echo.Coherence.periodic_zero",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Coherence.square",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Device",
+      "sha256": "9ac9168c84c678d0d8665434b50f74bc27e2ed6211df284dc7664ce9d3a49092",
+      "imports": [
+        "Echo/Carrier",
+        "Echo/Coherence"
+      ],
+      "axioms": [
+        {
+          "name": "Echo.Device.detector",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Device.phase_loop",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Device.mixer_total",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Device.prepare",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Kit",
+      "sha256": "5333696e8f4a2feef25ce83049d2668a5b699e33993f4e939cde40f2a2a3a023",
+      "imports": [
+        "Echo/FiniteMenu",
+        "Echo/Device"
+      ],
+      "axioms": [
+        {
+          "name": "Echo.Kit.axis",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Kit.fixed_detector",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Control",
+      "sha256": "a360104fab692fe1510bf238bc754684265f7389eac0bf82870df5f15fb4388f",
+      "imports": [
+        "Echo/History",
+        "Echo/Device"
+      ],
+      "axioms": [
+        {
+          "name": "Echo.Control.implemented",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Control.left_inverse",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Control.right_inverse",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Control.energy",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Control.universal",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Projection",
+      "sha256": "bacf1d89f81e339c34e9ae4182cc6cfacb08f24f49440aeace95287f88566ebe",
+      "imports": [
+        "Echo/Control"
+      ],
+      "axioms": [
+        {
+          "name": "Echo.Projection.filter",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Projection.cauchy_unit",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Projection.same_ray",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Projection.no_swap",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Dense",
+      "sha256": "a5b465c943fbe71520a99669a293f7df5f61a0b38c5be707d2f1525d242dc3b1",
+      "imports": [],
+      "axioms": [
+        {
+          "name": "Echo.DenseKit.splitter_cos",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.DenseKit.no_period",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.DenseKit.irrational",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.DenseKit.approach",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Dials",
+      "sha256": "f9190fe837b037e77d15850971e7d75e23e504a2dc08d95304b8602fd8b5b7ff",
+      "imports": [
+        "Echo/Dense",
+        "Echo/Control"
+      ],
+      "axioms": [
+        {
+          "name": "Echo.Dials.made",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Dials.limits",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Closure",
+      "sha256": "bd9d27a8d228d8238afe0530f8da981b69b9943663d7fce57d58ac29847f66cf",
+      "imports": [
+        "Echo/Dials",
+        "Echo/Projection"
+      ],
+      "axioms": [
+        {
+          "name": "Echo.Closure.compile_plan",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Closure.dense_filter",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Distance",
+      "sha256": "cdc321cefdc3161b89dae3d5d746c10a55fc9073a5fe32fcd4ead07680986918",
+      "imports": [
+        "Echo/Closure"
+      ],
+      "axioms": [
+        {
+          "name": "Echo.Distance.bounds",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Distance.triangle",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Distance.lower",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Distance.quotient",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Distance.discrete",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Optics",
+      "sha256": "dcb6e24145c2ef1879276c6363a4292bdef4a8f407c7a3eb1766e03c3a1e8adb",
+      "imports": [],
+      "axioms": [
+        {
+          "name": "Echo.Optics.readout",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Optics.sphere",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Optics.overlap",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Optics.fibres",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Optics.onto",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Bell",
+      "sha256": "b3282e31007526419ce7355c738d111b886824d32391df16f30472bc45010623",
+      "imports": [],
+      "axioms": [
+        {
+          "name": "Echo.Bell.no_product",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Bell.reverse_circuit",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Bell.intensity_law",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Bell.normalized",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Bell.chsh_value",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Bell.sign_average",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Bell.visible_normalized",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Bell.joint_bound",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Bell.no_common_table",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Bell.visibility_threshold",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Records",
+      "sha256": "340f8d84a49f1b0d6d26e9cd85bc87543177961553e79602e193aebfc5ee103a",
+      "imports": [],
+      "axioms": [
+        {
+          "name": "Echo.Records.expansion",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Records.perfect_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Records.interval",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Records.realized",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Retune",
+      "sha256": "bb9840e9fdb444301b0a58375a9c4826b13afbe23d00641d0797c6f959b01a58",
+      "imports": [
+        "Echo/Bell",
+        "Echo/Records"
+      ],
+      "axioms": [
+        {
+          "name": "Echo.Retune.fixed",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Retune.eighth",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Retune.signature",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Retune.envelope",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Retune.retuned",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Retune.overlap_zero",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Recorder",
+      "sha256": "6ab6896ee3361b11906984497ab7736206039224230c9ad6fcf8e5919d85329b",
+      "imports": [
+        "Echo/Records"
+      ],
+      "axioms": [
+        {
+          "name": "Echo.Recorder.overlapping",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Recorder.shifted_overlap",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Recorder.universal",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Recorder.tradeoff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Recorder.superposition_bound",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Recorder.attained",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Recorder.cutoff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Recorder.sharp_orthogonal",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Recorder.code_exception",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Recorder.unmark",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Recorder.constant_tag",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Boundary",
+      "sha256": "99d65af87d192da7041a93290527672f9606a9d184f2ef28b82c30c2407338b3",
+      "imports": [
+        "Echo/Retune"
+      ],
+      "axioms": [
+        {
+          "name": "Echo.Boundary.half",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Boundary.sharp",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Boundary.joint_zero",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Boundary.dichotomy",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/FiniteTest",
+      "sha256": "e7d81a382e004ce2aa47c0b0773e9fdc15cf3667c8e07ab6e9c4521de18b6b57",
+      "imports": [
+        "Echo/Dials",
+        "Echo/Boundary"
+      ],
+      "axioms": [
+        {
+          "name": "Echo.FiniteTest.implemented",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.FiniteTest.four",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.FiniteTest.finite_witness",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.FiniteTest.finite_boundary",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Link",
+      "sha256": "4bd8b175a6879c98b98ad35996278913d7dd4a37cf797253cd25248c26e96d82",
+      "imports": [
+        "Echo/History",
+        "Echo/Device",
+        "Echo/Optics",
+        "Echo/Exact",
+        "Echo/Records",
+        "Echo/Retune"
+      ],
+      "axioms": [
+        {
+          "name": "Echo.Link.out_step",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Link.in_step",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Link.final_echo",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Link.diagnosed",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Link.from_devices",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Link.calibrated",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Alphabet",
+      "sha256": "977e35890dbdd01509b93fb1f3d55e6a989c4700ca35cad60066449912ee1585",
+      "imports": [],
+      "axioms": [
+        {
+          "name": "Echo.Alphabet.primitive",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Alphabet.mixers",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Alphabet.denominator",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Alphabet.no_fifth",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Alphabet.scalar_bound",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Alphabet.no_scalar",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Alphabet.no_raw_score",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Alphabet.depth_bound",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Alphabet.impossible",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Alphabet.impossible_power",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Clicks",
+      "sha256": "4c377558750e8d46528f95451cf9822999a6c4bcd967040593e328e70d14d999",
+      "imports": [
+        "Echo/Dials"
+      ],
+      "axioms": [
+        {
+          "name": "Echo.Clicks.powers",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Clicks.no_fixed",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Clicks.no_bounded",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Clicks.accounting",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Clicks.masses",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Clicks.residual_limit",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Clicks.limiting_payoff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Clicks.unresolved",
+          "uses": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Clicks.unique_exception",
+          "uses": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Clicks.exceptional",
+          "uses": []
+        },
+        {
+          "name": "Echo.Clicks.agrees_on_prefix",
+          "uses": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Clicks.pending_positive",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Clicks.click_alone_loses_input",
+          "uses": []
+        },
+        {
+          "name": "Echo.Clicks.no_click_inverse",
+          "uses": []
+        },
+        {
+          "name": "Echo.Clicks.no_merge",
+          "uses": []
+        }
+      ]
+    },
+    {
+      "module": "Echo/Delays",
+      "sha256": "68ba2516dc0f2c954a11ee42419cdaafcb2b49ccd434a53cc0ae5c0683806aec",
+      "imports": [
+        "Echo/History",
+        "Echo/Exact"
+      ],
+      "axioms": [
+        {
+          "name": "Echo.Delays.gapless_packed",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.gapless_binary",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.binary_gapless",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.schedule_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.slot_total",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.decode_arrival",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.arrival_bits",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.arrival_decode",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.switched_counterexample",
+          "uses": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.aligned_time",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.coincide_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.pair_time",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.common_time",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.optimal",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.middle_carry",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.toggle_inverse",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.toggle_neighbor",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.neighbor_bound",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.slots_step",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.unique_branch",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.first_pulse",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.branch_step",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.receive_step",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.launch_train",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.collect_causal",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.timed_echo",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.full_timed_echo",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.sample",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.recover",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.equal_train",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.quiet",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.train_matches",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.period_alias",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.needs_envelope",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.modulation_inverse",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.modulate_branch",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.coded_launch",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.coded_train",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.population_code",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.permutation_blind",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.coded_causal",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.coded_echo",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.follow_emit",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.exact_stream",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.film_echo",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.serial_causal",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.serial_echo",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.routing_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.toggle_latency",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Delays.local_latency",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/FiniteList",
+      "sha256": "5800175ce49b7b7763869a99989b4fb19e0021cad2a005b2c5dfcddf1d369ead",
+      "imports": [
+        "Echo/FiniteTest"
+      ],
+      "axioms": [
+        {
+          "name": "Echo.FiniteList.all_entries",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.FiniteList.criterion",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.FiniteList.readout",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.FiniteList.exact_test",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.FiniteList.common_radius",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.FiniteList.obstruction",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.FiniteList.record_word",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.FiniteList.small_word",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.FiniteList.finite_records",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/OneGate",
+      "sha256": "e0e6e7ecd19e9631008d9864fbc38c7df7bad6ea944cdc108ce96d2fbb736543",
+      "imports": [
+        "Echo/Device",
+        "Echo/FiniteMenu"
+      ],
+      "axioms": [
+        {
+          "name": "Echo.OneGate.ports",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.OneGate.nat_scale",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.OneGate.rational",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.OneGate.ordered_square",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.OneGate.axis",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.OneGate.one_gate",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.OneGate.half_and_mix",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.OneGate.dyadic_control",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.OneGate.constant_control",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Oscillator",
+      "sha256": "1db0f691de0c6f84f1e0598cba8cbedcf9cf75907506e0438abd57b2cb1b774d",
+      "imports": [
+        "Echo/Carrier"
+      ],
+      "axioms": [
+        {
+          "name": "Echo.Oscillator.trace_clock",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.quadrature_past",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.lag_quadrature",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.record_budget",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.shared_prefix",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.sign_test",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.quadrature_recurs",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.quadrature_difference",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.quadrature_sq",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.quadrature_lossless",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.coefficient_cost",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.hankel_ne_zero",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.one_trace",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.identify",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.two_signals_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.elliptic_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.averaging_counterexample",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.coefficient_rigidity",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.admits_of_bilateral",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.bilateral_of_admits",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.bilateral_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.clocks_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.period_three",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.no_delay_quarter",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.boundary",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.exterior",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.coordinates",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.chart_power",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.coefficient_unit",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.chart_step",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.chart_K",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.K_sq",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.inverse_steps",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.orientation",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.original_clock",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.centralizer",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.unique_clock",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.classification",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.admits_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.unique_budget",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.invariant",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.swap_twice",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Oscillator.swap_no_clock",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Peak",
+      "sha256": "36a6398a3a76b3a66be9867be9f4962b7a50ff230d8b059d9db52c4df8a86da4",
+      "imports": [
+        "Echo/Device"
+      ],
+      "axioms": [
+        {
+          "name": "Echo.Peak.available",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Peak.contrast",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Peak.settings",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Peak.score",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Reference",
+      "sha256": "d7a47501f6d77fb47d9ae897627cd94fa4b65cf437c96838e8563932bf7c3299",
+      "imports": [
+        "Echo/Device"
+      ],
+      "axioms": [
+        {
+          "name": "Echo.Reference.compose",
+          "uses": [
+            "propext"
+          ]
+        },
+        {
+          "name": "Echo.Reference.blind",
+          "uses": [
+            "propext"
+          ]
+        },
+        {
+          "name": "Echo.Reference.register_blind",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Reference.register_late_blind",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Reference.invariant_power",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Reference.commuting_mixer",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Reference.cannot_verify",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Reference.dark_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Reference.late_power",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Reference.readings_eq",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Reference.unit_reference",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Reference.recover",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Reference.shared_tick",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Reference.fixed_tick",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Resolution",
+      "sha256": "23b803deaafaeb5d7a35fb6db3a853c2b4e5e31446cabba8c5cb2180d33f55ef",
+      "imports": [],
+      "axioms": [
+        {
+          "name": "Echo.Resolution.exists_nearest",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Resolution.rigid",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Resolution.below",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Resolution.above",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Resolution.sharp",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo/Supremum",
+      "sha256": "1a657bfe1ad17b6cec2cb683565fd223a4f26bfb758312b71c9699a3bec31c7b",
+      "imports": [
+        "Echo/Distance"
+      ],
+      "axioms": [
+        {
+          "name": "Echo.Supremum.gap_identity",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Supremum.upper",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Supremum.sharp",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Echo.Supremum.formula",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Echo",
+      "sha256": "978ac69807717bc08abfc9d62816539bf316ce7d274551b9a133f2705445a1fb",
+      "imports": [
+        "Echo/Alphabet",
+        "Echo/Bell",
+        "Echo/Boundary",
+        "Echo/Carrier",
+        "Echo/Clicks",
+        "Echo/Closure",
+        "Echo/Coherence",
+        "Echo/Control",
+        "Echo/Delays",
+        "Echo/Dense",
+        "Echo/Device",
+        "Echo/Dials",
+        "Echo/Distance",
+        "Echo/Exact",
+        "Echo/FiniteList",
+        "Echo/FiniteMenu",
+        "Echo/FiniteTest",
+        "Echo/History",
+        "Echo/Kit",
+        "Echo/Link",
+        "Echo/OneGate",
+        "Echo/Optics",
+        "Echo/Oscillator",
+        "Echo/Peak",
+        "Echo/Projection",
+        "Echo/Recorder",
+        "Echo/Records",
+        "Echo/Reference",
+        "Echo/Resolution",
+        "Echo/Retune",
+        "Echo/Supremum"
+      ],
+      "axioms": []
+    }
+  ]
+}

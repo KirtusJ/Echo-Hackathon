@@ -8,6 +8,36 @@
     "endSeconds": 143
   },
   "frames": 4290,
+  "spatial": {
+    "lags": [
+      -30,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      30
+    ],
+    "spatialMeans": [
+      5.683685294128138,
+      2.5411027057735516,
+      1.9485216439460167,
+      1.1281926947240277,
+      0.11093798214108556,
+      1.1366654080878693,
+      1.9726419920617926,
+      2.5831687659789506,
+      6.403986936131387
+    ],
+    "strictBest": 623,
+    "controls": {
+      "blackReturn": true,
+      "uniformBlink": true
+    },
+    "criterion": "Remove each crop mean. Average absolute error at zero lag < 0.5 and below half of every other listed lag. Zero is strictly best on > 90% of pairs. Thresholds chosen after viewing the film."
+  },
   "bytes": 221836974,
   "paired": 631,
   "method": "Decode all frames, compare reversal pairs between 108.5s and 129.5s inclusive, outward time = 146s minus inward time. Crop 2080x1744 at (1440,156). Area downsample to 260x218 grayscale. Mean absolute error in 8-bit units.",
