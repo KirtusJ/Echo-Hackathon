@@ -45,13 +45,15 @@ class Fluid:
 
     def reset(self):
         self.pilot=Pilot()
-        self.data.bind_to_storage_buffer(0)
-        self.phase.bind_to_storage_buffer(1)
-        self.spectrum.bind_to_storage_buffer(2)
         self.phase.write(np.tile(np.array([1,0],dtype='f4'),self.n**3).tobytes())
         self.step(0.)
 
     def step(self,h=PILOT_STEP,emit=True):
+        # Indexed SSBO bindings belong to the context. Another Fluid may
+        # have used it since our last dispatch, even on a hidden step.
+        self.data.bind_to_storage_buffer(0)
+        self.phase.bind_to_storage_buffer(1)
+        self.spectrum.bind_to_storage_buffer(2)
         new=self.pilot.turn(h)
         p=self.rotation
         p['du']=new.u-self.pilot.u

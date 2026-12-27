@@ -1,0 +1,33 @@
+{
+  "issue": 9,
+  "renderer": "Intel(R) UHD Graphics",
+  "side": 32,
+  "epsilon": 0.001,
+  "shader": "dfaa28f7c4a3b9ba33cba3414dc0dfb3f65d861b5bf9bd984e866a3a9c350358",
+  "rows": [
+    {
+      "q": 0.24,
+      "clean": 0.019089637518470783,
+      "changed": 0.019089637518470783,
+      "clean_over_q2": 0.33141731802900665,
+      "baseline": 0.019089635261031246,
+      "perturbed_rotor_formula": 0.02337456919036767,
+      "grid_identical": true,
+      "imaginary_untwisted": 0.0010000179160628841,
+      "real_untwisted_minus_one": -4.880442641130855e-07,
+      "returned_distance_from_aligned": 0.001000003304397609
+    },
+    {
+      "q": 0.26,
+      "clean": 0.022381206923067134,
+      "changed": 0.026355105979406133,
+      "clean_over_q2": 0.3310829426489221,
+      "baseline": 0.02238137529685258,
+      "perturbed_rotor_formula": 0.02635532852701713,
+      "grid_identical": false,
+      "imaginary_untwisted": 0.0009999670556808116,
+      "real_untwisted_minus_one": -5.211477067668113e-07,
+      "returned_distance_from_aligned": 0.0009999610456405904
+    }
+  ]
+}

@@ -12,7 +12,7 @@ FAINT='#bccbd5'
 
 @lru_cache(None)
 def font(kind,size,weight):
-    f=ImageFont.truetype(str(FONTS/(kind+'.ttf')),size)
+    f=ImageFont.truetype(str(FONTS/(kind+'.ttf')),size,layout_engine=ImageFont.Layout.BASIC)
     if weight: f.set_variation_by_axes([weight])
     return f
 

@@ -1,0 +1,4635 @@
+{
+  "issue": 17,
+  "old_sha256": "273b556bdc9cd47003e5cd46c796a88245a04e1e8b00b22e3db0401dedb31fc4",
+  "patched_sha256": "145cc3d878fb65ba068b8bef8a3974392dd9b41b0dbb84774e41c3e4b3194113",
+  "base_film": "06a1a099a9bd814a92987250f45203fe94add0f973f52b5a0f2a522c1fdaf1ab",
+  "render": "Intel(R) UHD Graphics",
+  "version": "4.3.0 - Build 31.0.101.2140",
+  "matches": 769,
+  "sha256_of_concatenated_binary_grid_digests": "0347ef54af5a4bb6d3b034dc82511e38803432f33c89d99df3e1cf86fc7a4428",
+  "worst_std_vs_rms": 7.567816554532314e-07,
+  "patched_sources": {
+    "film.py": "356158fb44fa96ecdad04ce87f51dea51f90275d9864fa3b62f44d9a751d38bb",
+    "view.py": "a5008176ddee177b9ac401a17b0b57b02ab4cad1c7da3d1a302cb1b7cee055e0",
+    "typeplate.py": "538c1d217ca4461d81b76b2b74266bf13c5e9646068742d2b6b9977aefd8e5db",
+    "device.py": "145cc3d878fb65ba068b8bef8a3974392dd9b41b0dbb84774e41c3e4b3194113",
+    "physics.py": "8cd1374b24e5949bb68aece4cebaa5c0a7b43a47122f88760d57f86339279d0c",
+    "full.vert": "cee4396e3b5484e3b094534069a656d995b2c878e62e3ba35cde79e826e505a5",
+    "fft.comp": "2e0db3cf7f90182aaa41dfcde895c278c5c146aaa13c73dc501e9f6a207bf1ad",
+    "modes.comp": "dfaa28f7c4a3b9ba33cba3414dc0dfb3f65d861b5bf9bd984e866a3a9c350358",
+    "material.comp": "deaf46b864878b0338f26cb11f21ad412e767ebf1cc8512b7f55993347700fe0",
+    "volume.frag": "3d8a53ead6178251a476f6d6a45568910779357682875a0a149b2001994b93c5",
+    "zoom.comp": "a03e3385f4000ba9db1f084168cfa1e2b1d21326cfa9993a2865a50d6051bee4",
+    "finish.frag": "778301b431e3c5a5766ba770083da28014d37d514b3b1dea9447b41f91580bd2"
+  },
+  "readings": [
+    {
+      "j": 2,
+      "measured_std_ppm": 0.009596548701282324,
+      "expected_rms_ppm": 0.009596548431478964,
+      "relative": 2.8114625072461763e-08
+    },
+    {
+      "j": 4,
+      "measured_std_ppm": 0.038188189568505435,
+      "expected_rms_ppm": 0.03818818473510037,
+      "relative": 1.2656807601985065e-07
+    },
+    {
+      "j": 6,
+      "measured_std_ppm": 0.08518800849068735,
+      "expected_rms_ppm": 0.08518806012891768,
+      "relative": 6.061674635571279e-07
+    },
+    {
+      "j": 8,
+      "measured_std_ppm": 0.1496416568022875,
+      "expected_rms_ppm": 0.14964177004843396,
+      "relative": 7.567816554532314e-07
+    },
+    {
+      "j": 10,
+      "measured_std_ppm": 0.23026185008774766,
+      "expected_rms_ppm": 0.23026199884359128,
+      "relative": 6.460286298137774e-07
+    },
+    {
+      "j": 12,
+      "measured_std_ppm": 0.3254751293477135,
+      "expected_rms_ppm": 0.3254753047611498,
+      "relative": 5.389454551529838e-07
+    },
+    {
+      "j": 14,
+      "measured_std_ppm": 0.4334791788855641,
+      "expected_rms_ppm": 0.43347938046136747,
+      "relative": 4.6501820494260215e-07
+    },
+    {
+      "j": 16,
+      "measured_std_ppm": 0.5523084412115534,
+      "expected_rms_ppm": 0.5523087208627309,
+      "relative": 5.063312724651325e-07
+    },
+    {
+      "j": 18,
+      "measured_std_ppm": 0.6799060522911644,
+      "expected_rms_ppm": 0.6799062755775743,
+      "relative": 3.284076319776119e-07
+    },
+    {
+      "j": 20,
+      "measured_std_ppm": 0.8141980991871607,
+      "expected_rms_ppm": 0.8141983638795869,
+      "relative": 3.250957480993577e-07
+    },
+    {
+      "j": 22,
+      "measured_std_ppm": 0.9531698659934746,
+      "expected_rms_ppm": 0.9531698914314579,
+      "relative": 2.6687774656863894e-08
+    },
+    {
+      "j": 24,
+      "measured_std_ppm": 1.0949364108430204,
+      "expected_rms_ppm": 1.094936736167422,
+      "relative": 2.9711707616453253e-07
+    },
+    {
+      "j": 26,
+      "measured_std_ppm": 1.23781174440315,
+      "expected_rms_ppm": 1.2378120757080466,
+      "relative": 2.6765363103642414e-07
+    },
+    {
+      "j": 28,
+      "measured_std_ppm": 1.3803631578702171,
+      "expected_rms_ppm": 1.380363427829805,
+      "relative": 1.9557138530856832e-07
+    },
+    {
+      "j": 30,
+      "measured_std_ppm": 1.5214566973727741,
+      "expected_rms_ppm": 1.5214572976451555,
+      "relative": 3.9453777789244526e-07
+    },
+    {
+      "j": 32,
+      "measured_std_ppm": 1.6602880792461334,
+      "expected_rms_ppm": 1.6602886134617447,
+      "relative": 3.217606908689774e-07
+    },
+    {
+      "j": 34,
+      "measured_std_ppm": 1.7963923538900677,
+      "expected_rms_ppm": 1.7963926443735596,
+      "relative": 1.6170378613900027e-07
+    },
+    {
+      "j": 36,
+      "measured_std_ppm": 1.9296371275096782,
+      "expected_rms_ppm": 1.929637887992266,
+      "relative": 3.941063722034954e-07
+    },
+    {
+      "j": 38,
+      "measured_std_ppm": 2.0601987239907675,
+      "expected_rms_ppm": 2.060199543246053,
+      "relative": 3.9765822101855974e-07
+    },
+    {
+      "j": 40,
+      "measured_std_ppm": 2.188514144843438,
+      "expected_rms_ppm": 2.1885146418818207,
+      "relative": 2.271122033770112e-07
+    },
+    {
+      "j": 42,
+      "measured_std_ppm": 2.315220702897838,
+      "expected_rms_ppm": 2.315221621096285,
+      "relative": 3.9659203177055957e-07
+    },
+    {
+      "j": 44,
+      "measured_std_ppm": 2.4410881305727647,
+      "expected_rms_ppm": 2.4410888849541768,
+      "relative": 3.090347986400843e-07
+    },
+    {
+      "j": 46,
+      "measured_std_ppm": 2.5669374746268643,
+      "expected_rms_ppm": 2.5669384212151374,
+      "relative": 3.687615820480161e-07
+    },
+    {
+      "j": 48,
+      "measured_std_ppm": 2.6935703993669518,
+      "expected_rms_ppm": 2.6935714535332838,
+      "relative": 3.9136378970905383e-07
+    },
+    {
+      "j": 50,
+      "measured_std_ppm": 2.821702436470807,
+      "expected_rms_ppm": 2.821703103435096,
+      "relative": 2.363694068252542e-07
+    },
+    {
+      "j": 52,
+      "measured_std_ppm": 2.9519111408514043,
+      "expected_rms_ppm": 2.951911967361674,
+      "relative": 2.799915033158129e-07
+    },
+    {
+      "j": 54,
+      "measured_std_ppm": 3.084607441578109,
+      "expected_rms_ppm": 3.084608492472874,
+      "relative": 3.4068983711943446e-07
+    },
+    {
+      "j": 56,
+      "measured_std_ppm": 3.220022744851531,
+      "expected_rms_ppm": 3.220023427614804,
+      "relative": 2.120367408320334e-07
+    },
+    {
+      "j": 58,
+      "measured_std_ppm": 3.3582139394713,
+      "expected_rms_ppm": 3.3582149548400713,
+      "relative": 3.0235371617504114e-07
+    },
+    {
+      "j": 60,
+      "measured_std_ppm": 3.4990898341523344,
+      "expected_rms_ppm": 3.499090888652442,
+      "relative": 3.013640231808168e-07
+    },
+    {
+      "j": 62,
+      "measured_std_ppm": 3.6424403286635068,
+      "expected_rms_ppm": 3.6424409266587534,
+      "relative": 1.6417431569770713e-07
+    },
+    {
+      "j": 64,
+      "measured_std_ppm": 3.787972745519295,
+      "expected_rms_ppm": 3.7879734770455724,
+      "relative": 1.9311810961486486e-07
+    },
+    {
+      "j": 66,
+      "measured_std_ppm": 3.935350522529556,
+      "expected_rms_ppm": 3.9353519867645463,
+      "relative": 3.720721792888071e-07
+    },
+    {
+      "j": 68,
+      "measured_std_ppm": 4.0842255700527845,
+      "expected_rms_ppm": 4.08422671703916,
+      "relative": 2.808331796000374e-07
+    },
+    {
+      "j": 70,
+      "measured_std_ppm": 4.234258359245689,
+      "expected_rms_ppm": 4.234259275427254,
+      "relative": 2.1637351554915085e-07
+    },
+    {
+      "j": 72,
+      "measured_std_ppm": 4.385137049945886,
+      "expected_rms_ppm": 4.385138652592561,
+      "relative": 3.6547229220751376e-07
+    },
+    {
+      "j": 74,
+      "measured_std_ppm": 4.536587892261452,
+      "expected_rms_ppm": 4.536588823216902,
+      "relative": 2.0521045351884482e-07
+    },
+    {
+      "j": 76,
+      "measured_std_ppm": 4.688367851058977,
+      "expected_rms_ppm": 4.6883690194543854,
+      "relative": 2.4921148567003115e-07
+    },
+    {
+      "j": 78,
+      "measured_std_ppm": 4.840267060250419,
+      "expected_rms_ppm": 4.840268499685673,
+      "relative": 2.973874806411203e-07
+    },
+    {
+      "j": 80,
+      "measured_std_ppm": 4.992096712642593,
+      "expected_rms_ppm": 4.99209799332906,
+      "relative": 2.5654273394515315e-07
+    },
+    {
+      "j": 82,
+      "measured_std_ppm": 5.143678893067625,
+      "expected_rms_ppm": 5.143680022450168,
+      "relative": 2.1956702944692097e-07
+    },
+    {
+      "j": 84,
+      "measured_std_ppm": 5.29483910561757,
+      "expected_rms_ppm": 5.294840033240145,
+      "relative": 1.7519369210905467e-07
+    },
+    {
+      "j": 86,
+      "measured_std_ppm": 5.445398866771834,
+      "expected_rms_ppm": 5.445399790036544,
+      "relative": 1.695494813436227e-07
+    },
+    {
+      "j": 88,
+      "measured_std_ppm": 5.5951726531255845,
+      "expected_rms_ppm": 5.595173882126826,
+      "relative": 2.1965380647692712e-07
+    },
+    {
+      "j": 90,
+      "measured_std_ppm": 5.7439685993796346,
+      "expected_rms_ppm": 5.74396956461081,
+      "relative": 1.6804252966906574e-07
+    },
+    {
+      "j": 92,
+      "measured_std_ppm": 5.8915885223080995,
+      "expected_rms_ppm": 5.891589587385566,
+      "relative": 1.807793041930239e-07
+    },
+    {
+      "j": 94,
+      "measured_std_ppm": 6.037836011269364,
+      "expected_rms_ppm": 6.037837230826019,
+      "relative": 2.0198567951545954e-07
+    },
+    {
+      "j": 96,
+      "measured_std_ppm": 6.182521296859617,
+      "expected_rms_ppm": 6.182522506724287,
+      "relative": 1.9569110643047338e-07
+    },
+    {
+      "j": 98,
+      "measured_std_ppm": 6.325467141771824,
+      "expected_rms_ppm": 6.3254684127408645,
+      "relative": 2.0092884156497348e-07
+    },
+    {
+      "j": 100,
+      "measured_std_ppm": 6.466514996945109,
+      "expected_rms_ppm": 6.46651623416111,
+      "relative": 1.9132651285502789e-07
+    },
+    {
+      "j": 102,
+      "measured_std_ppm": 6.605528060326573,
+      "expected_rms_ppm": 6.605529131599731,
+      "relative": 1.6217825049569257e-07
+    },
+    {
+      "j": 104,
+      "measured_std_ppm": 6.742392440723894,
+      "expected_rms_ppm": 6.742393586035213,
+      "relative": 1.6986717021882924e-07
+    },
+    {
+      "j": 106,
+      "measured_std_ppm": 6.877017245186736,
+      "expected_rms_ppm": 6.877018635577298,
+      "relative": 2.021792633311037e-07
+    },
+    {
+      "j": 108,
+      "measured_std_ppm": 7.009332086614012,
+      "expected_rms_ppm": 7.009333176166728,
+      "relative": 1.554431340311524e-07
+    },
+    {
+      "j": 110,
+      "measured_std_ppm": 7.139280594910562,
+      "expected_rms_ppm": 7.139281864586755,
+      "relative": 1.7784368466777778e-07
+    },
+    {
+      "j": 112,
+      "measured_std_ppm": 7.266818950024459,
+      "expected_rms_ppm": 7.266820324647616,
+      "relative": 1.8916432442672715e-07
+    },
+    {
+      "j": 114,
+      "measured_std_ppm": 7.391909339546704,
+      "expected_rms_ppm": 7.391910401449496,
+      "relative": 1.4365742206923215e-07
+    },
+    {
+      "j": 116,
+      "measured_std_ppm": 7.5145148577980345,
+      "expected_rms_ppm": 7.514516137528519,
+      "relative": 1.7030111598703712e-07
+    },
+    {
+      "j": 118,
+      "measured_std_ppm": 7.634599937192042,
+      "expected_rms_ppm": 7.634600978082386,
+      "relative": 1.3633853901406923e-07
+    },
+    {
+      "j": 120,
+      "measured_std_ppm": 7.752125325951813,
+      "expected_rms_ppm": 7.752126482509673,
+      "relative": 1.491923361518488e-07
+    },
+    {
+      "j": 122,
+      "measured_std_ppm": 7.867051487787723,
+      "expected_rms_ppm": 7.86705256540065,
+      "relative": 1.3697797462963734e-07
+    },
+    {
+      "j": 124,
+      "measured_std_ppm": 7.979337822805886,
+      "expected_rms_ppm": 7.979339051942862,
+      "relative": 1.5403994846341362e-07
+    },
+    {
+      "j": 126,
+      "measured_std_ppm": 8.08894714246605,
+      "expected_rms_ppm": 8.088948145305343,
+      "relative": 1.2397647686235302e-07
+    },
+    {
+      "j": 128,
+      "measured_std_ppm": 8.195846286152076,
+      "expected_rms_ppm": 8.195847291706542,
+      "relative": 1.2269072746651233e-07
+    },
+    {
+      "j": 130,
+      "measured_std_ppm": 8.300010607761047,
+      "expected_rms_ppm": 8.300011904208887,
+      "relative": 1.561983108411269e-07
+    },
+    {
+      "j": 132,
+      "measured_std_ppm": 8.401426489702098,
+      "expected_rms_ppm": 8.401427466549203,
+      "relative": 1.162715631553013e-07
+    },
+    {
+      "j": 134,
+      "measured_std_ppm": 8.500089443897135,
+      "expected_rms_ppm": 8.500090668651207,
+      "relative": 1.440871774116559e-07
+    },
+    {
+      "j": 136,
+      "measured_std_ppm": 8.596008296547376,
+      "expected_rms_ppm": 8.596009401511436,
+      "relative": 1.2854384034977073e-07
+    },
+    {
+      "j": 138,
+      "measured_std_ppm": 8.689200056544651,
+      "expected_rms_ppm": 8.689201631265966,
+      "relative": 1.8122738798531657e-07
+    },
+    {
+      "j": 140,
+      "measured_std_ppm": 8.77969232635503,
+      "expected_rms_ppm": 8.779693350199429,
+      "relative": 1.1661505217031021e-07
+    },
+    {
+      "j": 142,
+      "measured_std_ppm": 8.867514860734918,
+      "expected_rms_ppm": 8.867515939880912,
+      "relative": 1.2169653840210515e-07
+    },
+    {
+      "j": 144,
+      "measured_std_ppm": 8.952702507013553,
+      "expected_rms_ppm": 8.952703359652862,
+      "relative": 9.523819499701602e-08
+    },
+    {
+      "j": 146,
+      "measured_std_ppm": 9.035288448662579,
+      "expected_rms_ppm": 9.03528958342721,
+      "relative": 1.2559250262000887e-07
+    },
+    {
+      "j": 148,
+      "measured_std_ppm": 9.115305241094116,
+      "expected_rms_ppm": 9.115306651008499,
+      "relative": 1.5467547465064513e-07
+    },
+    {
+      "j": 150,
+      "measured_std_ppm": 9.19278202469265,
+      "expected_rms_ppm": 9.192783588847732,
+      "relative": 1.7015032127698504e-07
+    },
+    {
+      "j": 152,
+      "measured_std_ppm": 9.267744745784759,
+      "expected_rms_ppm": 9.267746308917486,
+      "relative": 1.6866373708790405e-07
+    },
+    {
+      "j": 154,
+      "measured_std_ppm": 9.340217315899872,
+      "expected_rms_ppm": 9.340218437446717,
+      "relative": 1.200771536646883e-07
+    },
+    {
+      "j": 156,
+      "measured_std_ppm": 9.410221272735008,
+      "expected_rms_ppm": 9.410222882297981,
+      "relative": 1.7104408611690047e-07
+    },
+    {
+      "j": 158,
+      "measured_std_ppm": 9.477782762403255,
+      "expected_rms_ppm": 9.477783840296459,
+      "relative": 1.1372840125201122e-07
+    },
+    {
+      "j": 160,
+      "measured_std_ppm": 9.542927748348687,
+      "expected_rms_ppm": 9.54292888890747,
+      "relative": 1.1951873446491845e-07
+    },
+    {
+      "j": 162,
+      "measured_std_ppm": 9.60568950478159,
+      "expected_rms_ppm": 9.605690806961682,
+      "relative": 1.3556339861775513e-07
+    },
+    {
+      "j": 164,
+      "measured_std_ppm": 9.666107366643457,
+      "expected_rms_ppm": 9.666108824251754,
+      "relative": 1.507957673174687e-07
+    },
+    {
+      "j": 166,
+      "measured_std_ppm": 9.724227559418182,
+      "expected_rms_ppm": 9.7242290991145,
+      "relative": 1.583360802470679e-07
+    },
+    {
+      "j": 168,
+      "measured_std_ppm": 9.780103095780959,
+      "expected_rms_ppm": 9.780104349636956,
+      "relative": 1.2820476669173075e-07
+    },
+    {
+      "j": 170,
+      "measured_std_ppm": 9.833791173790225,
+      "expected_rms_ppm": 9.833792697497957,
+      "relative": 1.5494609040267449e-07
+    },
+    {
+      "j": 172,
+      "measured_std_ppm": 9.885354770315512,
+      "expected_rms_ppm": 9.885355903042377,
+      "relative": 1.1458635140737528e-07
+    },
+    {
+      "j": 174,
+      "measured_std_ppm": 9.934855985618249,
+      "expected_rms_ppm": 9.934857258199864,
+      "relative": 1.2809259175572407e-07
+    },
+    {
+      "j": 176,
+      "measured_std_ppm": 9.982358137190761,
+      "expected_rms_ppm": 9.982359447941336,
+      "relative": 1.3130668974348225e-07
+    },
+    {
+      "j": 178,
+      "measured_std_ppm": 10.027921319925476,
+      "expected_rms_ppm": 10.027922685855085,
+      "relative": 1.3621261873986157e-07
+    },
+    {
+      "j": 180,
+      "measured_std_ppm": 10.071602006099344,
+      "expected_rms_ppm": 10.071603377536976,
+      "relative": 1.3616874894317732e-07
+    },
+    {
+      "j": 182,
+      "measured_std_ppm": 10.113451967927315,
+      "expected_rms_ppm": 10.113453476319506,
+      "relative": 1.491470935643946e-07
+    },
+    {
+      "j": 184,
+      "measured_std_ppm": 10.15351936876194,
+      "expected_rms_ppm": 10.153520584319665,
+      "relative": 1.1971785707221017e-07
+    },
+    {
+      "j": 186,
+      "measured_std_ppm": 10.191847438895785,
+      "expected_rms_ppm": 10.191848735734935,
+      "relative": 1.272427783138852e-07
+    },
+    {
+      "j": 188,
+      "measured_std_ppm": 10.228478323303069,
+      "expected_rms_ppm": 10.22847969674722,
+      "relative": 1.3427647038710688e-07
+    },
+    {
+      "j": 190,
+      "measured_std_ppm": 10.263453178545136,
+      "expected_rms_ppm": 10.263454542635706,
+      "relative": 1.3290754730110876e-07
+    },
+    {
+      "j": 192,
+      "measured_std_ppm": 10.296813895302602,
+      "expected_rms_ppm": 10.296815238152112,
+      "relative": 1.3041406288216706e-07
+    },
+    {
+      "j": 194,
+      "measured_std_ppm": 10.328604802044424,
+      "expected_rms_ppm": 10.328605955920395,
+      "relative": 1.1171652547492528e-07
+    },
+    {
+      "j": 196,
+      "measured_std_ppm": 10.358872695125037,
+      "expected_rms_ppm": 10.358873916882823,
+      "relative": 1.1794310816881648e-07
+    },
+    {
+      "j": 198,
+      "measured_std_ppm": 10.38766803099285,
+      "expected_rms_ppm": 10.38766961782265,
+      "relative": 1.5276090392646324e-07
+    },
+    {
+      "j": 200,
+      "measured_std_ppm": 10.41504508899791,
+      "expected_rms_ppm": 10.415046410398888,
+      "relative": 1.2687422845658602e-07
+    },
+    {
+      "j": 202,
+      "measured_std_ppm": 10.441058171372477,
+      "expected_rms_ppm": 10.441059498206029,
+      "relative": 1.270784398821334e-07
+    },
+    {
+      "j": 204,
+      "measured_std_ppm": 10.465763112659864,
+      "expected_rms_ppm": 10.465764507471743,
+      "relative": 1.332737686876584e-07
+    },
+    {
+      "j": 206,
+      "measured_std_ppm": 10.489214455076821,
+      "expected_rms_ppm": 10.489215849914187,
+      "relative": 1.3297823076019455e-07
+    },
+    {
+      "j": 208,
+      "measured_std_ppm": 10.51146396938959,
+      "expected_rms_ppm": 10.511465124140551,
+      "relative": 1.0985632814541901e-07
+    },
+    {
+      "j": 210,
+      "measured_std_ppm": 10.532558546337206,
+      "expected_rms_ppm": 10.532559791500008,
+      "relative": 1.1822034018393879e-07
+    },
+    {
+      "j": 212,
+      "measured_std_ppm": 10.552540924596128,
+      "expected_rms_ppm": 10.55254231615192,
+      "relative": 1.3186924530117494e-07
+    },
+    {
+      "j": 214,
+      "measured_std_ppm": 10.571448876370821,
+      "expected_rms_ppm": 10.571449885285027,
+      "relative": 9.543763779262804e-08
+    },
+    {
+      "j": 216,
+      "measured_std_ppm": 10.589313531989962,
+      "expected_rms_ppm": 10.589314735934824,
+      "relative": 1.1369431285324083e-07
+    },
+    {
+      "j": 218,
+      "measured_std_ppm": 10.606163845567172,
+      "expected_rms_ppm": 10.6061650237527,
+      "relative": 1.1108497044443055e-07
+    },
+    {
+      "j": 220,
+      "measured_std_ppm": 10.6220247351943,
+      "expected_rms_ppm": 10.622026090274323,
+      "relative": 1.275726506655417e-07
+    },
+    {
+      "j": 222,
+      "measured_std_ppm": 10.636920348610692,
+      "expected_rms_ppm": 10.636921930313155,
+      "relative": 1.4869926412419687e-07
+    },
+    {
+      "j": 224,
+      "measured_std_ppm": 10.65087532156315,
+      "expected_rms_ppm": 10.650876637666814,
+      "relative": 1.2356763745557942e-07
+    },
+    {
+      "j": 226,
+      "measured_std_ppm": 10.663914421164488,
+      "expected_rms_ppm": 10.663915617934586,
+      "relative": 1.1222614104688944e-07
+    },
+    {
+      "j": 228,
+      "measured_std_ppm": 10.67606525391072,
+      "expected_rms_ppm": 10.676066399216316,
+      "relative": 1.0727786370345882e-07
+    },
+    {
+      "j": 230,
+      "measured_std_ppm": 10.687357622295918,
+      "expected_rms_ppm": 10.687358937440736,
+      "relative": 1.2305611007956685e-07
+    },
+    {
+      "j": 232,
+      "measured_std_ppm": 10.697824027598553,
+      "expected_rms_ppm": 10.697825392306124,
+      "relative": 1.2756868994490134e-07
+    },
+    {
+      "j": 234,
+      "measured_std_ppm": 10.707498045177289,
+      "expected_rms_ppm": 10.707499429901985,
+      "relative": 1.2932288295797179e-07
+    },
+    {
+      "j": 236,
+      "measured_std_ppm": 10.716413852632114,
+      "expected_rms_ppm": 10.716415176880993,
+      "relative": 1.2357200218637843e-07
+    },
+    {
+      "j": 238,
+      "measured_std_ppm": 10.724604623454141,
+      "expected_rms_ppm": 10.724605998522026,
+      "relative": 1.2821616812708214e-07
+    },
+    {
+      "j": 240,
+      "measured_std_ppm": 10.73210212069325,
+      "expected_rms_ppm": 10.732103292670754,
+      "relative": 1.0920296533711848e-07
+    },
+    {
+      "j": 242,
+      "measured_std_ppm": 10.738934416577623,
+      "expected_rms_ppm": 10.738935481296474,
+      "relative": 9.914566057034335e-08
+    },
+    {
+      "j": 244,
+      "measured_std_ppm": 10.745126336913996,
+      "expected_rms_ppm": 10.745127343813792,
+      "relative": 9.370757214632874e-08
+    },
+    {
+      "j": 246,
+      "measured_std_ppm": 10.750698765024909,
+      "expected_rms_ppm": 10.750699778040373,
+      "relative": 9.422786273471928e-08
+    },
+    {
+      "j": 248,
+      "measured_std_ppm": 10.755668878234548,
+      "expected_rms_ppm": 10.755670005325134,
+      "relative": 1.0479036505195438e-07
+    },
+    {
+      "j": 250,
+      "measured_std_ppm": 10.760050936962452,
+      "expected_rms_ppm": 10.760052167026146,
+      "relative": 1.143176329154727e-07
+    },
+    {
+      "j": 252,
+      "measured_std_ppm": 10.76385726255983,
+      "expected_rms_ppm": 10.763858200860785,
+      "relative": 8.717143407110939e-08
+    },
+    {
+      "j": 254,
+      "measured_std_ppm": 10.767098033973067,
+      "expected_rms_ppm": 10.767098846442739,
+      "relative": 7.545855051915851e-08
+    },
+    {
+      "j": 256,
+      "measured_std_ppm": 10.769783554097902,
+      "expected_rms_ppm": 10.769784615054268,
+      "relative": 9.851231053126241e-08
+    },
+    {
+      "j": 258,
+      "measured_std_ppm": 10.771925713542153,
+      "expected_rms_ppm": 10.771926570861986,
+      "relative": 7.958834724597352e-08
+    },
+    {
+      "j": 260,
+      "measured_std_ppm": 10.773535948852423,
+      "expected_rms_ppm": 10.773536806733846,
+      "relative": 7.962857861976147e-08
+    },
+    {
+      "j": 262,
+      "measured_std_ppm": 10.774627546322787,
+      "expected_rms_ppm": 10.774628551317356,
+      "relative": 9.32741731629605e-08
+    },
+    {
+      "j": 264,
+      "measured_std_ppm": 10.77521496453958,
+      "expected_rms_ppm": 10.775215906309798,
+      "relative": 8.740151713482192e-08
+    },
+    {
+      "j": 266,
+      "measured_std_ppm": 10.775312362393779,
+      "expected_rms_ppm": 10.775313273965992,
+      "relative": 8.459820977080312e-08
+    },
+    {
+      "j": 268,
+      "measured_std_ppm": 10.774933844922366,
+      "expected_rms_ppm": 10.774934585323953,
+      "relative": 6.8715181655854e-08
+    },
+    {
+      "j": 270,
+      "measured_std_ppm": 10.77409148448217,
+      "expected_rms_ppm": 10.774092471701252,
+      "relative": 9.162897796066716e-08
+    },
+    {
+      "j": 272,
+      "measured_std_ppm": 10.772796788815471,
+      "expected_rms_ppm": 10.772797531015376,
+      "relative": 6.889574444279845e-08
+    },
+    {
+      "j": 274,
+      "measured_std_ppm": 10.771056974091326,
+      "expected_rms_ppm": 10.771057825330923,
+      "relative": 7.903026888467224e-08
+    },
+    {
+      "j": 276,
+      "measured_std_ppm": 10.768877750610637,
+      "expected_rms_ppm": 10.768878709384056,
+      "relative": 8.903187098674437e-08
+    },
+    {
+      "j": 278,
+      "measured_std_ppm": 10.766262095314238,
+      "expected_rms_ppm": 10.766263037586711,
+      "relative": 8.752084823537842e-08
+    },
+    {
+      "j": 280,
+      "measured_std_ppm": 10.763210913549951,
+      "expected_rms_ppm": 10.763211737377194,
+      "relative": 7.654102351928316e-08
+    },
+    {
+      "j": 282,
+      "measured_std_ppm": 10.759723965042863,
+      "expected_rms_ppm": 10.759724678980115,
+      "relative": 6.635274352184695e-08
+    },
+    {
+      "j": 284,
+      "measured_std_ppm": 10.75580110670663,
+      "expected_rms_ppm": 10.75580172448253,
+      "relative": 5.7436527534093784e-08
+    },
+    {
+      "j": 286,
+      "measured_std_ppm": 10.751443095180296,
+      "expected_rms_ppm": 10.751443809709425,
+      "relative": 6.645890004985944e-08
+    },
+    {
+      "j": 288,
+      "measured_std_ppm": 10.746653402976039,
+      "expected_rms_ppm": 10.746653905010362,
+      "relative": 4.67154080974197e-08
+    },
+    {
+      "j": 290,
+      "measured_std_ppm": 10.741436793220304,
+      "expected_rms_ppm": 10.74143771671144,
+      "relative": 8.597463019288654e-08
+    },
+    {
+      "j": 292,
+      "measured_std_ppm": 10.73580313189515,
+      "expected_rms_ppm": 10.735804027165031,
+      "relative": 8.339104173860079e-08
+    },
+    {
+      "j": 294,
+      "measured_std_ppm": 10.729763961729143,
+      "expected_rms_ppm": 10.729764622561788,
+      "relative": 6.158873644412921e-08
+    },
+    {
+      "j": 296,
+      "measured_std_ppm": 10.723333027968653,
+      "expected_rms_ppm": 10.723333816327534,
+      "relative": 7.351807695954449e-08
+    },
+    {
+      "j": 298,
+      "measured_std_ppm": 10.716527029401615,
+      "expected_rms_ppm": 10.716527633397062,
+      "relative": 5.636111510831654e-08
+    },
+    {
+      "j": 300,
+      "measured_std_ppm": 10.709361991452392,
+      "expected_rms_ppm": 10.709362768604914,
+      "relative": 7.256757839080308e-08
+    },
+    {
+      "j": 302,
+      "measured_std_ppm": 10.701854789988246,
+      "expected_rms_ppm": 10.701855464017896,
+      "relative": 6.298250354586088e-08
+    },
+    {
+      "j": 304,
+      "measured_std_ppm": 10.694019836683708,
+      "expected_rms_ppm": 10.694020460871096,
+      "relative": 5.83678879673144e-08
+    },
+    {
+      "j": 306,
+      "measured_std_ppm": 10.685869631602076,
+      "expected_rms_ppm": 10.685870170529475,
+      "relative": 5.04336464812738e-08
+    },
+    {
+      "j": 308,
+      "measured_std_ppm": 10.677413561631242,
+      "expected_rms_ppm": 10.677414177451723,
+      "relative": 5.7675057840711474e-08
+    },
+    {
+      "j": 310,
+      "measured_std_ppm": 10.668658691390837,
+      "expected_rms_ppm": 10.668659140230082,
+      "relative": 4.207082060503353e-08
+    },
+    {
+      "j": 312,
+      "measured_std_ppm": 10.659608439977786,
+      "expected_rms_ppm": 10.65960910130786,
+      "relative": 6.204074343152399e-08
+    },
+    {
+      "j": 314,
+      "measured_std_ppm": 10.650265479686599,
+      "expected_rms_ppm": 10.650266159927574,
+      "relative": 6.387079576342103e-08
+    },
+    {
+      "j": 316,
+      "measured_std_ppm": 10.640630732389125,
+      "expected_rms_ppm": 10.640631414153983,
+      "relative": 6.407184227619211e-08
+    },
+    {
+      "j": 318,
+      "measured_std_ppm": 10.630705305608918,
+      "expected_rms_ppm": 10.630706043151164,
+      "relative": 6.937848184840334e-08
+    },
+    {
+      "j": 320,
+      "measured_std_ppm": 10.62049179757884,
+      "expected_rms_ppm": 10.620492384822478,
+      "relative": 5.529344759835908e-08
+    },
+    {
+      "j": 322,
+      "measured_std_ppm": 10.609994355421428,
+      "expected_rms_ppm": 10.609994868252224,
+      "relative": 4.8334688473872234e-08
+    },
+    {
+      "j": 324,
+      "measured_std_ppm": 10.599220086689778,
+      "expected_rms_ppm": 10.599220683992504,
+      "relative": 5.635345690091498e-08
+    },
+    {
+      "j": 326,
+      "measured_std_ppm": 10.588179550640783,
+      "expected_rms_ppm": 10.588180114305436,
+      "relative": 5.3235272412521795e-08
+    },
+    {
+      "j": 328,
+      "measured_std_ppm": 10.576885884962941,
+      "expected_rms_ppm": 10.576886494118114,
+      "relative": 5.759305188313135e-08
+    },
+    {
+      "j": 330,
+      "measured_std_ppm": 10.565355320537302,
+      "expected_rms_ppm": 10.565355824614628,
+      "relative": 4.771039741058303e-08
+    },
+    {
+      "j": 332,
+      "measured_std_ppm": 10.553605511494991,
+      "expected_rms_ppm": 10.553606107865052,
+      "relative": 5.6508652535036674e-08
+    },
+    {
+      "j": 334,
+      "measured_std_ppm": 10.541655795295377,
+      "expected_rms_ppm": 10.54165650633161,
+      "relative": 6.745014236031466e-08
+    },
+    {
+      "j": 336,
+      "measured_std_ppm": 10.52952594655357,
+      "expected_rms_ppm": 10.529526450886152,
+      "relative": 4.7896986155038235e-08
+    },
+    {
+      "j": 338,
+      "measured_std_ppm": 10.517234422927293,
+      "expected_rms_ppm": 10.517234822843157,
+      "relative": 3.802481074455244e-08
+    },
+    {
+      "j": 340,
+      "measured_std_ppm": 10.504799009256752,
+      "expected_rms_ppm": 10.50479931976832,
+      "relative": 2.9559019565361666e-08
+    },
+    {
+      "j": 342,
+      "measured_std_ppm": 10.492235519868375,
+      "expected_rms_ppm": 10.492236084247317,
+      "relative": 5.379014900164236e-08
+    },
+    {
+      "j": 344,
+      "measured_std_ppm": 10.479559111972556,
+      "expected_rms_ppm": 10.479559634182799,
+      "relative": 4.9831315518389374e-08
+    },
+    {
+      "j": 346,
+      "measured_std_ppm": 10.4667825564796,
+      "expected_rms_ppm": 10.466783088591715,
+      "relative": 5.083817156137371e-08
+    },
+    {
+      "j": 348,
+      "measured_std_ppm": 10.45391815231135,
+      "expected_rms_ppm": 10.453918640732873,
+      "relative": 4.6721381763425995e-08
+    },
+    {
+      "j": 350,
+      "measured_std_ppm": 10.440977810339291,
+      "expected_rms_ppm": 10.440978196583513,
+      "relative": 3.699310691107627e-08
+    },
+    {
+      "j": 352,
+      "measured_std_ppm": 10.427973588278384,
+      "expected_rms_ppm": 10.427974075707214,
+      "relative": 4.6742428261303814e-08
+    },
+    {
+      "j": 354,
+      "measured_std_ppm": 10.414919266671262,
+      "expected_rms_ppm": 10.414919665945643,
+      "relative": 3.833677009179581e-08
+    },
+    {
+      "j": 356,
+      "measured_std_ppm": 10.401829412966835,
+      "expected_rms_ppm": 10.401829933391884,
+      "relative": 5.003206671183591e-08
+    },
+    {
+      "j": 358,
+      "measured_std_ppm": 10.388721022200091,
+      "expected_rms_ppm": 10.388721712806289,
+      "relative": 6.647653261193653e-08
+    },
+    {
+      "j": 360,
+      "measured_std_ppm": 10.375613089447585,
+      "expected_rms_ppm": 10.37561373718785,
+      "relative": 6.242910355336306e-08
+    },
+    {
+      "j": 362,
+      "measured_std_ppm": 10.362525935884435,
+      "expected_rms_ppm": 10.362526403522132,
+      "relative": 4.5127768966146675e-08
+    },
+    {
+      "j": 364,
+      "measured_std_ppm": 10.34948088135977,
+      "expected_rms_ppm": 10.349481309193969,
+      "relative": 4.133870923350713e-08
+    },
+    {
+      "j": 366,
+      "measured_std_ppm": 10.336500123886317,
+      "expected_rms_ppm": 10.336500624889034,
+      "relative": 4.846927748047847e-08
+    },
+    {
+      "j": 368,
+      "measured_std_ppm": 10.32360622647863,
+      "expected_rms_ppm": 10.323606390764942,
+      "relative": 1.5913655171395646e-08
+    },
+    {
+      "j": 370,
+      "measured_std_ppm": 10.310819379797996,
+      "expected_rms_ppm": 10.310819830612031,
+      "relative": 4.37224239036027e-08
+    },
+    {
+      "j": 372,
+      "measured_std_ppm": 10.298160208722711,
+      "expected_rms_ppm": 10.29816077294331,
+      "relative": 5.4788482306555863e-08
+    },
+    {
+      "j": 374,
+      "measured_std_ppm": 10.285646873408808,
+      "expected_rms_ppm": 10.285647249723809,
+      "relative": 3.658641900550208e-08
+    },
+    {
+      "j": 376,
+      "measured_std_ppm": 10.273294717917885,
+      "expected_rms_ppm": 10.273295315777847,
+      "relative": 5.819553938746225e-08
+    },
+    {
+      "j": 378,
+      "measured_std_ppm": 10.261118521066493,
+      "expected_rms_ppm": 10.261119099058563,
+      "relative": 5.632836586055845e-08
+    },
+    {
+      "j": 380,
+      "measured_std_ppm": 10.24913063802104,
+      "expected_rms_ppm": 10.249131058794518,
+      "relative": 4.1054551425112606e-08
+    },
+    {
+      "j": 382,
+      "measured_std_ppm": 10.237341913974396,
+      "expected_rms_ppm": 10.237342399803847,
+      "relative": 4.745659887284148e-08
+    },
+    {
+      "j": 384,
+      "measured_std_ppm": 10.225763078034777,
+      "expected_rms_ppm": 10.22576357096114,
+      "relative": 4.8204357505632345e-08
+    },
+    {
+      "j": 386,
+      "measured_std_ppm": 10.214404319395301,
+      "expected_rms_ppm": 10.214404766561625,
+      "relative": 4.377801088306654e-08
+    },
+    {
+      "j": 388,
+      "measured_std_ppm": 10.203275809599988,
+      "expected_rms_ppm": 10.203276352128823,
+      "relative": 5.317202200760818e-08
+    },
+    {
+      "j": 390,
+      "measured_std_ppm": 10.192388635925703,
+      "expected_rms_ppm": 10.192389150280336,
+      "relative": 5.0464579626208206e-08
+    },
+    {
+      "j": 392,
+      "measured_std_ppm": 10.181754257393246,
+      "expected_rms_ppm": 10.181754545237103,
+      "relative": 2.827055556320346e-08
+    },
+    {
+      "j": 394,
+      "measured_std_ppm": 10.1713837306804,
+      "expected_rms_ppm": 10.171384392867663,
+      "relative": 6.510296313155806e-08
+    },
+    {
+      "j": 396,
+      "measured_std_ppm": 10.161290157086244,
+      "expected_rms_ppm": 10.161290752574152,
+      "relative": 5.8603569441650905e-08
+    },
+    {
+      "j": 398,
+      "measured_std_ppm": 10.151485104595615,
+      "expected_rms_ppm": 10.151485483585606,
+      "relative": 3.733345155243484e-08
+    },
+    {
+      "j": 400,
+      "measured_std_ppm": 10.141979171609904,
+      "expected_rms_ppm": 10.141979767628376,
+      "relative": 5.8767468003040335e-08
+    },
+    {
+      "j": 402,
+      "measured_std_ppm": 10.132783050090268,
+      "expected_rms_ppm": 10.13278362987115,
+      "relative": 5.721832263549942e-08
+    },
+    {
+      "j": 404,
+      "measured_std_ppm": 10.123905034960897,
+      "expected_rms_ppm": 10.123905529292482,
+      "relative": 4.882815074491731e-08
+    },
+    {
+      "j": 406,
+      "measured_std_ppm": 10.115351603791966,
+      "expected_rms_ppm": 10.11535207854488,
+      "relative": 4.693389910048751e-08
+    },
+    {
+      "j": 408,
+      "measured_std_ppm": 10.107127400226489,
+      "expected_rms_ppm": 10.107127933811574,
+      "relative": 5.279294856830319e-08
+    },
+    {
+      "j": 410,
+      "measured_std_ppm": 10.099235279566798,
+      "expected_rms_ppm": 10.099235870061337,
+      "relative": 5.846922934704679e-08
+    },
+    {
+      "j": 412,
+      "measured_std_ppm": 10.091676412191225,
+      "expected_rms_ppm": 10.09167703021401,
+      "relative": 6.124084062086865e-08
+    },
+    {
+      "j": 414,
+      "measured_std_ppm": 10.08445061536937,
+      "expected_rms_ppm": 10.084451311919528,
+      "relative": 6.907169625147702e-08
+    },
+    {
+      "j": 416,
+      "measured_std_ppm": 10.077557193194256,
+      "expected_rms_ppm": 10.07755783643115,
+      "relative": 6.382864825571488e-08
+    },
+    {
+      "j": 418,
+      "measured_std_ppm": 10.070994750409183,
+      "expected_rms_ppm": 10.070995433055998,
+      "relative": 6.778344996405394e-08
+    },
+    {
+      "j": 420,
+      "measured_std_ppm": 10.064762329337288,
+      "expected_rms_ppm": 10.064763071310775,
+      "relative": 7.371991583848825e-08
+    },
+    {
+      "j": 422,
+      "measured_std_ppm": 10.058859520693803,
+      "expected_rms_ppm": 10.058860181225333,
+      "relative": 6.566663801610417e-08
+    },
+    {
+      "j": 424,
+      "measured_std_ppm": 10.053286012285783,
+      "expected_rms_ppm": 10.053286818888004,
+      "relative": 8.023268771584213e-08
+    },
+    {
+      "j": 426,
+      "measured_std_ppm": 10.048043067550742,
+      "expected_rms_ppm": 10.048043656837905,
+      "relative": 5.864695484802951e-08
+    },
+    {
+      "j": 428,
+      "measured_std_ppm": 10.043131111991814,
+      "expected_rms_ppm": 10.043131804030555,
+      "relative": 6.890666726100392e-08
+    },
+    {
+      "j": 430,
+      "measured_std_ppm": 10.038551788474127,
+      "expected_rms_ppm": 10.038552484279744,
+      "relative": 6.93133416218572e-08
+    },
+    {
+      "j": 432,
+      "measured_std_ppm": 10.034305970658659,
+      "expected_rms_ppm": 10.034306621948696,
+      "relative": 6.49063319757559e-08
+    },
+    {
+      "j": 434,
+      "measured_std_ppm": 10.030393782628309,
+      "expected_rms_ppm": 10.030394396518247,
+      "relative": 6.120297102452099e-08
+    },
+    {
+      "j": 436,
+      "measured_std_ppm": 10.026813913665022,
+      "expected_rms_ppm": 10.026814831804089,
+      "relative": 9.15683676661061e-08
+    },
+    {
+      "j": 438,
+      "measured_std_ppm": 10.023564592917117,
+      "expected_rms_ppm": 10.023565480560903,
+      "relative": 8.855569288979126e-08
+    },
+    {
+      "j": 440,
+      "measured_std_ppm": 10.020641548663848,
+      "expected_rms_ppm": 10.020642251801018,
+      "relative": 7.01688726012506e-08
+    },
+    {
+      "j": 442,
+      "measured_std_ppm": 10.01803844923575,
+      "expected_rms_ppm": 10.01803940830744,
+      "relative": 9.573446968502708e-08
+    },
+    {
+      "j": 444,
+      "measured_std_ppm": 10.015748959485663,
+      "expected_rms_ppm": 10.015749738327191,
+      "relative": 7.776168020612317e-08
+    },
+    {
+      "j": 446,
+      "measured_std_ppm": 10.01376411856259,
+      "expected_rms_ppm": 10.013764881536185,
+      "relative": 7.619248154622227e-08
+    },
+    {
+      "j": 448,
+      "measured_std_ppm": 10.0120748816071,
+      "expected_rms_ppm": 10.012075768323179,
+      "relative": 8.856465916196044e-08
+    },
+    {
+      "j": 450,
+      "measured_std_ppm": 10.010672241065613,
+      "expected_rms_ppm": 10.010673116063316,
+      "relative": 8.74064802758312e-08
+    },
+    {
+      "j": 452,
+      "measured_std_ppm": 10.009547131395511,
+      "expected_rms_ppm": 10.00954791834914,
+      "relative": 7.862029693939121e-08
+    },
+    {
+      "j": 454,
+      "measured_std_ppm": 10.008691075355987,
+      "expected_rms_ppm": 10.008691864065922,
+      "relative": 7.880249941472073e-08
+    },
+    {
+      "j": 456,
+      "measured_std_ppm": 10.008096524325452,
+      "expected_rms_ppm": 10.008097632519084,
+      "relative": 1.1072969829939439e-07
+    },
+    {
+      "j": 458,
+      "measured_std_ppm": 10.007758247786235,
+      "expected_rms_ppm": 10.007759027211808,
+      "relative": 7.788212830206476e-08
+    },
+    {
+      "j": 460,
+      "measured_std_ppm": 10.007670063080855,
+      "expected_rms_ppm": 10.007670932084665,
+      "relative": 8.68337712844891e-08
+    },
+    {
+      "j": 462,
+      "measured_std_ppm": 10.007828108773031,
+      "expected_rms_ppm": 10.007829097220792,
+      "relative": 9.87674501073954e-08
+    },
+    {
+      "j": 464,
+      "measured_std_ppm": 10.008228803870203,
+      "expected_rms_ppm": 10.008229783130588,
+      "relative": 9.784551369129701e-08
+    },
+    {
+      "j": 466,
+      "measured_std_ppm": 10.008868304235902,
+      "expected_rms_ppm": 10.008869310889589,
+      "relative": 1.0057616450787066e-07
+    },
+    {
+      "j": 468,
+      "measured_std_ppm": 10.009742747782722,
+      "expected_rms_ppm": 10.009743577302011,
+      "relative": 8.287118269389993e-08
+    },
+    {
+      "j": 470,
+      "measured_std_ppm": 10.01084645781098,
+      "expected_rms_ppm": 10.01084759843904,
+      "relative": 1.1393920940072633e-07
+    },
+    {
+      "j": 472,
+      "measured_std_ppm": 10.012174151634808,
+      "expected_rms_ppm": 10.012175140915824,
+      "relative": 9.880780171833692e-08
+    },
+    {
+      "j": 474,
+      "measured_std_ppm": 10.013717525802305,
+      "expected_rms_ppm": 10.013718488744304,
+      "relative": 9.616227991671167e-08
+    },
+    {
+      "j": 476,
+      "measured_std_ppm": 10.015467384131489,
+      "expected_rms_ppm": 10.015468376109613,
+      "relative": 9.904460651632974e-08
+    },
+    {
+      "j": 478,
+      "measured_std_ppm": 10.017413039313269,
+      "expected_rms_ppm": 10.0174140952816,
+      "relative": 1.0541326544988294e-07
+    },
+    {
+      "j": 480,
+      "measured_std_ppm": 10.019542583036198,
+      "expected_rms_ppm": 10.019543766830918,
+      "relative": 1.1814856515357519e-07
+    },
+    {
+      "j": 482,
+      "measured_std_ppm": 10.02184381825849,
+      "expected_rms_ppm": 10.021844739174936,
+      "relative": 9.189091121353243e-08
+    },
+    {
+      "j": 484,
+      "measured_std_ppm": 10.02430307992547,
+      "expected_rms_ppm": 10.024304068741461,
+      "relative": 9.864185923635915e-08
+    },
+    {
+      "j": 486,
+      "measured_std_ppm": 10.026908057125736,
+      "expected_rms_ppm": 10.026909022608553,
+      "relative": 9.628917696513639e-08
+    },
+    {
+      "j": 488,
+      "measured_std_ppm": 10.029646524515796,
+      "expected_rms_ppm": 10.029647543423476,
+      "relative": 1.0158957985950678e-07
+    },
+    {
+      "j": 490,
+      "measured_std_ppm": 10.032507679973282,
+      "expected_rms_ppm": 10.032508621842391,
+      "relative": 9.388171440249948e-08
+    },
+    {
+      "j": 492,
+      "measured_std_ppm": 10.035481562928512,
+      "expected_rms_ppm": 10.035482533846961,
+      "relative": 9.67485566105708e-08
+    },
+    {
+      "j": 494,
+      "measured_std_ppm": 10.038559957742267,
+      "expected_rms_ppm": 10.038560917455893,
+      "relative": 9.56027097487322e-08
+    },
+    {
+      "j": 496,
+      "measured_std_ppm": 10.041735580924975,
+      "expected_rms_ppm": 10.04173668334296,
+      "relative": 1.0978359810120963e-07
+    },
+    {
+      "j": 498,
+      "measured_std_ppm": 10.045002828313578,
+      "expected_rms_ppm": 10.045003774186052,
+      "relative": 9.416347623858456e-08
+    },
+    {
+      "j": 500,
+      "measured_std_ppm": 10.048356052639186,
+      "expected_rms_ppm": 10.048356805711073,
+      "relative": 7.494477971548008e-08
+    },
+    {
+      "j": 502,
+      "measured_std_ppm": 10.05178968079607,
+      "expected_rms_ppm": 10.05179063619305,
+      "relative": 9.504744136190624e-08
+    },
+    {
+      "j": 504,
+      "measured_std_ppm": 10.05529891128246,
+      "expected_rms_ppm": 10.055299919047958,
+      "relative": 1.0022232110884488e-07
+    },
+    {
+      "j": 506,
+      "measured_std_ppm": 10.058877721950457,
+      "expected_rms_ppm": 10.058878694267065,
+      "relative": 9.666252442919188e-08
+    },
+    {
+      "j": 508,
+      "measured_std_ppm": 10.062519138145522,
+      "expected_rms_ppm": 10.062520068824929,
+      "relative": 9.248969456976397e-08
+    },
+    {
+      "j": 510,
+      "measured_std_ppm": 10.066215136155568,
+      "expected_rms_ppm": 10.066216024663644,
+      "relative": 8.826634301239977e-08
+    },
+    {
+      "j": 512,
+      "measured_std_ppm": 10.06995643733139,
+      "expected_rms_ppm": 10.069957376943847,
+      "relative": 9.330848405042502e-08
+    },
+    {
+      "j": 514,
+      "measured_std_ppm": 10.073732832291082,
+      "expected_rms_ppm": 10.073733886970501,
+      "relative": 1.0469597777618134e-07
+    },
+    {
+      "j": 516,
+      "measured_std_ppm": 10.077533473773919,
+      "expected_rms_ppm": 10.077534515792847,
+      "relative": 1.0340018452570376e-07
+    },
+    {
+      "j": 518,
+      "measured_std_ppm": 10.081347068033718,
+      "expected_rms_ppm": 10.08134778814023,
+      "relative": 7.142958724504211e-08
+    },
+    {
+      "j": 520,
+      "measured_std_ppm": 10.08516114052356,
+      "expected_rms_ppm": 10.085162223974123,
+      "relative": 1.0743015721459415e-07
+    },
+    {
+      "j": 522,
+      "measured_std_ppm": 10.088965839108928,
+      "expected_rms_ppm": 10.088966787869554,
+      "relative": 9.403942402563814e-08
+    },
+    {
+      "j": 524,
+      "measured_std_ppm": 10.092750268098973,
+      "expected_rms_ppm": 10.092751305370623,
+      "relative": 1.0277392348267966e-07
+    },
+    {
+      "j": 526,
+      "measured_std_ppm": 10.096505710707849,
+      "expected_rms_ppm": 10.09650680034732,
+      "relative": 1.0792242244317407e-07
+    },
+    {
+      "j": 528,
+      "measured_std_ppm": 10.100224496614656,
+      "expected_rms_ppm": 10.100225717466058,
+      "relative": 1.2087367518009984e-07
+    },
+    {
+      "j": 530,
+      "measured_std_ppm": 10.103901003528343,
+      "expected_rms_ppm": 10.103902007838494,
+      "relative": 9.939824741067582e-08
+    },
+    {
+      "j": 532,
+      "measured_std_ppm": 10.107529981688513,
+      "expected_rms_ppm": 10.107531071988213,
+      "relative": 1.0787003190682043e-07
+    },
+    {
+      "j": 534,
+      "measured_std_ppm": 10.111108322865501,
+      "expected_rms_ppm": 10.111109570538437,
+      "relative": 1.2339624322343923e-07
+    },
+    {
+      "j": 536,
+      "measured_std_ppm": 10.114633878083122,
+      "expected_rms_ppm": 10.11463512758718,
+      "relative": 1.235342690364405e-07
+    },
+    {
+      "j": 538,
+      "measured_std_ppm": 10.118104698787207,
+      "expected_rms_ppm": 10.118105962971672,
+      "relative": 1.2494279766350758e-07
+    },
+    {
+      "j": 540,
+      "measured_std_ppm": 10.121519559481781,
+      "expected_rms_ppm": 10.121520496348388,
+      "relative": 9.256184463346528e-08
+    },
+    {
+      "j": 542,
+      "measured_std_ppm": 10.124875824383036,
+      "expected_rms_ppm": 10.124876967609394,
+      "relative": 1.1291261725610013e-07
+    },
+    {
+      "j": 544,
+      "measured_std_ppm": 10.128171913310526,
+      "expected_rms_ppm": 10.128173114618585,
+      "relative": 1.1861053772488361e-07
+    },
+    {
+      "j": 546,
+      "measured_std_ppm": 10.131404705598424,
+      "expected_rms_ppm": 10.131405941174929,
+      "relative": 1.2195508825030288e-07
+    },
+    {
+      "j": 548,
+      "measured_std_ppm": 10.134570459052675,
+      "expected_rms_ppm": 10.134571596591893,
+      "relative": 1.1224344387272822e-07
+    },
+    {
+      "j": 550,
+      "measured_std_ppm": 10.137664068987199,
+      "expected_rms_ppm": 10.137665374777598,
+      "relative": 1.2880582955787645e-07
+    },
+    {
+      "j": 552,
+      "measured_std_ppm": 10.140680496378453,
+      "expected_rms_ppm": 10.140681826840122,
+      "relative": 1.3120041553182915e-07
+    },
+    {
+      "j": 554,
+      "measured_std_ppm": 10.143613578784462,
+      "expected_rms_ppm": 10.143614968636674,
+      "relative": 1.3701744561167573e-07
+    },
+    {
+      "j": 556,
+      "measured_std_ppm": 10.146457325642032,
+      "expected_rms_ppm": 10.14645855473627,
+      "relative": 1.2113529379575994e-07
+    },
+    {
+      "j": 558,
+      "measured_std_ppm": 10.149205364679762,
+      "expected_rms_ppm": 10.149206384014208,
+      "relative": 1.0043489195865618e-07
+    },
+    {
+      "j": 560,
+      "measured_std_ppm": 10.151851239512736,
+      "expected_rms_ppm": 10.151852600114553,
+      "relative": 1.3402497767156518e-07
+    },
+    {
+      "j": 562,
+      "measured_std_ppm": 10.154390486751222,
+      "expected_rms_ppm": 10.154391952361198,
+      "relative": 1.4433261819046805e-07
+    },
+    {
+      "j": 564,
+      "measured_std_ppm": 10.156818633638064,
+      "expected_rms_ppm": 10.156819988923646,
+      "relative": 1.3343601468207567e-07
+    },
+    {
+      "j": 566,
+      "measured_std_ppm": 10.159131690309875,
+      "expected_rms_ppm": 10.15913316327754,
+      "relative": 1.449895026262027e-07
+    },
+    {
+      "j": 568,
+      "measured_std_ppm": 10.161327430729992,
+      "expected_rms_ppm": 10.161328846056005,
+      "relative": 1.3928552400344074e-07
+    },
+    {
+      "j": 570,
+      "measured_std_ppm": 10.163403908248183,
+      "expected_rms_ppm": 10.163405245918891,
+      "relative": 1.3161639000891512e-07
+    },
+    {
+      "j": 572,
+      "measured_std_ppm": 10.16535993125961,
+      "expected_rms_ppm": 10.165361253722347,
+      "relative": 1.3009500632321647e-07
+    },
+    {
+      "j": 574,
+      "measured_std_ppm": 10.167194849826075,
+      "expected_rms_ppm": 10.167196232853245,
+      "relative": 1.3602837389825595e-07
+    },
+    {
+      "j": 576,
+      "measured_std_ppm": 10.168908509020097,
+      "expected_rms_ppm": 10.16890978418619,
+      "relative": 1.2539850591242185e-07
+    },
+    {
+      "j": 578,
+      "measured_std_ppm": 10.170500354202334,
+      "expected_rms_ppm": 10.170501516186,
+      "relative": 1.1425038037859991e-07
+    },
+    {
+      "j": 580,
+      "measured_std_ppm": 10.171969858924701,
+      "expected_rms_ppm": 10.171970849099385,
+      "relative": 9.734344486034274e-08
+    },
+    {
+      "j": 582,
+      "measured_std_ppm": 10.173315780086444,
+      "expected_rms_ppm": 10.17331687726015,
+      "relative": 1.0784817972009364e-07
+    },
+    {
+      "j": 584,
+      "measured_std_ppm": 10.17453705110816,
+      "expected_rms_ppm": 10.174538305947488,
+      "relative": 1.233313285942117e-07
+    },
+    {
+      "j": 586,
+      "measured_std_ppm": 10.175632193035177,
+      "expected_rms_ppm": 10.175633469941571,
+      "relative": 1.2548667338574404e-07
+    },
+    {
+      "j": 588,
+      "measured_std_ppm": 10.176599180224825,
+      "expected_rms_ppm": 10.176600431032167,
+      "relative": 1.229101359578877e-07
+    },
+    {
+      "j": 590,
+      "measured_std_ppm": 10.177435884484984,
+      "expected_rms_ppm": 10.177437142400821,
+      "relative": 1.2359848744480928e-07
+    },
+    {
+      "j": 592,
+      "measured_std_ppm": 10.17814044164653,
+      "expected_rms_ppm": 10.178141660062089,
+      "relative": 1.1970903912583708e-07
+    },
+    {
+      "j": 594,
+      "measured_std_ppm": 10.17871118881606,
+      "expected_rms_ppm": 10.178712376245505,
+      "relative": 1.1665811960881456e-07
+    },
+    {
+      "j": 596,
+      "measured_std_ppm": 10.179147161319818,
+      "expected_rms_ppm": 10.179148247259295,
+      "relative": 1.0668274497138697e-07
+    },
+    {
+      "j": 598,
+      "measured_std_ppm": 10.179447667910074,
+      "expected_rms_ppm": 10.179448989182049,
+      "relative": 1.2979798580392554e-07
+    },
+    {
+      "j": 600,
+      "measured_std_ppm": 10.179613984642547,
+      "expected_rms_ppm": 10.179615218506665,
+      "relative": 1.212093082569865e-07
+    },
+    {
+      "j": 602,
+      "measured_std_ppm": 10.179647444334869,
+      "expected_rms_ppm": 10.17964852111466,
+      "relative": 1.057776983781622e-07
+    },
+    {
+      "j": 604,
+      "measured_std_ppm": 10.179550210315659,
+      "expected_rms_ppm": 10.179551440933658,
+      "relative": 1.2089118128777443e-07
+    },
+    {
+      "j": 606,
+      "measured_std_ppm": 10.17932613872309,
+      "expected_rms_ppm": 10.179327388406731,
+      "relative": 1.2276681893297337e-07
+    },
+    {
+      "j": 608,
+      "measured_std_ppm": 10.178979289640006,
+      "expected_rms_ppm": 10.178980477499875,
+      "relative": 1.1669733246399971e-07
+    },
+    {
+      "j": 610,
+      "measured_std_ppm": 10.178514072871257,
+      "expected_rms_ppm": 10.178515307464249,
+      "relative": 1.2129401527616324e-07
+    },
+    {
+      "j": 612,
+      "measured_std_ppm": 10.177935512904257,
+      "expected_rms_ppm": 10.177936711171421,
+      "relative": 1.1773183483665406e-07
+    },
+    {
+      "j": 614,
+      "measured_std_ppm": 10.177248208688564,
+      "expected_rms_ppm": 10.177249495000465,
+      "relative": 1.263909175097666e-07
+    },
+    {
+      "j": 616,
+      "measured_std_ppm": 10.176457037015586,
+      "expected_rms_ppm": 10.176458195701041,
+      "relative": 1.1385940301700259e-07
+    },
+    {
+      "j": 618,
+      "measured_std_ppm": 10.17556560889585,
+      "expected_rms_ppm": 10.175566877413466,
+      "relative": 1.2466309062819647e-07
+    },
+    {
+      "j": 620,
+      "measured_std_ppm": 10.174577811308628,
+      "expected_rms_ppm": 10.174578987406793,
+      "relative": 1.1559182611087238e-07
+    },
+    {
+      "j": 622,
+      "measured_std_ppm": 10.173496095818344,
+      "expected_rms_ppm": 10.173497282655251,
+      "relative": 1.166596771406958e-07
+    },
+    {
+      "j": 624,
+      "measured_std_ppm": 10.17232258836288,
+      "expected_rms_ppm": 10.172323831842803,
+      "relative": 1.2224148027151216e-07
+    },
+    {
+      "j": 626,
+      "measured_std_ppm": 10.171059023789045,
+      "expected_rms_ppm": 10.171060089587643,
+      "relative": 1.0478736611752026e-07
+    },
+    {
+      "j": 628,
+      "measured_std_ppm": 10.169705793807541,
+      "expected_rms_ppm": 10.169707032436508,
+      "relative": 1.2179593400496458e-07
+    },
+    {
+      "j": 630,
+      "measured_std_ppm": 10.16826434818249,
+      "expected_rms_ppm": 10.168265340229821,
+      "relative": 9.756308461117413e-08
+    },
+    {
+      "j": 632,
+      "measured_std_ppm": 10.166734423290917,
+      "expected_rms_ppm": 10.16673560235882,
+      "relative": 1.159731056743496e-07
+    },
+    {
+      "j": 634,
+      "measured_std_ppm": 10.16511733926776,
+      "expected_rms_ppm": 10.165118526585495,
+      "relative": 1.1680313738438031e-07
+    },
+    {
+      "j": 636,
+      "measured_std_ppm": 10.163414100145921,
+      "expected_rms_ppm": 10.163415128591254,
+      "relative": 1.0119092053173517e-07
+    },
+    {
+      "j": 638,
+      "measured_std_ppm": 10.161625886987146,
+      "expected_rms_ppm": 10.161626883128235,
+      "relative": 9.802968570227222e-08
+    },
+    {
+      "j": 640,
+      "measured_std_ppm": 10.15975474742513,
+      "expected_rms_ppm": 10.159755822213151,
+      "relative": 1.0578876508127166e-07
+    },
+    {
+      "j": 642,
+      "measured_std_ppm": 10.157803625136026,
+      "expected_rms_ppm": 10.15780457169285,
+      "relative": 9.318517768530654e-08
+    },
+    {
+      "j": 644,
+      "measured_std_ppm": 10.155775308687222,
+      "expected_rms_ppm": 10.155776324074298,
+      "relative": 9.998123662313674e-08
+    },
+    {
+      "j": 646,
+      "measured_std_ppm": 10.153673673987402,
+      "expected_rms_ppm": 10.153674752054823,
+      "relative": 1.0617509882404619e-07
+    },
+    {
+      "j": 648,
+      "measured_std_ppm": 10.151502680516355,
+      "expected_rms_ppm": 10.151503873046455,
+      "relative": 1.1747324479838284e-07
+    },
+    {
+      "j": 650,
+      "measured_std_ppm": 10.149266998189377,
+      "expected_rms_ppm": 10.149267879590255,
+      "relative": 8.68437889378626e-08
+    },
+    {
+      "j": 652,
+      "measured_std_ppm": 10.146970059994278,
+      "expected_rms_ppm": 10.146970953483269,
+      "relative": 8.805475004702856e-08
+    },
+    {
+      "j": 654,
+      "measured_std_ppm": 10.144616139220037,
+      "expected_rms_ppm": 10.144617082457739,
+      "relative": 9.29791330595009e-08
+    },
+    {
+      "j": 656,
+      "measured_std_ppm": 10.142208938423067,
+      "expected_rms_ppm": 10.142209897329048,
+      "relative": 9.45460595369596e-08
+    },
+    {
+      "j": 658,
+      "measured_std_ppm": 10.139751510730944,
+      "expected_rms_ppm": 10.139752544832202,
+      "relative": 1.0198486144474828e-07
+    },
+    {
+      "j": 660,
+      "measured_std_ppm": 10.137246590674703,
+      "expected_rms_ppm": 10.137247607236413,
+      "relative": 1.0027985397620398e-07
+    },
+    {
+      "j": 662,
+      "measured_std_ppm": 10.134696157804711,
+      "expected_rms_ppm": 10.134697074734973,
+      "relative": 9.047436300146927e-08
+    },
+    {
+      "j": 664,
+      "measured_std_ppm": 10.132101317860718,
+      "expected_rms_ppm": 10.132102371103093,
+      "relative": 1.039510199030147e-07
+    },
+    {
+      "j": 666,
+      "measured_std_ppm": 10.129463315647675,
+      "expected_rms_ppm": 10.12946442776972,
+      "relative": 1.0979080422579557e-07
+    },
+    {
+      "j": 668,
+      "measured_std_ppm": 10.126782825752294,
+      "expected_rms_ppm": 10.126783796791587,
+      "relative": 9.588822202921676e-08
+    },
+    {
+      "j": 670,
+      "measured_std_ppm": 10.124059920278627,
+      "expected_rms_ppm": 10.124060789690443,
+      "relative": 8.587579958252434e-08
+    },
+    {
+      "j": 672,
+      "measured_std_ppm": 10.121294699465377,
+      "expected_rms_ppm": 10.121295627027207,
+      "relative": 9.164457437371709e-08
+    },
+    {
+      "j": 674,
+      "measured_std_ppm": 10.118487561249768,
+      "expected_rms_ppm": 10.118488583093573,
+      "relative": 1.0098779035239147e-07
+    },
+    {
+      "j": 676,
+      "measured_std_ppm": 10.115639332558386,
+      "expected_rms_ppm": 10.115640111191025,
+      "relative": 7.697314563515079e-08
+    },
+    {
+      "j": 678,
+      "measured_std_ppm": 10.112750179743253,
+      "expected_rms_ppm": 10.11275093747042,
+      "relative": 7.492789755314533e-08
+    },
+    {
+      "j": 680,
+      "measured_std_ppm": 10.109821138636512,
+      "expected_rms_ppm": 10.109822114920139,
+      "relative": 9.656783428457771e-08
+    },
+    {
+      "j": 682,
+      "measured_std_ppm": 10.106854142787414,
+      "expected_rms_ppm": 10.10685503341708,
+      "relative": 8.812134566493768e-08
+    },
+    {
+      "j": 684,
+      "measured_std_ppm": 10.103850543728159,
+      "expected_rms_ppm": 10.103851386337167,
+      "relative": 8.3394833927386e-08
+    },
+    {
+      "j": 686,
+      "measured_std_ppm": 10.10081227682725,
+      "expected_rms_ppm": 10.1008130985985,
+      "relative": 8.135694051780717e-08
+    },
+    {
+      "j": 688,
+      "measured_std_ppm": 10.09774128888766,
+      "expected_rms_ppm": 10.097742224755905,
+      "relative": 9.268094036674057e-08
+    },
+    {
+      "j": 690,
+      "measured_std_ppm": 10.09463999182147,
+      "expected_rms_ppm": 10.094640828534331,
+      "relative": 8.288683817081477e-08
+    },
+    {
+      "j": 692,
+      "measured_std_ppm": 10.09151008568437,
+      "expected_rms_ppm": 10.091510856741937,
+      "relative": 7.640655386165207e-08
+    },
+    {
+      "j": 694,
+      "measured_std_ppm": 10.088353164347573,
+      "expected_rms_ppm": 10.088354020731344,
+      "relative": 8.488835434583564e-08
+    },
+    {
+      "j": 696,
+      "measured_std_ppm": 10.085170943948956,
+      "expected_rms_ppm": 10.085171697501474,
+      "relative": 7.471885865584227e-08
+    },
+    {
+      "j": 698,
+      "measured_std_ppm": 10.081964090975234,
+      "expected_rms_ppm": 10.08196486030044,
+      "relative": 7.63070707732183e-08
+    },
+    {
+      "j": 700,
+      "measured_std_ppm": 10.078733408597865,
+      "expected_rms_ppm": 10.078734045456363,
+      "relative": 6.318834244734006e-08
+    },
+    {
+      "j": 702,
+      "measured_std_ppm": 10.075478653547004,
+      "expected_rms_ppm": 10.075479358459418,
+      "relative": 6.99631640399545e-08
+    },
+    {
+      "j": 704,
+      "measured_std_ppm": 10.072199901942522,
+      "expected_rms_ppm": 10.072200518419937,
+      "relative": 6.120583218027775e-08
+    },
+    {
+      "j": 706,
+      "measured_std_ppm": 10.068896340355957,
+      "expected_rms_ppm": 10.06889693631369,
+      "relative": 5.9187986178876884e-08
+    },
+    {
+      "j": 708,
+      "measured_std_ppm": 10.065567135501547,
+      "expected_rms_ppm": 10.065567819246198,
+      "relative": 6.792906892538753e-08
+    },
+    {
+      "j": 710,
+      "measured_std_ppm": 10.06221161989874,
+      "expected_rms_ppm": 10.062212290608224,
+      "relative": 6.665626450796935e-08
+    },
+    {
+      "j": 712,
+      "measured_std_ppm": 10.058828978575344,
+      "expected_rms_ppm": 10.058829514653713,
+      "relative": 5.329430907696775e-08
+    },
+    {
+      "j": 714,
+      "measured_std_ppm": 10.055418216154795,
+      "expected_rms_ppm": 10.055418813804275,
+      "relative": 5.943556313781073e-08
+    },
+    {
+      "j": 716,
+      "measured_std_ppm": 10.051979300828288,
+      "expected_rms_ppm": 10.051979767859274,
+      "relative": 4.646159235122127e-08
+    },
+    {
+      "j": 718,
+      "measured_std_ppm": 10.048511979294435,
+      "expected_rms_ppm": 10.048512286153047,
+      "relative": 3.053771568950481e-08
+    },
+    {
+      "j": 720,
+      "measured_std_ppm": 10.045016075353743,
+      "expected_rms_ppm": 10.04501664634918,
+      "relative": 5.6843652673777e-08
+    },
+    {
+      "j": 722,
+      "measured_std_ppm": 10.041493173801301,
+      "expected_rms_ppm": 10.041493496728814,
+      "relative": 3.215931099198599e-08
+    },
+    {
+      "j": 724,
+      "measured_std_ppm": 10.037943420411878,
+      "expected_rms_ppm": 10.037943822210098,
+      "relative": 4.00279406287396e-08
+    },
+    {
+      "j": 726,
+      "measured_std_ppm": 10.034368500972736,
+      "expected_rms_ppm": 10.034368877615513,
+      "relative": 3.753527322292172e-08
+    },
+    {
+      "j": 728,
+      "measured_std_ppm": 10.030769621390718,
+      "expected_rms_ppm": 10.030770094588268,
+      "relative": 4.7174598338806106e-08
+    },
+    {
+      "j": 730,
+      "measured_std_ppm": 10.027148538549321,
+      "expected_rms_ppm": 10.02714897080097,
+      "relative": 4.3108130842739456e-08
+    },
+    {
+      "j": 732,
+      "measured_std_ppm": 10.023506457973236,
+      "expected_rms_ppm": 10.023506951518005,
+      "relative": 4.9238731647527345e-08
+    },
+    {
+      "j": 734,
+      "measured_std_ppm": 10.019844939957107,
+      "expected_rms_ppm": 10.019845314065893,
+      "relative": 3.733678266559792e-08
+    },
+    {
+      "j": 736,
+      "measured_std_ppm": 10.016164690185368,
+      "expected_rms_ppm": 10.016165065319713,
+      "relative": 3.7452891676892364e-08
+    },
+    {
+      "j": 738,
+      "measured_std_ppm": 10.012466366210461,
+      "expected_rms_ppm": 10.012466860996357,
+      "relative": 4.9416982061956105e-08
+    },
+    {
+      "j": 740,
+      "measured_std_ppm": 10.008750903834823,
+      "expected_rms_ppm": 10.008750953502048,
+      "relative": 4.962379951400919e-09
+    },
+    {
+      "j": 742,
+      "measured_std_ppm": 10.005016799213571,
+      "expected_rms_ppm": 10.005017172513895,
+      "relative": 3.731131270612309e-08
+    },
+    {
+      "j": 744,
+      "measured_std_ppm": 10.001264463514337,
+      "expected_rms_ppm": 10.001264939625218,
+      "relative": 4.7605066333389345e-08
+    },
+    {
+      "j": 746,
+      "measured_std_ppm": 9.997493000767998,
+      "expected_rms_ppm": 9.997493315508397,
+      "relative": 3.148193139512756e-08
+    },
+    {
+      "j": 748,
+      "measured_std_ppm": 9.993700773739825,
+      "expected_rms_ppm": 9.99370107539668,
+      "relative": 3.018469874049856e-08
+    },
+    {
+      "j": 750,
+      "measured_std_ppm": 9.989886508899827,
+      "expected_rms_ppm": 9.989886806477845,
+      "relative": 2.9787926791868813e-08
+    },
+    {
+      "j": 752,
+      "measured_std_ppm": 9.986048796949017,
+      "expected_rms_ppm": 9.986049019200873,
+      "relative": 2.2256235188145013e-08
+    },
+    {
+      "j": 754,
+      "measured_std_ppm": 9.982185769200186,
+      "expected_rms_ppm": 9.982186263635246,
+      "relative": 4.953174048694109e-08
+    },
+    {
+      "j": 756,
+      "measured_std_ppm": 9.978296858991973,
+      "expected_rms_ppm": 9.978297241935891,
+      "relative": 3.8377682032297855e-08
+    },
+    {
+      "j": 758,
+      "measured_std_ppm": 9.97438056976677,
+      "expected_rms_ppm": 9.974380908633465,
+      "relative": 3.3973707069812065e-08
+    },
+    {
+      "j": 760,
+      "measured_std_ppm": 9.970436116070848,
+      "expected_rms_ppm": 9.970436551802475,
+      "relative": 4.370236195150312e-08
+    },
+    {
+      "j": 762,
+      "measured_std_ppm": 9.966463394608823,
+      "expected_rms_ppm": 9.96646385001994,
+      "relative": 4.569435296808422e-08
+    },
+    {
+      "j": 764,
+      "measured_std_ppm": 9.962462593584013,
+      "expected_rms_ppm": 9.962462902236322,
+      "relative": 3.0981526566442597e-08
+    },
+    {
+      "j": 766,
+      "measured_std_ppm": 9.958433939766174,
+      "expected_rms_ppm": 9.958434230038012,
+      "relative": 2.9148341185170068e-08
+    },
+    {
+      "j": 768,
+      "measured_std_ppm": 9.954378566700194,
+      "expected_rms_ppm": 9.954378754081995,
+      "relative": 1.882405775699425e-08
+    },
+    {
+      "j": 770,
+      "measured_std_ppm": 9.950297475330267,
+      "expected_rms_ppm": 9.950297748537398,
+      "relative": 2.7457181528411922e-08
+    },
+    {
+      "j": 772,
+      "measured_std_ppm": 9.94619247888874,
+      "expected_rms_ppm": 9.94619277901267,
+      "relative": 3.0174754916956203e-08
+    },
+    {
+      "j": 774,
+      "measured_std_ppm": 9.94206523911966,
+      "expected_rms_ppm": 9.94206563055983,
+      "relative": 3.9372116789060385e-08
+    },
+    {
+      "j": 776,
+      "measured_std_ppm": 9.937917825296335,
+      "expected_rms_ppm": 9.937918232856335,
+      "relative": 4.101060102623677e-08
+    },
+    {
+      "j": 778,
+      "measured_std_ppm": 9.933752322343544,
+      "expected_rms_ppm": 9.93375258955217,
+      "relative": 2.6899061977836425e-08
+    },
+    {
+      "j": 780,
+      "measured_std_ppm": 9.929570515493669,
+      "expected_rms_ppm": 9.929570718068229,
+      "relative": 2.040113977752611e-08
+    },
+    {
+      "j": 782,
+      "measured_std_ppm": 9.925374355519304,
+      "expected_rms_ppm": 9.925374604923396,
+      "relative": 2.5127927405499406e-08
+    },
+    {
+      "j": 784,
+      "measured_std_ppm": 9.921166012754815,
+      "expected_rms_ppm": 9.921166180072001,
+      "relative": 1.686466921668739e-08
+    },
+    {
+      "j": 786,
+      "measured_std_ppm": 9.91694713455093,
+      "expected_rms_ppm": 9.91694731189747,
+      "relative": 1.78831784936051e-08
+    },
+    {
+      "j": 788,
+      "measured_std_ppm": 9.912719683937471,
+      "expected_rms_ppm": 9.912719822593846,
+      "relative": 1.3987722646824352e-08
+    },
+    {
+      "j": 790,
+      "measured_std_ppm": 9.908485607333404,
+      "expected_rms_ppm": 9.908485521835361,
+      "relative": 8.628769920804302e-09
+    },
+    {
+      "j": 792,
+      "measured_std_ppm": 9.904246118312772,
+      "expected_rms_ppm": 9.90424625503411,
+      "relative": 1.380431535746851e-08
+    },
+    {
+      "j": 794,
+      "measured_std_ppm": 9.90000384497398,
+      "expected_rms_ppm": 9.900003961241515,
+      "relative": 1.1744190731022286e-08
+    },
+    {
+      "j": 796,
+      "measured_std_ppm": 9.895760615806728,
+      "expected_rms_ppm": 9.895760734950679,
+      "relative": 1.2039898189541987e-08
+    },
+    {
+      "j": 798,
+      "measured_std_ppm": 9.891518804535652,
+      "expected_rms_ppm": 9.891518885755833,
+      "relative": 8.211092916710072e-09
+    },
+    {
+      "j": 800,
+      "measured_std_ppm": 9.887280857286369,
+      "expected_rms_ppm": 9.887280990030863,
+      "relative": 1.3425783595977236e-08
+    },
+    {
+      "j": 802,
+      "measured_std_ppm": 9.883049544603825,
+      "expected_rms_ppm": 9.883049929470323,
+      "relative": 3.894207767363156e-08
+    },
+    {
+      "j": 804,
+      "measured_std_ppm": 9.878828623258627,
+      "expected_rms_ppm": 9.878828912425316,
+      "relative": 2.9271353008120116e-08
+    },
+    {
+      "j": 806,
+      "measured_std_ppm": 9.874621338215816,
+      "expected_rms_ppm": 9.874621475365462,
+      "relative": 1.3889104200082159e-08
+    },
+    {
+      "j": 808,
+      "measured_std_ppm": 9.870431196193277,
+      "expected_rms_ppm": 9.870431463388256,
+      "relative": 2.7070243047155884e-08
+    },
+    {
+      "j": 810,
+      "measured_std_ppm": 9.866262613121613,
+      "expected_rms_ppm": 9.866262990348794,
+      "relative": 3.823404881586612e-08
+    },
+    {
+      "j": 812,
+      "measured_std_ppm": 9.862120148544406,
+      "expected_rms_ppm": 9.8621203807669,
+      "relative": 2.354691330808123e-08
+    },
+    {
+      "j": 814,
+      "measured_std_ppm": 9.858007914582961,
+      "expected_rms_ppm": 9.858008097063983,
+      "relative": 1.8510942667582242e-08
+    },
+    {
+      "j": 816,
+      "measured_std_ppm": 9.853930424598126,
+      "expected_rms_ppm": 9.8539306567877,
+      "relative": 2.3563142659277503e-08
+    },
+    {
+      "j": 818,
+      "measured_std_ppm": 9.849892200925952,
+      "expected_rms_ppm": 9.84989254522163,
+      "relative": 3.495425726640633e-08
+    },
+    {
+      "j": 820,
+      "measured_std_ppm": 9.845897925764456,
+      "expected_rms_ppm": 9.845898129103874,
+      "relative": 2.0652196064396833e-08
+    },
+    {
+      "j": 822,
+      "measured_std_ppm": 9.841951390472946,
+      "expected_rms_ppm": 9.841951577078786,
+      "relative": 1.8960247705201994e-08
+    },
+    {
+      "j": 824,
+      "measured_std_ppm": 9.838056427052994,
+      "expected_rms_ppm": 9.838056791998596,
+      "relative": 3.7095293392575e-08
+    },
+    {
+      "j": 826,
+      "measured_std_ppm": 9.834217140094859,
+      "expected_rms_ppm": 9.834217359324223,
+      "relative": 2.2292507395604844e-08
+    },
+    {
+      "j": 828,
+      "measured_std_ppm": 9.83043630082783,
+      "expected_rms_ppm": 9.830436514719928,
+      "relative": 2.1758148394113164e-08
+    },
+    {
+      "j": 830,
+      "measured_std_ppm": 9.826716815045685,
+      "expected_rms_ppm": 9.8267171325859,
+      "relative": 3.231396716874002e-08
+    },
+    {
+      "j": 832,
+      "measured_std_ppm": 9.823061512137105,
+      "expected_rms_ppm": 9.823061735828249,
+      "relative": 2.277203892120383e-08
+    },
+    {
+      "j": 834,
+      "measured_std_ppm": 9.819472231644331,
+      "expected_rms_ppm": 9.819472525732873,
+      "relative": 2.994952541524043e-08
+    },
+    {
+      "j": 836,
+      "measured_std_ppm": 9.815951004917572,
+      "expected_rms_ppm": 9.815951429488386,
+      "relative": 4.325314939546132e-08
+    },
+    {
+      "j": 838,
+      "measured_std_ppm": 9.812499865887416,
+      "expected_rms_ppm": 9.812500161783042,
+      "relative": 3.015496774505522e-08
+    },
+    {
+      "j": 840,
+      "measured_std_ppm": 9.80911998644405,
+      "expected_rms_ppm": 9.809120296052345,
+      "relative": 3.1563308966475745e-08
+    },
+    {
+      "j": 842,
+      "measured_std_ppm": 9.805813036300151,
+      "expected_rms_ppm": 9.805813340427298,
+      "relative": 3.10149842475127e-08
+    },
+    {
+      "j": 844,
+      "measured_std_ppm": 9.802580479059063,
+      "expected_rms_ppm": 9.802580813253106,
+      "relative": 3.409245474816913e-08
+    },
+    {
+      "j": 846,
+      "measured_std_ppm": 9.799424004347603,
+      "expected_rms_ppm": 9.79942431321462,
+      "relative": 3.151889416130871e-08
+    },
+    {
+      "j": 848,
+      "measured_std_ppm": 9.79634542632871,
+      "expected_rms_ppm": 9.79634557959381,
+      "relative": 1.5645129969321658e-08
+    },
+    {
+      "j": 850,
+      "measured_std_ppm": 9.793346460994327,
+      "expected_rms_ppm": 9.793346538951587,
+      "relative": 7.96022681104347e-09
+    },
+    {
+      "j": 852,
+      "measured_std_ppm": 9.790429180561476,
+      "expected_rms_ppm": 9.790429335508934,
+      "relative": 1.5826421062570262e-08
+    },
+    {
+      "j": 854,
+      "measured_std_ppm": 9.787595968552141,
+      "expected_rms_ppm": 9.787596343627447,
+      "relative": 3.8321493089910064e-08
+    },
+    {
+      "j": 856,
+      "measured_std_ppm": 9.784849946355967,
+      "expected_rms_ppm": 9.784850161976212,
+      "relative": 2.2036131586133934e-08
+    },
+    {
+      "j": 858,
+      "measured_std_ppm": 9.782193285657712,
+      "expected_rms_ppm": 9.782193590140748,
+      "relative": 3.112625335255359e-08
+    },
+    {
+      "j": 860,
+      "measured_std_ppm": 9.779629379236681,
+      "expected_rms_ppm": 9.779629589504143,
+      "relative": 2.1500554781006542e-08
+    },
+    {
+      "j": 862,
+      "measured_std_ppm": 9.77716077754267,
+      "expected_rms_ppm": 9.777161231145097,
+      "relative": 4.639408268669598e-08
+    },
+    {
+      "j": 864,
+      "measured_std_ppm": 9.774791325447135,
+      "expected_rms_ppm": 9.77479163419998,
+      "relative": 3.1586642190717384e-08
+    },
+    {
+      "j": 866,
+      "measured_std_ppm": 9.772523629267814,
+      "expected_rms_ppm": 9.772523898590306,
+      "relative": 2.755915406993381e-08
+    },
+    {
+      "j": 868,
+      "measured_std_ppm": 9.770360744070217,
+      "expected_rms_ppm": 9.770361036205642,
+      "relative": 2.990016689796704e-08
+    },
+    {
+      "j": 870,
+      "measured_std_ppm": 9.768305678597805,
+      "expected_rms_ppm": 9.768305904554818,
+      "relative": 2.313164793044109e-08
+    },
+    {
+      "j": 872,
+      "measured_std_ppm": 9.766360811508509,
+      "expected_rms_ppm": 9.766361146573475,
+      "relative": 3.4308066276800275e-08
+    },
+    {
+      "j": 874,
+      "measured_std_ppm": 9.764528736695492,
+      "expected_rms_ppm": 9.76452913973554,
+      "relative": 4.1275932671780424e-08
+    },
+    {
+      "j": 876,
+      "measured_std_ppm": 9.762811659603168,
+      "expected_rms_ppm": 9.762811956905717,
+      "relative": 3.045255303479877e-08
+    },
+    {
+      "j": 878,
+      "measured_std_ppm": 9.761211202128187,
+      "expected_rms_ppm": 9.761211340542499,
+      "relative": 1.4180034257904595e-08
+    },
+    {
+      "j": 880,
+      "measured_std_ppm": 9.759728273480595,
+      "expected_rms_ppm": 9.75972869097509,
+      "relative": 4.2777264286364414e-08
+    },
+    {
+      "j": 882,
+      "measured_std_ppm": 9.758364727753126,
+      "expected_rms_ppm": 9.758365068591848,
+      "relative": 3.492785116687713e-08
+    },
+    {
+      "j": 884,
+      "measured_std_ppm": 9.75712088975904,
+      "expected_rms_ppm": 9.757121208947853,
+      "relative": 3.271342086108575e-08
+    },
+    {
+      "j": 886,
+      "measured_std_ppm": 9.755997186784796,
+      "expected_rms_ppm": 9.755997549074424,
+      "relative": 3.7135067465499105e-08
+    },
+    {
+      "j": 888,
+      "measured_std_ppm": 9.754993794220812,
+      "expected_rms_ppm": 9.754994262693366,
+      "relative": 4.8023867660340613e-08
+    },
+    {
+      "j": 890,
+      "measured_std_ppm": 9.754110900598603,
+      "expected_rms_ppm": 9.754111301631962,
+      "relative": 4.111428986153243e-08
+    },
+    {
+      "j": 892,
+      "measured_std_ppm": 9.753347942382135,
+      "expected_rms_ppm": 9.753348440516938,
+      "relative": 5.107320888431133e-08
+    },
+    {
+      "j": 894,
+      "measured_std_ppm": 9.752705099095946,
+      "expected_rms_ppm": 9.752705321800315,
+      "relative": 2.2835137669652283e-08
+    },
+    {
+      "j": 896,
+      "measured_std_ppm": 9.752181011236905,
+      "expected_rms_ppm": 9.752181498327674,
+      "relative": 4.994685232073692e-08
+    },
+    {
+      "j": 898,
+      "measured_std_ppm": 9.751776032770886,
+      "expected_rms_ppm": 9.751776470980234,
+      "relative": 4.4936360965586175e-08
+    },
+    {
+      "j": 900,
+      "measured_std_ppm": 9.751489447958974,
+      "expected_rms_ppm": 9.751489719377137,
+      "relative": 2.783350749879787e-08
+    },
+    {
+      "j": 902,
+      "measured_std_ppm": 9.75132032196764,
+      "expected_rms_ppm": 9.751320724178077,
+      "relative": 4.124676533656668e-08
+    },
+    {
+      "j": 904,
+      "measured_std_ppm": 9.751268425071643,
+      "expected_rms_ppm": 9.75126898013875,
+      "relative": 5.69225511171112e-08
+    },
+    {
+      "j": 906,
+      "measured_std_ppm": 9.751333592698646,
+      "expected_rms_ppm": 9.75133399970241,
+      "relative": 4.173826517739343e-08
+    },
+    {
+      "j": 908,
+      "measured_std_ppm": 9.75151497633184,
+      "expected_rms_ppm": 9.751515307519654,
+      "relative": 3.396270253919198e-08
+    },
+    {
+      "j": 910,
+      "measured_std_ppm": 9.751811820163212,
+      "expected_rms_ppm": 9.751812426840086,
+      "relative": 6.221170456566227e-08
+    },
+    {
+      "j": 912,
+      "measured_std_ppm": 9.752224418483857,
+      "expected_rms_ppm": 9.752224859183022,
+      "relative": 4.5189602393413963e-08
+    },
+    {
+      "j": 914,
+      "measured_std_ppm": 9.752751776126646,
+      "expected_rms_ppm": 9.752752059046733,
+      "relative": 2.9009256663492522e-08
+    },
+    {
+      "j": 916,
+      "measured_std_ppm": 9.753392993287132,
+      "expected_rms_ppm": 9.753393405642116,
+      "relative": 4.227810435075696e-08
+    },
+    {
+      "j": 918,
+      "measured_std_ppm": 9.754147717504486,
+      "expected_rms_ppm": 9.754148173729753,
+      "relative": 4.677243559125799e-08
+    },
+    {
+      "j": 920,
+      "measured_std_ppm": 9.755014949296559,
+      "expected_rms_ppm": 9.755015505601863,
+      "relative": 5.7027618627358834e-08
+    },
+    {
+      "j": 922,
+      "measured_std_ppm": 9.755994090593298,
+      "expected_rms_ppm": 9.755994386091222,
+      "relative": 3.0288857644222844e-08
+    },
+    {
+      "j": 924,
+      "measured_std_ppm": 9.757083209137084,
+      "expected_rms_ppm": 9.757083622224725,
+      "relative": 4.2337204075870716e-08
+    },
+    {
+      "j": 926,
+      "measured_std_ppm": 9.758281403444153,
+      "expected_rms_ppm": 9.758281828790857,
+      "relative": 4.35882782090502e-08
+    },
+    {
+      "j": 928,
+      "measured_std_ppm": 9.759586931705366,
+      "expected_rms_ppm": 9.759587420683598,
+      "relative": 5.0102346604852244e-08
+    },
+    {
+      "j": 930,
+      "measured_std_ppm": 9.760998159260557,
+      "expected_rms_ppm": 9.760998612447267,
+      "relative": 4.6428314082191946e-08
+    },
+    {
+      "j": 932,
+      "measured_std_ppm": 9.762512871388688,
+      "expected_rms_ppm": 9.762513425004874,
+      "relative": 5.6708366114044395e-08
+    },
+    {
+      "j": 934,
+      "measured_std_ppm": 9.764129221702989,
+      "expected_rms_ppm": 9.764129699133084,
+      "relative": 4.889632876370342e-08
+    },
+    {
+      "j": 936,
+      "measured_std_ppm": 9.765844594022013,
+      "expected_rms_ppm": 9.765845114872937,
+      "relative": 5.333393238160511e-08
+    },
+    {
+      "j": 938,
+      "measured_std_ppm": 9.767656654832967,
+      "expected_rms_ppm": 9.76765721575626,
+      "relative": 5.742659481278167e-08
+    },
+    {
+      "j": 940,
+      "measured_std_ppm": 9.769562906152107,
+      "expected_rms_ppm": 9.769563436497952,
+      "relative": 5.4285521411401305e-08
+    },
+    {
+      "j": 942,
+      "measured_std_ppm": 9.771560586424885,
+      "expected_rms_ppm": 9.771561132662365,
+      "relative": 5.590073814953911e-08
+    },
+    {
+      "j": 944,
+      "measured_std_ppm": 9.773647090339901,
+      "expected_rms_ppm": 9.773647610762165,
+      "relative": 5.324749619006752e-08
+    },
+    {
+      "j": 946,
+      "measured_std_ppm": 9.775819626892376,
+      "expected_rms_ppm": 9.775820157287281,
+      "relative": 5.4255796078095386e-08
+    },
+    {
+      "j": 948,
+      "measured_std_ppm": 9.778075493876404,
+      "expected_rms_ppm": 9.778076065283818,
+      "relative": 5.8437611860640004e-08
+    },
+    {
+      "j": 950,
+      "measured_std_ppm": 9.780412118718731,
+      "expected_rms_ppm": 9.780412657296118,
+      "relative": 5.5066939008696636e-08
+    },
+    {
+      "j": 952,
+      "measured_std_ppm": 9.782826767435436,
+      "expected_rms_ppm": 9.78282730373555,
+      "relative": 5.4820564310276154e-08
+    },
+    {
+      "j": 954,
+      "measured_std_ppm": 9.785316904788441,
+      "expected_rms_ppm": 9.78531743602976,
+      "relative": 5.4289635786908264e-08
+    },
+    {
+      "j": 956,
+      "measured_std_ppm": 9.787880011725822,
+      "expected_rms_ppm": 9.787880554218008,
+      "relative": 5.542488823451208e-08
+    },
+    {
+      "j": 958,
+      "measured_std_ppm": 9.790513570948162,
+      "expected_rms_ppm": 9.790514228973839,
+      "relative": 6.721053269487243e-08
+    },
+    {
+      "j": 960,
+      "measured_std_ppm": 9.793215603306635,
+      "expected_rms_ppm": 9.793216098337766,
+      "relative": 5.054837204365725e-08
+    },
+    {
+      "j": 962,
+      "measured_std_ppm": 9.79598317217108,
+      "expected_rms_ppm": 9.795983859714816,
+      "relative": 7.018628711552566e-08
+    },
+    {
+      "j": 964,
+      "measured_std_ppm": 9.798814496178272,
+      "expected_rms_ppm": 9.798815257920962,
+      "relative": 7.773824384216255e-08
+    },
+    {
+      "j": 966,
+      "measured_std_ppm": 9.801707268003375,
+      "expected_rms_ppm": 9.80170807023919,
+      "relative": 8.18465322183215e-08
+    },
+    {
+      "j": 968,
+      "measured_std_ppm": 9.804659392035708,
+      "expected_rms_ppm": 9.80466008956288,
+      "relative": 7.114241240557817e-08
+    },
+    {
+      "j": 970,
+      "measured_std_ppm": 9.807668346374548,
+      "expected_rms_ppm": 9.807669106758775,
+      "relative": 7.752955555329066e-08
+    },
+    {
+      "j": 972,
+      "measured_std_ppm": 9.810732149401172,
+      "expected_rms_ppm": 9.810732893373993,
+      "relative": 7.583254268972439e-08
+    },
+    {
+      "j": 974,
+      "measured_std_ppm": 9.813848414355961,
+      "expected_rms_ppm": 9.813849185745152,
+      "relative": 7.860210360366437e-08
+    },
+    {
+      "j": 976,
+      "measured_std_ppm": 9.817014877120359,
+      "expected_rms_ppm": 9.817015671449113,
+      "relative": 8.091346503924512e-08
+    },
+    {
+      "j": 978,
+      "measured_std_ppm": 9.820229230640546,
+      "expected_rms_ppm": 9.820229978872874,
+      "relative": 7.619295361305234e-08
+    },
+    {
+      "j": 980,
+      "measured_std_ppm": 9.823488804581832,
+      "expected_rms_ppm": 9.823489670485488,
+      "relative": 8.81462377533282e-08
+    },
+    {
+      "j": 982,
+      "measured_std_ppm": 9.826791415202338,
+      "expected_rms_ppm": 9.826792240178712,
+      "relative": 8.395174677655604e-08
+    },
+    {
+      "j": 984,
+      "measured_std_ppm": 9.83013428995085,
+      "expected_rms_ppm": 9.830135114818251,
+      "relative": 8.391211225866613e-08
+    },
+    {
+      "j": 986,
+      "measured_std_ppm": 9.833514778599532,
+      "expected_rms_ppm": 9.833515659924702,
+      "relative": 8.96246266091083e-08
+    },
+    {
+      "j": 988,
+      "measured_std_ppm": 9.836930231600816,
+      "expected_rms_ppm": 9.836931189194704,
+      "relative": 9.734681172268722e-08
+    },
+    {
+      "j": 990,
+      "measured_std_ppm": 9.840378163341235,
+      "expected_rms_ppm": 9.840378977387223,
+      "relative": 8.272506468731677e-08
+    },
+    {
+      "j": 992,
+      "measured_std_ppm": 9.843855358317446,
+      "expected_rms_ppm": 9.84385627594575,
+      "relative": 9.321837690645651e-08
+    },
+    {
+      "j": 994,
+      "measured_std_ppm": 9.847359302054112,
+      "expected_rms_ppm": 9.84736033061038,
+      "relative": 1.0444994735792079e-07
+    },
+    {
+      "j": 996,
+      "measured_std_ppm": 9.850887398926258,
+      "expected_rms_ppm": 9.850888400197894,
+      "relative": 1.0164277530755328e-07
+    },
+    {
+      "j": 998,
+      "measured_std_ppm": 9.854436784104998,
+      "expected_rms_ppm": 9.854437775694882,
+      "relative": 1.0062368915875197e-07
+    },
+    {
+      "j": 1000,
+      "measured_std_ppm": 9.858004786540612,
+      "expected_rms_ppm": 9.858005798817942,
+      "relative": 1.0268581207562022e-07
+    },
+    {
+      "j": 1002,
+      "measured_std_ppm": 9.86158879268748,
+      "expected_rms_ppm": 9.861589879243482,
+      "relative": 1.1018061141232494e-07
+    },
+    {
+      "j": 1004,
+      "measured_std_ppm": 9.86518670965888,
+      "expected_rms_ppm": 9.865187509793468,
+      "relative": 8.110688087814566e-08
+    },
+    {
+      "j": 1006,
+      "measured_std_ppm": 9.868795305704127,
+      "expected_rms_ppm": 9.868796278976845,
+      "relative": 9.862121885806374e-08
+    },
+    {
+      "j": 1008,
+      "measured_std_ppm": 9.872412799873024,
+      "expected_rms_ppm": 9.872413880422467,
+      "relative": 1.0945139217177768e-07
+    },
+    {
+      "j": 1010,
+      "measured_std_ppm": 9.876037245377477,
+      "expected_rms_ppm": 9.876038118891092,
+      "relative": 8.844777676930704e-08
+    },
+    {
+      "j": 1012,
+      "measured_std_ppm": 9.879665775493516,
+      "expected_rms_ppm": 9.879666912713224,
+      "relative": 1.1510708997075625e-07
+    },
+    {
+      "j": 1014,
+      "measured_std_ppm": 9.88329728128054,
+      "expected_rms_ppm": 9.883298292659136,
+      "relative": 1.0233209246646169e-07
+    },
+    {
+      "j": 1016,
+      "measured_std_ppm": 9.886929312525204,
+      "expected_rms_ppm": 9.886930397399905,
+      "relative": 1.0972816200105484e-07
+    },
+    {
+      "j": 1018,
+      "measured_std_ppm": 9.890560391573215,
+      "expected_rms_ppm": 9.890561465857484,
+      "relative": 1.0861711663423534e-07
+    },
+    {
+      "j": 1020,
+      "measured_std_ppm": 9.894188841388706,
+      "expected_rms_ppm": 9.894189826862089,
+      "relative": 9.960122049346154e-08
+    },
+    {
+      "j": 1022,
+      "measured_std_ppm": 9.897812822653085,
+      "expected_rms_ppm": 9.897813886632566,
+      "relative": 1.07496412105057e-07
+    },
+    {
+      "j": 1024,
+      "measured_std_ppm": 9.90143123886548,
+      "expected_rms_ppm": 9.901432114666685,
+      "relative": 8.845197274620631e-08
+    },
+    {
+      "j": 1026,
+      "measured_std_ppm": 9.905041812607983,
+      "expected_rms_ppm": 9.905043028671798,
+      "relative": 1.2277218897072117e-07
+    },
+    {
+      "j": 1028,
+      "measured_std_ppm": 9.908644007909087,
+      "expected_rms_ppm": 9.908645179181887,
+      "relative": 1.1820715939414583e-07
+    },
+    {
+      "j": 1030,
+      "measured_std_ppm": 9.912235963254446,
+      "expected_rms_ppm": 9.912237134495266,
+      "relative": 1.1816109768414407e-07
+    },
+    {
+      "j": 1032,
+      "measured_std_ppm": 9.915816406871167,
+      "expected_rms_ppm": 9.915817466530262,
+      "relative": 1.0686553053584902e-07
+    },
+    {
+      "j": 1034,
+      "measured_std_ppm": 9.919383698279152,
+      "expected_rms_ppm": 9.91938473813689,
+      "relative": 1.0483087053980711e-07
+    },
+    {
+      "j": 1036,
+      "measured_std_ppm": 9.922936223758095,
+      "expected_rms_ppm": 9.922937492324568,
+      "relative": 1.2784182845670955e-07
+    },
+    {
+      "j": 1038,
+      "measured_std_ppm": 9.926473252069108,
+      "expected_rms_ppm": 9.926474243773605,
+      "relative": 9.990500871026597e-08
+    },
+    {
+      "j": 1040,
+      "measured_std_ppm": 9.929992276443473,
+      "expected_rms_ppm": 9.929993472895696,
+      "relative": 1.2048872199965643e-07
+    },
+    {
+      "j": 1042,
+      "measured_std_ppm": 9.933492527017808,
+      "expected_rms_ppm": 9.933493622601281,
+      "relative": 1.1029185853494994e-07
+    },
+    {
+      "j": 1044,
+      "measured_std_ppm": 9.93697201897104,
+      "expected_rms_ppm": 9.93697309782331,
+      "relative": 1.0856950694027034e-07
+    },
+    {
+      "j": 1046,
+      "measured_std_ppm": 9.940429062235227,
+      "expected_rms_ppm": 9.940430267742322,
+      "relative": 1.212731303157355e-07
+    },
+    {
+      "j": 1048,
+      "measured_std_ppm": 9.943862233669407,
+      "expected_rms_ppm": 9.943863470560707,
+      "relative": 1.243873977152532e-07
+    },
+    {
+      "j": 1050,
+      "measured_std_ppm": 9.947269929440733,
+      "expected_rms_ppm": 9.947271020587754,
+      "relative": 1.0969310271224941e-07
+    },
+    {
+      "j": 1052,
+      "measured_std_ppm": 9.950650038028021,
+      "expected_rms_ppm": 9.950651217324165,
+      "relative": 1.1851446879429517e-07
+    },
+    {
+      "j": 1054,
+      "measured_std_ppm": 9.954001171170495,
+      "expected_rms_ppm": 9.954002356177561,
+      "relative": 1.1904830077291706e-07
+    },
+    {
+      "j": 1056,
+      "measured_std_ppm": 9.957321663561228,
+      "expected_rms_ppm": 9.957322740399581,
+      "relative": 1.0814537021452963e-07
+    },
+    {
+      "j": 1058,
+      "measured_std_ppm": 9.96060941877094,
+      "expected_rms_ppm": 9.960610693811768,
+      "relative": 1.2800829862769092e-07
+    },
+    {
+      "j": 1060,
+      "measured_std_ppm": 9.96386341593056,
+      "expected_rms_ppm": 9.963864573880679,
+      "relative": 1.1621495965563611e-07
+    },
+    {
+      "j": 1062,
+      "measured_std_ppm": 9.967081505713201,
+      "expected_rms_ppm": 9.967082784712142,
+      "relative": 1.2832229534520678e-07
+    },
+    {
+      "j": 1064,
+      "measured_std_ppm": 9.970262492563222,
+      "expected_rms_ppm": 9.970263789558683,
+      "relative": 1.300863735620439e-07
+    },
+    {
+      "j": 1066,
+      "measured_std_ppm": 9.973404806121696,
+      "expected_rms_ppm": 9.973406122471033,
+      "relative": 1.3198593551422277e-07
+    },
+    {
+      "j": 1068,
+      "measured_std_ppm": 9.976507018713118,
+      "expected_rms_ppm": 9.976508398772307,
+      "relative": 1.383308803060146e-07
+    },
+    {
+      "j": 1070,
+      "measured_std_ppm": 9.979567885804,
+      "expected_rms_ppm": 9.979569324089033,
+      "relative": 1.4412295623600357e-07
+    },
+    {
+      "j": 1072,
+      "measured_std_ppm": 9.9825864416985,
+      "expected_rms_ppm": 9.9825877017348,
+      "relative": 1.2622341405421622e-07
+    },
+    {
+      "j": 1074,
+      "measured_std_ppm": 9.985561046224078,
+      "expected_rms_ppm": 9.98556243830652,
+      "relative": 1.3940951759661147e-07
+    },
+    {
+      "j": 1076,
+      "measured_std_ppm": 9.988491298737321,
+      "expected_rms_ppm": 9.988492547418462,
+      "relative": 1.2501197099723527e-07
+    },
+    {
+      "j": 1078,
+      "measured_std_ppm": 9.991375770132683,
+      "expected_rms_ppm": 9.991377151562329,
+      "relative": 1.3826218603352203e-07
+    },
+    {
+      "j": 1080,
+      "measured_std_ppm": 9.994214166416638,
+      "expected_rms_ppm": 9.99421548214103,
+      "relative": 1.3164859158365516e-07
+    },
+    {
+      "j": 1082,
+      "measured_std_ppm": 9.997005406521799,
+      "expected_rms_ppm": 9.997006877777485,
+      "relative": 1.4716961826977126e-07
+    },
+    {
+      "j": 1084,
+      "measured_std_ppm": 9.99974939438417,
+      "expected_rms_ppm": 9.999750781046451,
+      "relative": 1.3866968406883728e-07
+    },
+    {
+      "j": 1086,
+      "measured_std_ppm": 10.002445529897964,
+      "expected_rms_ppm": 10.002446733815686,
+      "relative": 1.2036232277523595e-07
+    },
+    {
+      "j": 1088,
+      "measured_std_ppm": 10.005092949462354,
+      "expected_rms_ppm": 10.005094371412374,
+      "relative": 1.4212259957790963e-07
+    },
+    {
+      "j": 1090,
+      "measured_std_ppm": 10.00769200907195,
+      "expected_rms_ppm": 10.007693415851026,
+      "relative": 1.405697613865442e-07
+    },
+    {
+      "j": 1092,
+      "measured_std_ppm": 10.010242025563139,
+      "expected_rms_ppm": 10.0102436683701,
+      "relative": 1.641125846330027e-07
+    },
+    {
+      "j": 1094,
+      "measured_std_ppm": 10.012743565485025,
+      "expected_rms_ppm": 10.012745001526868,
+      "relative": 1.4342139376122276e-07
+    },
+    {
+      "j": 1096,
+      "measured_std_ppm": 10.015195867526055,
+      "expected_rms_ppm": 10.015197351093919,
+      "relative": 1.4813166548943713e-07
+    },
+    {
+      "j": 1098,
+      "measured_std_ppm": 10.017599231630665,
+      "expected_rms_ppm": 10.01760070798724,
+      "relative": 1.4737626485850086e-07
+    },
+    {
+      "j": 1100,
+      "measured_std_ppm": 10.019953591860357,
+      "expected_rms_ppm": 10.019955110435927,
+      "relative": 1.5155512700371077e-07
+    },
+    {
+      "j": 1102,
+      "measured_std_ppm": 10.022258977513957,
+      "expected_rms_ppm": 10.022260636578475,
+      "relative": 1.6553795378904113e-07
+    },
+    {
+      "j": 1104,
+      "measured_std_ppm": 10.024515772936473,
+      "expected_rms_ppm": 10.024517397641572,
+      "relative": 1.6207314879057577e-07
+    },
+    {
+      "j": 1106,
+      "measured_std_ppm": 10.026723898141464,
+      "expected_rms_ppm": 10.026725531825562,
+      "relative": 1.6293296278835356e-07
+    },
+    {
+      "j": 1108,
+      "measured_std_ppm": 10.028883602454064,
+      "expected_rms_ppm": 10.028885198987574,
+      "relative": 1.5919351736837228e-07
+    },
+    {
+      "j": 1110,
+      "measured_std_ppm": 10.030994843141366,
+      "expected_rms_ppm": 10.030996576179993,
+      "relative": 1.7276833996771046e-07
+    },
+    {
+      "j": 1112,
+      "measured_std_ppm": 10.033058283662447,
+      "expected_rms_ppm": 10.03305985406944,
+      "relative": 1.5652323581694105e-07
+    },
+    {
+      "j": 1114,
+      "measured_std_ppm": 10.03507356153504,
+      "expected_rms_ppm": 10.035075234230941,
+      "relative": 1.6668493885152458e-07
+    },
+    {
+      "j": 1116,
+      "measured_std_ppm": 10.037041066224106,
+      "expected_rms_ppm": 10.037042927284023,
+      "relative": 1.854191450378906e-07
+    },
+    {
+      "j": 1118,
+      "measured_std_ppm": 10.038961477357113,
+      "expected_rms_ppm": 10.038963151813206,
+      "relative": 1.6679572067967996e-07
+    },
+    {
+      "j": 1120,
+      "measured_std_ppm": 10.040834448884887,
+      "expected_rms_ppm": 10.040836133994747,
+      "relative": 1.678256509318743e-07
+    },
+    {
+      "j": 1122,
+      "measured_std_ppm": 10.042660518079632,
+      "expected_rms_ppm": 10.042662107835422,
+      "relative": 1.583002368077402e-07
+    },
+    {
+      "j": 1124,
+      "measured_std_ppm": 10.04443956036881,
+      "expected_rms_ppm": 10.044441315917199,
+      "relative": 1.7477810210220213e-07
+    },
+    {
+      "j": 1126,
+      "measured_std_ppm": 10.046172223408485,
+      "expected_rms_ppm": 10.046174010534433,
+      "relative": 1.7789119977074108e-07
+    },
+    {
+      "j": 1128,
+      "measured_std_ppm": 10.047858657293155,
+      "expected_rms_ppm": 10.047860455107154,
+      "relative": 1.789250564376843e-07
+    },
+    {
+      "j": 1130,
+      "measured_std_ppm": 10.049499242591242,
+      "expected_rms_ppm": 10.04950092575504,
+      "relative": 1.674873022494694e-07
+    },
+    {
+      "j": 1132,
+      "measured_std_ppm": 10.051094055288448,
+      "expected_rms_ppm": 10.051095712921262,
+      "relative": 1.6492060772588246e-07
+    },
+    {
+      "j": 1134,
+      "measured_std_ppm": 10.052643497694193,
+      "expected_rms_ppm": 10.052645122943547,
+      "relative": 1.616738016796404e-07
+    },
+    {
+      "j": 1136,
+      "measured_std_ppm": 10.054147791052381,
+      "expected_rms_ppm": 10.054149479480076,
+      "relative": 1.6793341872656242e-07
+    },
+    {
+      "j": 1138,
+      "measured_std_ppm": 10.055607540806415,
+      "expected_rms_ppm": 10.055609124710896,
+      "relative": 1.5751452364654028e-07
+    },
+    {
+      "j": 1140,
+      "measured_std_ppm": 10.057022714690984,
+      "expected_rms_ppm": 10.057024420249608,
+      "relative": 1.6958879212047862e-07
+    },
+    {
+      "j": 1142,
+      "measured_std_ppm": 10.058394340792411,
+      "expected_rms_ppm": 10.058395747715528,
+      "relative": 1.3987549818406109e-07
+    },
+    {
+      "j": 1144,
+      "measured_std_ppm": 10.059721863989088,
+      "expected_rms_ppm": 10.059723508932128,
+      "relative": 1.6351771880973587e-07
+    },
+    {
+      "j": 1146,
+      "measured_std_ppm": 10.061006516874162,
+      "expected_rms_ppm": 10.061008125733249,
+      "relative": 1.5991032575879416e-07
+    },
+    {
+      "j": 1148,
+      "measured_std_ppm": 10.0622485527701,
+      "expected_rms_ppm": 10.06225003937359,
+      "relative": 1.4774066270373254e-07
+    },
+    {
+      "j": 1150,
+      "measured_std_ppm": 10.063448344404977,
+      "expected_rms_ppm": 10.063449709554,
+      "relative": 1.356541804442557e-07
+    },
+    {
+      "j": 1152,
+      "measured_std_ppm": 10.06460598770936,
+      "expected_rms_ppm": 10.064607613084837,
+      "relative": 1.6149417236821506e-07
+    },
+    {
+      "j": 1154,
+      "measured_std_ppm": 10.065722640953416,
+      "expected_rms_ppm": 10.065724242221735,
+      "relative": 1.5908128225827767e-07
+    },
+    {
+      "j": 1156,
+      "measured_std_ppm": 10.066798566283344,
+      "expected_rms_ppm": 10.066800102717355,
+      "relative": 1.5262387209613593e-07
+    },
+    {
+      "j": 1158,
+      "measured_std_ppm": 10.06783430516716,
+      "expected_rms_ppm": 10.067835711639974,
+      "relative": 1.3969961909499062e-07
+    },
+    {
+      "j": 1160,
+      "measured_std_ppm": 10.068829973574713,
+      "expected_rms_ppm": 10.068831595015114,
+      "relative": 1.610356062942131e-07
+    },
+    {
+      "j": 1162,
+      "measured_std_ppm": 10.069786730114297,
+      "expected_rms_ppm": 10.069788285349544,
+      "relative": 1.5444567480482618e-07
+    },
+    {
+      "j": 1164,
+      "measured_std_ppm": 10.070704882178966,
+      "expected_rms_ppm": 10.070706319098353,
+      "relative": 1.4268307912956857e-07
+    },
+    {
+      "j": 1166,
+      "measured_std_ppm": 10.071584657629726,
+      "expected_rms_ppm": 10.071586234135177,
+      "relative": 1.565300057349006e-07
+    },
+    {
+      "j": 1168,
+      "measured_std_ppm": 10.072427067354091,
+      "expected_rms_ppm": 10.072428567283438,
+      "relative": 1.4891436928010648e-07
+    },
+    {
+      "j": 1170,
+      "measured_std_ppm": 10.07323236556962,
+      "expected_rms_ppm": 10.073233851962643,
+      "relative": 1.4755867328020145e-07
+    },
+    {
+      "j": 1172,
+      "measured_std_ppm": 10.074001112627963,
+      "expected_rms_ppm": 10.074002615998776,
+      "relative": 1.4923272007028032e-07
+    },
+    {
+      "j": 1174,
+      "measured_std_ppm": 10.074733905322006,
+      "expected_rms_ppm": 10.07473537964178,
+      "relative": 1.463383124677975e-07
+    },
+    {
+      "j": 1176,
+      "measured_std_ppm": 10.075430984394814,
+      "expected_rms_ppm": 10.0754326538261,
+      "relative": 1.6569326044546528e-07
+    },
+    {
+      "j": 1178,
+      "measured_std_ppm": 10.076093459405945,
+      "expected_rms_ppm": 10.076094938702996,
+      "relative": 1.4681253601711575e-07
+    },
+    {
+      "j": 1180,
+      "measured_std_ppm": 10.0767211076936,
+      "expected_rms_ppm": 10.076722722465465,
+      "relative": 1.6024772231393314e-07
+    },
+    {
+      "j": 1182,
+      "measured_std_ppm": 10.077314935785882,
+      "expected_rms_ppm": 10.077316480478821,
+      "relative": 1.5328415470250434e-07
+    },
+    {
+      "j": 1184,
+      "measured_std_ppm": 10.07787522863954,
+      "expected_rms_ppm": 10.077876674722368,
+      "relative": 1.4349082400055835e-07
+    },
+    {
+      "j": 1186,
+      "measured_std_ppm": 10.078402341513042,
+      "expected_rms_ppm": 10.07840375354008,
+      "relative": 1.4010423399213323e-07
+    },
+    {
+      "j": 1188,
+      "measured_std_ppm": 10.078896700987748,
+      "expected_rms_ppm": 10.078898151691549,
+      "relative": 1.4393476144292094e-07
+    },
+    {
+      "j": 1190,
+      "measured_std_ppm": 10.079358835103001,
+      "expected_rms_ppm": 10.079360290687992,
+      "relative": 1.4441243778584578e-07
+    },
+    {
+      "j": 1192,
+      "measured_std_ppm": 10.07978922997,
+      "expected_rms_ppm": 10.079790579392823,
+      "relative": 1.338740931444704e-07
+    },
+    {
+      "j": 1194,
+      "measured_std_ppm": 10.08018796387734,
+      "expected_rms_ppm": 10.080189414861461,
+      "relative": 1.439441326134272e-07
+    },
+    {
+      "j": 1196,
+      "measured_std_ppm": 10.080555860730584,
+      "expected_rms_ppm": 10.08055718339138,
+      "relative": 1.312090960325918e-07
+    },
+    {
+      "j": 1198,
+      "measured_std_ppm": 10.080892869909707,
+      "expected_rms_ppm": 10.080894261750423,
+      "relative": 1.3806718723863298e-07
+    },
+    {
+      "j": 1200,
+      "measured_std_ppm": 10.081199493731367,
+      "expected_rms_ppm": 10.081201018549505,
+      "relative": 1.512536190739766e-07
+    },
+    {
+      "j": 1202,
+      "measured_std_ppm": 10.08147631562841,
+      "expected_rms_ppm": 10.081477815724712,
+      "relative": 1.487972625113798e-07
+    },
+    {
+      "j": 1204,
+      "measured_std_ppm": 10.08172343211584,
+      "expected_rms_ppm": 10.081725010093505,
+      "relative": 1.5651861795529243e-07
+    },
+    {
+      "j": 1206,
+      "measured_std_ppm": 10.08194141816226,
+      "expected_rms_ppm": 10.081942954950401,
+      "relative": 1.5242975959228744e-07
+    },
+    {
+      "j": 1208,
+      "measured_std_ppm": 10.08213045664707,
+      "expected_rms_ppm": 10.08213200166865,
+      "relative": 1.5324353819234915e-07
+    },
+    {
+      "j": 1210,
+      "measured_std_ppm": 10.082291034696063,
+      "expected_rms_ppm": 10.082292501276385,
+      "relative": 1.4546099724732642e-07
+    },
+    {
+      "j": 1212,
+      "measured_std_ppm": 10.08242335208704,
+      "expected_rms_ppm": 10.082424805978098,
+      "relative": 1.4420053562336221e-07
+    },
+    {
+      "j": 1214,
+      "measured_std_ppm": 10.082527653710708,
+      "expected_rms_ppm": 10.082529270595225,
+      "relative": 1.6036497141325157e-07
+    },
+    {
+      "j": 1216,
+      "measured_std_ppm": 10.082604844512105,
+      "expected_rms_ppm": 10.082606253902796,
+      "relative": 1.3978436286254947e-07
+    },
+    {
+      "j": 1218,
+      "measured_std_ppm": 10.082654630872666,
+      "expected_rms_ppm": 10.082656119842563,
+      "relative": 1.4767635425627645e-07
+    },
+    {
+      "j": 1220,
+      "measured_std_ppm": 10.082677805554193,
+      "expected_rms_ppm": 10.08267923859666,
+      "relative": 1.4212913379552106e-07
+    },
+    {
+      "j": 1222,
+      "measured_std_ppm": 10.082674459454044,
+      "expected_rms_ppm": 10.082675987509512,
+      "relative": 1.5155257104826347e-07
+    },
+    {
+      "j": 1224,
+      "measured_std_ppm": 10.082645073175692,
+      "expected_rms_ppm": 10.082646751849342,
+      "relative": 1.664913679144675e-07
+    },
+    {
+      "j": 1226,
+      "measured_std_ppm": 10.082590346902679,
+      "expected_rms_ppm": 10.082591925404179,
+      "relative": 1.565571147166267e-07
+    },
+    {
+      "j": 1228,
+      "measured_std_ppm": 10.082510356370175,
+      "expected_rms_ppm": 10.082511910910718,
+      "relative": 1.541818701600306e-07
+    },
+    {
+      "j": 1230,
+      "measured_std_ppm": 10.082405793749366,
+      "expected_rms_ppm": 10.08240712031743,
+      "relative": 1.3157255485118924e-07
+    },
+    {
+      "j": 1232,
+      "measured_std_ppm": 10.082276500892153,
+      "expected_rms_ppm": 10.082277974886328,
+      "relative": 1.4619654198355647e-07
+    },
+    {
+      "j": 1234,
+      "measured_std_ppm": 10.08212352985738,
+      "expected_rms_ppm": 10.082124905140342,
+      "relative": 1.3640804630288272e-07
+    },
+    {
+      "j": 1236,
+      "measured_std_ppm": 10.081946941334802,
+      "expected_rms_ppm": 10.081948350665495,
+      "relative": 1.397875335484855e-07
+    },
+    {
+      "j": 1238,
+      "measured_std_ppm": 10.081747378530151,
+      "expected_rms_ppm": 10.081748759778996,
+      "relative": 1.3700488654677656e-07
+    },
+    {
+      "j": 1240,
+      "measured_std_ppm": 10.081525148345358,
+      "expected_rms_ppm": 10.081526589075944,
+      "relative": 1.4290797856197912e-07
+    },
+    {
+      "j": 1242,
+      "measured_std_ppm": 10.08128091594997,
+      "expected_rms_ppm": 10.0812823028685,
+      "relative": 1.3757362293809194e-07
+    },
+    {
+      "j": 1244,
+      "measured_std_ppm": 10.081015010211454,
+      "expected_rms_ppm": 10.081016372532163,
+      "relative": 1.3513723806646283e-07
+    },
+    {
+      "j": 1246,
+      "measured_std_ppm": 10.08072788319971,
+      "expected_rms_ppm": 10.080729275774466,
+      "relative": 1.381422630730711e-07
+    },
+    {
+      "j": 1248,
+      "measured_std_ppm": 10.080420166841293,
+      "expected_rms_ppm": 10.080421495841385,
+      "relative": 1.3183973435193508e-07
+    },
+    {
+      "j": 1250,
+      "measured_std_ppm": 10.080092175955128,
+      "expected_rms_ppm": 10.080093520676781,
+      "relative": 1.3340368820724535e-07
+    },
+    {
+      "j": 1252,
+      "measured_std_ppm": 10.079744404860497,
+      "expected_rms_ppm": 10.079745842049793,
+      "relative": 1.4258189817706324e-07
+    },
+    {
+      "j": 1254,
+      "measured_std_ppm": 10.079377488568232,
+      "expected_rms_ppm": 10.079378954664477,
+      "relative": 1.454550178081604e-07
+    },
+    {
+      "j": 1256,
+      "measured_std_ppm": 10.078991882643908,
+      "expected_rms_ppm": 10.078993355265213,
+      "relative": 1.4610797460790081e-07
+    },
+    {
+      "j": 1258,
+      "measured_std_ppm": 10.078588134753884,
+      "expected_rms_ppm": 10.078589541750365,
+      "relative": 1.396025182121008e-07
+    },
+    {
+      "j": 1260,
+      "measured_std_ppm": 10.078166668879408,
+      "expected_rms_ppm": 10.078168012305643,
+      "relative": 1.3330063886041188e-07
+    },
+    {
+      "j": 1262,
+      "measured_std_ppm": 10.077727861668576,
+      "expected_rms_ppm": 10.077729264567354,
+      "relative": 1.3920782571119616e-07
+    },
+    {
+      "j": 1264,
+      "measured_std_ppm": 10.077272478653773,
+      "expected_rms_ppm": 10.077273794824482,
+      "relative": 1.3060781467455485e-07
+    },
+    {
+      "j": 1266,
+      "measured_std_ppm": 10.076800780684101,
+      "expected_rms_ppm": 10.076802097267143,
+      "relative": 1.3065484749663625e-07
+    },
+    {
+      "j": 1268,
+      "measured_std_ppm": 10.076313314764189,
+      "expected_rms_ppm": 10.076314663287716,
+      "relative": 1.3383102581698836e-07
+    },
+    {
+      "j": 1270,
+      "measured_std_ppm": 10.075810732550496,
+      "expected_rms_ppm": 10.075811980839587,
+      "relative": 1.2388967696175257e-07
+    },
+    {
+      "j": 1272,
+      "measured_std_ppm": 10.075293256427566,
+      "expected_rms_ppm": 10.075294533857095,
+      "relative": 1.2678830629830884e-07
+    },
+    {
+      "j": 1274,
+      "measured_std_ppm": 10.074761492165877,
+      "expected_rms_ppm": 10.074762801739125,
+      "relative": 1.2998551668363945e-07
+    },
+    {
+      "j": 1276,
+      "measured_std_ppm": 10.074215932991184,
+      "expected_rms_ppm": 10.074217258897608,
+      "relative": 1.3161384060378367e-07
+    },
+    {
+      "j": 1278,
+      "measured_std_ppm": 10.073656995077076,
+      "expected_rms_ppm": 10.07365837437103,
+      "relative": 1.369208585400017e-07
+    },
+    {
+      "j": 1280,
+      "measured_std_ppm": 10.073085197098397,
+      "expected_rms_ppm": 10.073086611502182,
+      "relative": 1.4041413920473644e-07
+    },
+    {
+      "j": 1282,
+      "measured_std_ppm": 10.072500868522388,
+      "expected_rms_ppm": 10.072502427678383,
+      "relative": 1.5479331050283207e-07
+    },
+    {
+      "j": 1284,
+      "measured_std_ppm": 10.071904891071553,
+      "expected_rms_ppm": 10.071906274131777,
+      "relative": 1.3731861547849888e-07
+    },
+    {
+      "j": 1286,
+      "measured_std_ppm": 10.071296982753989,
+      "expected_rms_ppm": 10.071298595796472,
+      "relative": 1.6016231352278254e-07
+    },
+    {
+      "j": 1288,
+      "measured_std_ppm": 10.070678392270185,
+      "expected_rms_ppm": 10.070679831218898,
+      "relative": 1.4288496275050022e-07
+    },
+    {
+      "j": 1290,
+      "measured_std_ppm": 10.070048910361205,
+      "expected_rms_ppm": 10.070050412517203,
+      "relative": 1.4917065316311096e-07
+    },
+    {
+      "j": 1292,
+      "measured_std_ppm": 10.069409112438827,
+      "expected_rms_ppm": 10.069410765385252,
+      "relative": 1.6415522852142317e-07
+    },
+    {
+      "j": 1294,
+      "measured_std_ppm": 10.068759610994872,
+      "expected_rms_ppm": 10.068761309136503,
+      "relative": 1.6865447283187507e-07
+    },
+    {
+      "j": 1296,
+      "measured_std_ppm": 10.068100778848416,
+      "expected_rms_ppm": 10.068102456782931,
+      "relative": 1.666584663606585e-07
+    },
+    {
+      "j": 1298,
+      "measured_std_ppm": 10.067433119676796,
+      "expected_rms_ppm": 10.067434615144116,
+      "relative": 1.4854502428107708e-07
+    },
+    {
+      "j": 1300,
+      "measured_std_ppm": 10.06675667123497,
+      "expected_rms_ppm": 10.066758184981643,
+      "relative": 1.5037081901869698e-07
+    },
+    {
+      "j": 1302,
+      "measured_std_ppm": 10.066071972090878,
+      "expected_rms_ppm": 10.066073561154035,
+      "relative": 1.5786325691102832e-07
+    },
+    {
+      "j": 1304,
+      "measured_std_ppm": 10.065379744804872,
+      "expected_rms_ppm": 10.065381132787683,
+      "relative": 1.3789669695007944e-07
+    },
+    {
+      "j": 1306,
+      "measured_std_ppm": 10.06467988563334,
+      "expected_rms_ppm": 10.064681283459352,
+      "relative": 1.388842797434009e-07
+    },
+    {
+      "j": 1308,
+      "measured_std_ppm": 10.063972903039463,
+      "expected_rms_ppm": 10.063974391386175,
+      "relative": 1.4788856306235942e-07
+    },
+    {
+      "j": 1310,
+      "measured_std_ppm": 10.06325952509223,
+      "expected_rms_ppm": 10.063260829619379,
+      "relative": 1.296326480604293e-07
+    },
+    {
+      "j": 1312,
+      "measured_std_ppm": 10.0625396396665,
+      "expected_rms_ppm": 10.062540966238188,
+      "relative": 1.318326745547438e-07
+    },
+    {
+      "j": 1314,
+      "measured_std_ppm": 10.061813851189724,
+      "expected_rms_ppm": 10.061815164540864,
+      "relative": 1.305282514296735e-07
+    },
+    {
+      "j": 1316,
+      "measured_std_ppm": 10.061082496652674,
+      "expected_rms_ppm": 10.061083783230034,
+      "relative": 1.2787661729518618e-07
+    },
+    {
+      "j": 1318,
+      "measured_std_ppm": 10.060345855106382,
+      "expected_rms_ppm": 10.060347176589989,
+      "relative": 1.3135566634403517e-07
+    },
+    {
+      "j": 1320,
+      "measured_std_ppm": 10.059604335119682,
+      "expected_rms_ppm": 10.059605694653847,
+      "relative": 1.351478583488941e-07
+    },
+    {
+      "j": 1322,
+      "measured_std_ppm": 10.05885831006267,
+      "expected_rms_ppm": 10.058859683358943,
+      "relative": 1.3652603936264995e-07
+    },
+    {
+      "j": 1324,
+      "measured_std_ppm": 10.058108166294863,
+      "expected_rms_ppm": 10.058109484689117,
+      "relative": 1.3107773944032175e-07
+    },
+    {
+      "j": 1326,
+      "measured_std_ppm": 10.057354159718418,
+      "expected_rms_ppm": 10.05735543680287,
+      "relative": 1.269801450654029e-07
+    },
+    {
+      "j": 1328,
+      "measured_std_ppm": 10.0565964823092,
+      "expected_rms_ppm": 10.056597874146743,
+      "relative": 1.384004372217973e-07
+    },
+    {
+      "j": 1330,
+      "measured_std_ppm": 10.05583595203425,
+      "expected_rms_ppm": 10.055837127553485,
+      "relative": 1.1689919188206943e-07
+    },
+    {
+      "j": 1332,
+      "measured_std_ppm": 10.055072253423269,
+      "expected_rms_ppm": 10.055073524324923,
+      "relative": 1.263940687667997e-07
+    },
+    {
+      "j": 1334,
+      "measured_std_ppm": 10.054306135090533,
+      "expected_rms_ppm": 10.05430738829961,
+      "relative": 1.246439987889758e-07
+    },
+    {
+      "j": 1336,
+      "measured_std_ppm": 10.053537787585416,
+      "expected_rms_ppm": 10.053539039905619,
+      "relative": 1.2456511067071574e-07
+    },
+    {
+      "j": 1338,
+      "measured_std_ppm": 10.052767501448253,
+      "expected_rms_ppm": 10.052768796198972,
+      "relative": 1.2879543387356307e-07
+    },
+    {
+      "j": 1340,
+      "measured_std_ppm": 10.05199571521916,
+      "expected_rms_ppm": 10.051996970888434,
+      "relative": 1.2491739476150343e-07
+    },
+    {
+      "j": 1342,
+      "measured_std_ppm": 10.051222731851642,
+      "expected_rms_ppm": 10.051223874347441,
+      "relative": 1.1366733176920718e-07
+    },
+    {
+      "j": 1344,
+      "measured_std_ppm": 10.050448714095918,
+      "expected_rms_ppm": 10.050449813614136,
+      "relative": 1.093999013601632e-07
+    },
+    {
+      "j": 1346,
+      "measured_std_ppm": 10.049673807328503,
+      "expected_rms_ppm": 10.049675092380538,
+      "relative": 1.2787000802649828e-07
+    },
+    {
+      "j": 1348,
+      "measured_std_ppm": 10.048898753839472,
+      "expected_rms_ppm": 10.048900010971895,
+      "relative": 1.2510149582922736e-07
+    },
+    {
+      "j": 1350,
+      "measured_std_ppm": 10.048123674768426,
+      "expected_rms_ppm": 10.048124866317393,
+      "relative": 1.1858421167243449e-07
+    },
+    {
+      "j": 1352,
+      "measured_std_ppm": 10.04734856103461,
+      "expected_rms_ppm": 10.047349951913338,
+      "relative": 1.3843239599076185e-07
+    },
+    {
+      "j": 1354,
+      "measured_std_ppm": 10.046574321713736,
+      "expected_rms_ppm": 10.046575557780036,
+      "relative": 1.2303359420151594e-07
+    },
+    {
+      "j": 1356,
+      "measured_std_ppm": 10.045800860887002,
+      "expected_rms_ppm": 10.045801970413413,
+      "relative": 1.104467730606018e-07
+    },
+    {
+      "j": 1358,
+      "measured_std_ppm": 10.045028240557002,
+      "expected_rms_ppm": 10.045029472732612,
+      "relative": 1.2266520599268915e-07
+    },
+    {
+      "j": 1360,
+      "measured_std_ppm": 10.044257189948203,
+      "expected_rms_ppm": 10.044258344024591,
+      "relative": 1.1489911433404387e-07
+    },
+    {
+      "j": 1362,
+      "measured_std_ppm": 10.043487693890622,
+      "expected_rms_ppm": 10.043488859886752,
+      "relative": 1.1609473027363038e-07
+    },
+    {
+      "j": 1364,
+      "measured_std_ppm": 10.042720384832727,
+      "expected_rms_ppm": 10.042721292168645,
+      "relative": 9.034761516701906e-08
+    },
+    {
+      "j": 1366,
+      "measured_std_ppm": 10.041954854907233,
+      "expected_rms_ppm": 10.04195590891359,
+      "relative": 1.0496026525697033e-07
+    },
+    {
+      "j": 1368,
+      "measured_std_ppm": 10.041192089699086,
+      "expected_rms_ppm": 10.04119297430112,
+      "relative": 8.809730445147324e-08
+    },
+    {
+      "j": 1370,
+      "measured_std_ppm": 10.04043177745566,
+      "expected_rms_ppm": 10.040432748590984,
+      "relative": 9.67224568215741e-08
+    },
+    {
+      "j": 1372,
+      "measured_std_ppm": 10.039674548739114,
+      "expected_rms_ppm": 10.039675488069456,
+      "relative": 9.356182306685668e-08
+    },
+    {
+      "j": 1374,
+      "measured_std_ppm": 10.038920527704441,
+      "expected_rms_ppm": 10.038921444998488,
+      "relative": 9.137376477674763e-08
+    },
+    {
+      "j": 1376,
+      "measured_std_ppm": 10.038170063299164,
+      "expected_rms_ppm": 10.038170867568343,
+      "relative": 8.012108876354063e-08
+    },
+    {
+      "j": 1378,
+      "measured_std_ppm": 10.037423279299636,
+      "expected_rms_ppm": 10.037423999854129,
+      "relative": 7.17867943977879e-08
+    },
+    {
+      "j": 1380,
+      "measured_std_ppm": 10.036680215544747,
+      "expected_rms_ppm": 10.036681081776575,
+      "relative": 8.630660086605957e-08
+    },
+    {
+      "j": 1382,
+      "measured_std_ppm": 10.035941465094366,
+      "expected_rms_ppm": 10.035942349067499,
+      "relative": 8.808073048705012e-08
+    },
+    {
+      "j": 1384,
+      "measured_std_ppm": 10.03520727332594,
+      "expected_rms_ppm": 10.035208033240055,
+      "relative": 7.57247994309651e-08
+    },
+    {
+      "j": 1386,
+      "measured_std_ppm": 10.034477650499968,
+      "expected_rms_ppm": 10.03447836156407,
+      "relative": 7.08620893075107e-08
+    },
+    {
+      "j": 1388,
+      "measured_std_ppm": 10.033752793413633,
+      "expected_rms_ppm": 10.033753557046508,
+      "relative": 7.610640129218638e-08
+    },
+    {
+      "j": 1390,
+      "measured_std_ppm": 10.033033060135667,
+      "expected_rms_ppm": 10.033033838417175,
+      "relative": 7.75719011247844e-08
+    },
+    {
+      "j": 1392,
+      "measured_std_ppm": 10.032318754457313,
+      "expected_rms_ppm": 10.03231942011964,
+      "relative": 6.635178761982274e-08
+    },
+    {
+      "j": 1394,
+      "measured_std_ppm": 10.031609712736904,
+      "expected_rms_ppm": 10.031610512307331,
+      "relative": 7.970509086074884e-08
+    },
+    {
+      "j": 1396,
+      "measured_std_ppm": 10.03090660846321,
+      "expected_rms_ppm": 10.030907320844763,
+      "relative": 7.10186556229786e-08
+    },
+    {
+      "j": 1398,
+      "measured_std_ppm": 10.03020937775584,
+      "expected_rms_ppm": 10.030210047313714,
+      "relative": 6.675412289602889e-08
+    },
+    {
+      "j": 1400,
+      "measured_std_ppm": 10.029518116190287,
+      "expected_rms_ppm": 10.02951888902425,
+      "relative": 7.70559356322309e-08
+    },
+    {
+      "j": 1402,
+      "measured_std_ppm": 10.028833420717078,
+      "expected_rms_ppm": 10.028834039030365,
+      "relative": 6.165355659337735e-08
+    },
+    {
+      "j": 1404,
+      "measured_std_ppm": 10.02815503059121,
+      "expected_rms_ppm": 10.028155686150082,
+      "relative": 6.537182839494449e-08
+    },
+    {
+      "j": 1406,
+      "measured_std_ppm": 10.027483337417237,
+      "expected_rms_ppm": 10.027484014989724,
+      "relative": 6.757153503400559e-08
+    },
+    {
+      "j": 1408,
+      "measured_std_ppm": 10.026818405626843,
+      "expected_rms_ppm": 10.026819205972131,
+      "relative": 7.98204566887506e-08
+    },
+    {
+      "j": 1410,
+      "measured_std_ppm": 10.026160700330683,
+      "expected_rms_ppm": 10.026161435368603,
+      "relative": 7.331199736171357e-08
+    },
+    {
+      "j": 1412,
+      "measured_std_ppm": 10.025510159670398,
+      "expected_rms_ppm": 10.02551087533422,
+      "relative": 7.138427460251506e-08
+    },
+    {
+      "j": 1414,
+      "measured_std_ppm": 10.024867019891754,
+      "expected_rms_ppm": 10.02486769394633,
+      "relative": 6.723825152210594e-08
+    },
+    {
+      "j": 1416,
+      "measured_std_ppm": 10.024231280633638,
+      "expected_rms_ppm": 10.024232055245927,
+      "relative": 7.727397821621906e-08
+    },
+    {
+      "j": 1418,
+      "measured_std_ppm": 10.023603486177505,
+      "expected_rms_ppm": 10.02360411928157,
+      "relative": 6.316131972994299e-08
+    },
+    {
+      "j": 1420,
+      "measured_std_ppm": 10.022983260924544,
+      "expected_rms_ppm": 10.022984042155668,
+      "relative": 7.794396572613493e-08
+    },
+    {
+      "j": 1422,
+      "measured_std_ppm": 10.022371338223596,
+      "expected_rms_ppm": 10.022371976072767,
+      "relative": 6.364253613000415e-08
+    },
+    {
+      "j": 1424,
+      "measured_std_ppm": 10.021767251312014,
+      "expected_rms_ppm": 10.021768069389664,
+      "relative": 8.163007214623264e-08
+    },
+    {
+      "j": 1426,
+      "measured_std_ppm": 10.021171697476158,
+      "expected_rms_ppm": 10.021172466666998,
+      "relative": 7.675657143213499e-08
+    },
+    {
+      "j": 1428,
+      "measured_std_ppm": 10.02058453509295,
+      "expected_rms_ppm": 10.02058530872214,
+      "relative": 7.720399208821505e-08
+    },
+    {
+      "j": 1430,
+      "measured_std_ppm": 10.020006009374445,
+      "expected_rms_ppm": 10.020006732683125,
+      "relative": 7.218644659801043e-08
+    },
+    {
+      "j": 1432,
+      "measured_std_ppm": 10.019436032226322,
+      "expected_rms_ppm": 10.019436872043377,
+      "relative": 8.381878802143916e-08
+    },
+    {
+      "j": 1434,
+      "measured_std_ppm": 10.018875127185124,
+      "expected_rms_ppm": 10.01887585671706,
+      "relative": 7.281574754269826e-08
+    },
+    {
+      "j": 1436,
+      "measured_std_ppm": 10.018323183559694,
+      "expected_rms_ppm": 10.01832381309479,
+      "relative": 6.283836573306445e-08
+    },
+    {
+      "j": 1438,
+      "measured_std_ppm": 10.017780259241386,
+      "expected_rms_ppm": 10.017780864099576,
+      "relative": 6.037846089768095e-08
+    },
+    {
+      "j": 1440,
+      "measured_std_ppm": 10.017246454146644,
+      "expected_rms_ppm": 10.017247129242783,
+      "relative": 6.739337965466774e-08
+    },
+    {
+      "j": 1442,
+      "measured_std_ppm": 10.016722140699232,
+      "expected_rms_ppm": 10.016722724679958,
+      "relative": 5.830057825395585e-08
+    },
+    {
+      "j": 1444,
+      "measured_std_ppm": 10.016207045676678,
+      "expected_rms_ppm": 10.016207763266374,
+      "relative": 7.164285253935532e-08
+    },
+    {
+      "j": 1446,
+      "measured_std_ppm": 10.015701550957111,
+      "expected_rms_ppm": 10.015702354612152,
+      "relative": 8.023950914815003e-08
+    },
+    {
+      "j": 1448,
+      "measured_std_ppm": 10.015205889349046,
+      "expected_rms_ppm": 10.015206605136813,
+      "relative": 7.147009495334089e-08
+    },
+    {
+      "j": 1450,
+      "measured_std_ppm": 10.014719802711138,
+      "expected_rms_ppm": 10.014720618123182,
+      "relative": 8.142134710897864e-08
+    },
+    {
+      "j": 1452,
+      "measured_std_ppm": 10.014243851384721,
+      "expected_rms_ppm": 10.014244493770532,
+      "relative": 6.414720654657202e-08
+    },
+    {
+      "j": 1454,
+      "measured_std_ppm": 10.013777506358188,
+      "expected_rms_ppm": 10.013778329246831,
+      "relative": 8.217563995938093e-08
+    },
+    {
+      "j": 1456,
+      "measured_std_ppm": 10.01332142983584,
+      "expected_rms_ppm": 10.013322218740084,
+      "relative": 7.87854648187647e-08
+    },
+    {
+      "j": 1458,
+      "measured_std_ppm": 10.01287561958145,
+      "expected_rms_ppm": 10.012876253508637,
+      "relative": 6.331119750679903e-08
+    },
+    {
+      "j": 1460,
+      "measured_std_ppm": 10.012439775402427,
+      "expected_rms_ppm": 10.01244052193039,
+      "relative": 7.45600396978574e-08
+    },
+    {
+      "j": 1462,
+      "measured_std_ppm": 10.012014416345325,
+      "expected_rms_ppm": 10.012015109550921,
+      "relative": 6.923737017050513e-08
+    },
+    {
+      "j": 1464,
+      "measured_std_ppm": 10.011599343869426,
+      "expected_rms_ppm": 10.01160009913039,
+      "relative": 7.543858693281891e-08
+    },
+    {
+      "j": 1466,
+      "measured_std_ppm": 10.011194715828147,
+      "expected_rms_ppm": 10.011195570689223,
+      "relative": 8.539050810885129e-08
+    },
+    {
+      "j": 1468,
+      "measured_std_ppm": 10.010800962534056,
+      "expected_rms_ppm": 10.010801601552577,
+      "relative": 6.383290240830064e-08
+    },
+    {
+      "j": 1470,
+      "measured_std_ppm": 10.010417599852673,
+      "expected_rms_ppm": 10.010418266393502,
+      "relative": 6.658471318754522e-08
+    },
+    {
+      "j": 1472,
+      "measured_std_ppm": 10.010044993762229,
+      "expected_rms_ppm": 10.010045637274805,
+      "relative": 6.428667753688444e-08
+    },
+    {
+      "j": 1474,
+      "measured_std_ppm": 10.009683177477074,
+      "expected_rms_ppm": 10.009683783689615,
+      "relative": 6.056260659637047e-08
+    },
+    {
+      "j": 1476,
+      "measured_std_ppm": 10.009332115536525,
+      "expected_rms_ppm": 10.009332772600608,
+      "relative": 6.564514321016901e-08
+    },
+    {
+      "j": 1478,
+      "measured_std_ppm": 10.008992156396632,
+      "expected_rms_ppm": 10.008992668477909,
+      "relative": 5.1162119318881594e-08
+    },
+    {
+      "j": 1480,
+      "measured_std_ppm": 10.008662925871407,
+      "expected_rms_ppm": 10.008663533335664,
+      "relative": 6.069384339557615e-08
+    },
+    {
+      "j": 1482,
+      "measured_std_ppm": 10.008344965668643,
+      "expected_rms_ppm": 10.008345426767256,
+      "relative": 4.6071412795889444e-08
+    },
+    {
+      "j": 1484,
+      "measured_std_ppm": 10.008037743319514,
+      "expected_rms_ppm": 10.008038405979226,
+      "relative": 6.621274672991007e-08
+    },
+    {
+      "j": 1486,
+      "measured_std_ppm": 10.007741922384387,
+      "expected_rms_ppm": 10.007742525823826,
+      "relative": 6.029725863054836e-08
+    },
+    {
+      "j": 1488,
+      "measured_std_ppm": 10.007457169865512,
+      "expected_rms_ppm": 10.00745783883027,
+      "relative": 6.684662257061547e-08
+    },
+    {
+      "j": 1490,
+      "measured_std_ppm": 10.007183753846524,
+      "expected_rms_ppm": 10.007184395234678,
+      "relative": 6.409276853691637e-08
+    },
+    {
+      "j": 1492,
+      "measured_std_ppm": 10.006921855381865,
+      "expected_rms_ppm": 10.00692224300872,
+      "relative": 3.873587162139813e-08
+    },
+    {
+      "j": 1494,
+      "measured_std_ppm": 10.006670787593347,
+      "expected_rms_ppm": 10.006671427886927,
+      "relative": 6.398666974050116e-08
+    },
+    {
+      "j": 1496,
+      "measured_std_ppm": 10.006431404816665,
+      "expected_rms_ppm": 10.006431993392795,
+      "relative": 5.881978015764844e-08
+    },
+    {
+      "j": 1498,
+      "measured_std_ppm": 10.00620338537039,
+      "expected_rms_ppm": 10.00620398086354,
+      "relative": 5.9512393790761564e-08
+    },
+    {
+      "j": 1500,
+      "measured_std_ppm": 10.005986677772427,
+      "expected_rms_ppm": 10.00598742947367,
+      "relative": 7.512514366148082e-08
+    },
+    {
+      "j": 1502,
+      "measured_std_ppm": 10.005781666666573,
+      "expected_rms_ppm": 10.005782376257253,
+      "relative": 7.091806042414106e-08
+    },
+    {
+      "j": 1504,
+      "measured_std_ppm": 10.005588344408885,
+      "expected_rms_ppm": 10.005588856128995,
+      "relative": 5.1143427604039005e-08
+    },
+    {
+      "j": 1506,
+      "measured_std_ppm": 10.005406274831094,
+      "expected_rms_ppm": 10.005406901904072,
+      "relative": 6.267341090548939e-08
+    },
+    {
+      "j": 1508,
+      "measured_std_ppm": 10.005236068271609,
+      "expected_rms_ppm": 10.0052365443168,
+      "relative": 4.757960381240878e-08
+    },
+    {
+      "j": 1510,
+      "measured_std_ppm": 10.005077294702733,
+      "expected_rms_ppm": 10.00507781203803,
+      "relative": 5.170727368497552e-08
+    },
+    {
+      "j": 1512,
+      "measured_std_ppm": 10.0049302165486,
+      "expected_rms_ppm": 10.004930731691458,
+      "relative": 5.1488898034079966e-08
+    },
+    {
+      "j": 1514,
+      "measured_std_ppm": 10.004795022946208,
+      "expected_rms_ppm": 10.004795327868692,
+      "relative": 3.047763330599196e-08
+    },
+    {
+      "j": 1516,
+      "measured_std_ppm": 10.00467112234752,
+      "expected_rms_ppm": 10.00467162314319,
+      "relative": 5.005618264330991e-08
+    },
+    {
+      "j": 1518,
+      "measured_std_ppm": 10.004559225980273,
+      "expected_rms_ppm": 10.004559638083029,
+      "relative": 4.119149377146414e-08
+    },
+    {
+      "j": 1520,
+      "measured_std_ppm": 10.004459125249879,
+      "expected_rms_ppm": 10.00445939126255,
+      "relative": 2.6589409896082827e-08
+    },
+    {
+      "j": 1522,
+      "measured_std_ppm": 10.004370563966127,
+      "expected_rms_ppm": 10.004370899272853,
+      "relative": 3.3516023068003165e-08
+    },
+    {
+      "j": 1524,
+      "measured_std_ppm": 10.004293840001468,
+      "expected_rms_ppm": 10.004294176731184,
+      "relative": 3.3658518083790057e-08
+    },
+    {
+      "j": 1526,
+      "measured_std_ppm": 10.004228728621573,
+      "expected_rms_ppm": 10.00422923628918,
+      "relative": 5.0745299406962374e-08
+    },
+    {
+      "j": 1528,
+      "measured_std_ppm": 10.004175697910796,
+      "expected_rms_ppm": 10.004176088640017,
+      "relative": 3.9056611722543266e-08
+    },
+    {
+      "j": 1530,
+      "measured_std_ppm": 10.004134219394041,
+      "expected_rms_ppm": 10.004134742524435,
+      "relative": 5.229141830653816e-08
+    },
+    {
+      "j": 1532,
+      "measured_std_ppm": 10.004104636600003,
+      "expected_rms_ppm": 10.004105204735694,
+      "relative": 5.6790255609229234e-08
+    },
+    {
+      "j": 1534,
+      "measured_std_ppm": 10.004087024323624,
+      "expected_rms_ppm": 10.004087480123378,
+      "relative": 4.556135224653701e-08
+    },
+    {
+      "j": 1536,
+      "measured_std_ppm": 10.004081027683872,
+      "expected_rms_ppm": 10.004081571596151,
+      "relative": 5.4369036717183405e-08
+    }
+  ]
+}

@@ -25,7 +25,7 @@ from device import Fluid, context
 
 # Freeze the independent radius law, times and grid convention before observation.
 RADIUS = 2 * 299792.458 / (960000 * math.sqrt(3))
-STEPS = (0, 1, 16, 64, 192, 384, 768, 1152, 1536)
+STEPS = (0, 1, 2, 16, 64, 192, 384, 768, 1152, 1536)
 ORDERS = (32, 64, 96)
 XYZ = np.array([
     [59, 68, 53], [76, 55, 47], [83, 39, 58], [90, 79, 78],
@@ -131,7 +131,20 @@ def main():
         "cpu_band_vs_shell_max_ppm": peak(band - fine),
         "pilot_u_max_error": peak(pilot[:, 0] - u),
     }
+    # Issue 12. A pooled check can overlook a half-strength launch.
+    def ratios(responses):
+        return [float(np.linalg.norm(yi-si)/np.linalg.norm(si))
+                for yi,si in zip(responses[1:],fine[1:],strict=True)]
+    relative=ratios(gpu)
+    mutant=gpu.copy()
+    mutant[1]*=.5
+    metrics["per_step_relative_L2_nonzero"]=relative
+    metrics["half_first_step_control_relative_L2"]=ratios(mutant)[0]
+    metrics["half_first_step_control_pooled"]=rel(mutant-fine)
     checks = {
+        "each_relative_below_1e-3": max(relative) < .001,
+        "resolved_signs": metrics["wrong_sign_count_resolved"] == 0,
+        "mutated_launch_rejected": ratios(mutant)[0] > .49,
         "relative_below_1e-3": metrics["pooled_relative_L2"] < 1e-3,
         "peak_below_0.02_ppm": peak(diff) < .02,
         "fine_change_below_1e-4_ppm": metrics["refinement_max_change_ppm"][-1] < 1e-4,
