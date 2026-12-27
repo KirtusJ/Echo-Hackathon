@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1272" height="214" viewBox="0 0 636 107">
+ <g stroke="#191817" fill="none" stroke-width=".75">
+  <path d="M15 26H621M15 68H621"/>
+  <path d="M318 15V85" stroke-dasharray="2 2"/>
+ </g>
+ <g stroke="#B8341F" fill="none" stroke-linecap="butt">
+  <path d="M99.47986 26H536.52014M65.67468 68H570.32532" stroke-width="3"/>
+  <path d="M99.47986 18V34 M536.52014 18V34 M65.67468 60V76 M570.32532 60V76"/>
+ </g>
+ <g fill="#191817"><circle cx="15" cy="26" r="3"/><circle cx="621" cy="26" r="3"/><circle cx="15" cy="68" r="3"/><circle cx="621" cy="68" r="3"/></g>
+ <g font-size="9.5" font-family="IBM Plex Mono">
+  <text x="15" y="10" fill="#191817">A</text><text x="621" y="10" text-anchor="end" fill="#191817">B</text>
+  <text x="318" y="10" text-anchor="middle" fill="#B8341F">LIGHT AT 0.25 s   /   599,585 km</text>
+  <rect x="199" y="41" width="238" height="17" fill="#F6F3EB"/>
+  <text x="318" y="53" text-anchor="middle" fill="#B8341F">SOUND AT 1 s   /   692,341 km</text>
+  <text x="318" y="100" text-anchor="middle" fill="#191817">SHORTEST A–B SEPARATION   /   831,384 km</text>
+ </g>
+</svg>

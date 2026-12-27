@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1272" height="134" viewBox="0 0 636 67">
+<path d="M0 3L636 3" stroke="#baa69a" fill="none" stroke-width="0.6"/>
+<circle cx="21.000" cy="41.000" r="18" stroke="#baa69a" stroke-width="0.6" fill="none"/>
+<path d="M21 41L21.0 26.0" stroke="#b8341f" fill="none" stroke-width="1.35"/>
+<circle cx="21.000" cy="41.000" r="1.5" stroke="#b8341f" stroke-width="0.6" fill="#b8341f"/>
+<circle cx="21.000" cy="26.000" r="2.35" stroke="#b8341f" stroke-width="0.6" fill="#b8341f"/>
+<text x="51" y="39" fill="#b8341f" font-family="IBM Plex Mono" font-size="11" text-anchor="start">0</text>
+<text x="51" y="54" fill="#191817" font-family="IBM Plex Mono" font-size="8.6" text-anchor="start">Launch</text>
+<circle cx="152.000" cy="41.000" r="18" stroke="#baa69a" stroke-width="0.6" fill="none"/>
+<path d="M152 41L167.0 41.0" stroke="#b8341f" fill="none" stroke-width="1.35"/>
+<circle cx="152.000" cy="41.000" r="1.5" stroke="#b8341f" stroke-width="0.6" fill="#b8341f"/>
+<circle cx="167.000" cy="41.000" r="2.35" stroke="#b8341f" stroke-width="0.6" fill="#b8341f"/>
+<text x="182" y="39" fill="#b8341f" font-family="IBM Plex Mono" font-size="11" text-anchor="start">π/2</text>
+<text x="182" y="54" fill="#191817" font-family="IBM Plex Mono" font-size="8.6" text-anchor="start">One second</text>
+<circle cx="283.000" cy="41.000" r="18" stroke="#baa69a" stroke-width="0.6" fill="none"/>
+<path d="M283 41L283.0 56.0" stroke="#191817" fill="none" stroke-width="1.35"/>
+<circle cx="283.000" cy="41.000" r="1.5" stroke="#191817" stroke-width="0.6" fill="#191817"/>
+<circle cx="283.000" cy="56.000" r="2.35" stroke="#191817" stroke-width="0.6" fill="#191817"/>
+<text x="313" y="39" fill="#191817" font-family="IBM Plex Mono" font-size="11" text-anchor="start">π</text>
+<text x="313" y="54" fill="#191817" font-family="IBM Plex Mono" font-size="8.6" text-anchor="start">Reversed</text>
+<circle cx="414.000" cy="41.000" r="18" stroke="#baa69a" stroke-width="0.6" fill="none"/>
+<path d="M414 41L399.0 41.0" stroke="#191817" fill="none" stroke-width="1.35"/>
+<circle cx="414.000" cy="41.000" r="1.5" stroke="#191817" stroke-width="0.6" fill="#191817"/>
+<circle cx="399.000" cy="41.000" r="2.35" stroke="#191817" stroke-width="0.6" fill="#191817"/>
+<text x="444" y="39" fill="#191817" font-family="IBM Plex Mono" font-size="11" text-anchor="start">3π/2</text>
+<text x="444" y="54" fill="#191817" font-family="IBM Plex Mono" font-size="8.6" text-anchor="start">Other leg</text>
+<circle cx="545.000" cy="41.000" r="18" stroke="#baa69a" stroke-width="0.6" fill="none"/>
+<path d="M545 41L545.0 26.0" stroke="#191817" fill="none" stroke-width="1.35"/>
+<circle cx="545.000" cy="41.000" r="1.5" stroke="#191817" stroke-width="0.6" fill="#191817"/>
+<circle cx="545.000" cy="26.000" r="2.35" stroke="#191817" stroke-width="0.6" fill="#191817"/>
+<text x="575" y="39" fill="#191817" font-family="IBM Plex Mono" font-size="11" text-anchor="start">2π</text>
+<text x="575" y="54" fill="#191817" font-family="IBM Plex Mono" font-size="8.6" text-anchor="start">Full return</text>
+</svg>

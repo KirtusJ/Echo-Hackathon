@@ -1,0 +1,1299 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "modules": 13,
+  "printed": 145,
+  "rows": [
+    {
+      "module": "First/Background",
+      "sha256": "c6001908f4000b3dce1af67184e717eb6743101552907f3e4b136d26400df3e3",
+      "imports": [],
+      "axioms": [
+        {
+          "name": "First.Background.acceleration",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Background.Radiation.diverges",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Background.Radiation.no_finite_limit",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Background.time_shift",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Background.Radiation.unique_hubble",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Background.pressure_ratio",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Background.unique_distance",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Background.physical_radius",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Background.expansion",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Background.friedmann",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Background.conserved",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Background.no_finite_origin",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Background.density_diverges",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Background.distance_deriv",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Background.pilot_readout",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Background.solution",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Background.Radiation.scaling",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Background.Radiation.unique",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "First/Pilot",
+      "sha256": "e8187a93d1eba412acff9c1d3eac6eb819b580d5edfc2dc4150fb286abc5d6c5",
+      "imports": [],
+      "axioms": [
+        {
+          "name": "First.Pilot.step_preserves",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Pilot.step_add",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Pilot.reversible",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Pilot.iterate_step",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Pilot.autonomous_ode",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Pilot.untwist_step",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Pilot.conjugate",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Pilot.full_turn",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Pilot.return_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Pilot.discrete_return_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Pilot.unit_bank",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Pilot.half_reset_fails",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Pilot.projected_step_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Pilot.reading_rate",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Pilot.calibrated_leg",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Pilot.unique_phase",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Pilot.no_visible_predictor",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "First/Waves",
+      "sha256": "40eae8446772d2ab7d65675e6bf3709b026ce3352ff8ec1ee3033aeb3471ed8e",
+      "imports": [],
+      "axioms": [
+        {
+          "name": "First.Waves.launch_bounds",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Waves.launch_error",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Waves.delta_solves",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Waves.delta_ode",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Waves.delta_zero",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Waves.delta_error",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Waves.delta_leading",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Waves.delta_continuous_zero",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Waves.delta_deriv2_zero",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Waves.pole_solves",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Waves.pole_no_finite_limit",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Waves.general_solution",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Waves.finite_solution",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Waves.unique_normalized",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Waves.transfer_normalization",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Waves.density_transfer",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Waves.shell_nonzero",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Waves.shell_jet",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Waves.shell_sum",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Waves.shell_identity",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "First/Channel",
+      "sha256": "2ff1b2751eadcb5e2fb87165a518c7e7666532ab61d09565bca8392e6fe67fde",
+      "imports": [
+        "First/Background",
+        "First/Pilot",
+        "First/Waves"
+      ],
+      "axioms": [
+        {
+          "name": "First.Channel.bounded_excess_of_cancellation",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Channel.read_leg",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Channel.fixed_step",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Channel.registered",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Channel.sound_probe",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Channel.bounded",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Channel.early",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Channel.limiting_slope",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Channel.finite_excess_requires_cancellation",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "First/Geometry",
+      "sha256": "7d1ee98f5abf81b6df1a6874cc962edc5cb922620267985675d719cbf9939af3",
+      "imports": [
+        "First/Pilot",
+        "First/Waves"
+      ],
+      "axioms": [
+        {
+          "name": "First.Geometry.periodic",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Geometry.matching",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Geometry.padded_data",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Geometry.no_dimension_decoder",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Geometry.routed_data",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Geometry.no_common_normal",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Geometry.coordinate_rigidity",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Geometry.axis_bijective",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Geometry.complete_shell_size",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Geometry.complete_shell_identifies",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Geometry.four_direction_witness",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Geometry.seventh_shell",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "First/Potential",
+      "sha256": "c80313b42dbbb76b1679cfcbc240bf000b6f6bec7beb933d50a08e908ff769ac",
+      "imports": [
+        "First/Waves"
+      ],
+      "axioms": [
+        {
+          "name": "First.Perturbations.in_radius",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Perturbations.radius_witness",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Perturbations.radius_unique",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Perturbations.rescale",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Perturbations.rescale_limit",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Perturbations.physical_bridge",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Perturbations.singular_witness",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Perturbations.endpoint_ambiguity",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Perturbations.recover_solves",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Perturbations.potential_iff",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Perturbations.growing_limit",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Perturbations.growing_density",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Perturbations.growing_solves",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Perturbations.growing_unique",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Perturbations.constrained_solves",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Perturbations.from_potential",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "First/Acoustic",
+      "sha256": "25895392e15361bb8863e773e7f5d8c0fd803e4b6cff892bbbff78f5cad4cd82",
+      "imports": [
+        "First/Channel"
+      ],
+      "axioms": [
+        {
+          "name": "First.Acoustic.sensor",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Acoustic.radius_curvature",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Acoustic.spatial_curvature",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Acoustic.equation",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "First/Front",
+      "sha256": "86625fd1e069c1396e97cdb4faa7179926730248e967a620a9821caaff8986e2",
+      "imports": [
+        "First/Background"
+      ],
+      "axioms": [
+        {
+          "name": "First.Front.quarter_fit",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Front.final_fit",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Front.half_period",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Front.two_fronts",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Front.exclusion",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Front.light_quarter",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Front.sound_one",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Front.midpoint",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "First/Cost",
+      "sha256": "502730278ac93af9963e41ec62acec9146a85f3b9213ac2506b455f3e25c5118",
+      "imports": [],
+      "axioms": [
+        {
+          "name": "First.Cost.stable_line_cost",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Cost.support_cost",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Cost.chord",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Cost.second_difference",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Cost.conditioning",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Cost.line_cost",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "First/Local",
+      "sha256": "79311922d20157b94ac32253bda3d675a893c832827d47e4f79843077b60df3b",
+      "imports": [],
+      "axioms": [
+        {
+          "name": "First.Local.complex_weights",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Local.real_weights",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Local.phase_neg",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Local.phase_multiple",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Local.phase_injective",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Local.code_bound",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Local.code_injective",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Local.node_neg",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Local.site_phase",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Local.separated",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Local.site_bound",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Local.local_source",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Local.extent_lt",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Local.arbitrarily_local",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Local.echo_local",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Local.coefficient_neg",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Local.local_iff_hermitian",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Local.collapsed",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Local.centred_source",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Local.real_readout",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Local.local_real_readout",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "First/Price",
+      "sha256": "e931295b4244b9e3d6646bfea60f40a520fe137c6f1b5408c3f3b067befa39e5",
+      "imports": [
+        "First/Local",
+        "First/Cost"
+      ],
+      "axioms": [
+        {
+          "name": "First.Price.axial_identity",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Price.price",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Price.possible_but_large",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "First/Readings",
+      "sha256": "5e51c00e183fa5bc834fd7b4a017fdb6d949a6a13203b353fbc443560eaa0fed",
+      "imports": [
+        "First/Price",
+        "First/Front"
+      ],
+      "axioms": [
+        {
+          "name": "First.Readings.second_difference",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Readings.off_axis",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Readings.line",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Readings.bounded_source",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Readings.early_front",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Readings.final_front",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "First/Site",
+      "sha256": "f8ce322c88ff7afcd37f16ab28da92bd6616644ef4c650e2ef519fbbd47bacb1",
+      "imports": [
+        "First/Readings"
+      ],
+      "axioms": [
+        {
+          "name": "First.Site.measured",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Site.one_site",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Site.gap",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Site.anywhere",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "First.Site.ignore_phase",
+          "uses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "First",
+      "sha256": "a6b38b01049f6953c07b56d5d86f38d48be2f19ea25fc7cb2f83fe84a7a6d758",
+      "imports": [
+        "First/Background",
+        "First/Pilot",
+        "First/Waves",
+        "First/Channel",
+        "First/Geometry",
+        "First/Potential",
+        "First/Acoustic",
+        "First/Front",
+        "First/Cost",
+        "First/Local",
+        "First/Price",
+        "First/Readings",
+        "First/Site"
+      ],
+      "axioms": []
+    }
+  ]
+}

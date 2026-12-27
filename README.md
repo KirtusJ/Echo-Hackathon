@@ -6,6 +6,8 @@
 
 [Illustrated introduction](brand/vermilion/ECHO-Return.pdf) · [42-page paper](release/ECHO.pdf) · [Download the 4K film](https://raw.githubusercontent.com/KirtusJ/Echo-Hackathon/main/release/ECHO.mp4) · [Adversarial review](review/responses.md)
 
+**[ECHO III · The first second](round3/)** asks whether a reversible signal can carry a fictional radiation universe from its singular boundary to one second. [Watch the 40-second GPU film](https://raw.githubusercontent.com/KirtusJ/Echo-Hackathon/main/round3/release/ECHO-III.mp4) · [Read the illustrated report](round3/release/ECHO-III.pdf) · [Inspect the findings and failures](round3/review/decision.md)
+
 The film is silent, 143 seconds, 3840 × 2160, 30 fps with twelve chapters. This repository contains the smaller UHD screening encode. The research master has its own [frame report](review/encoded.json) and [motion report](review/reversal.json). Individual clocks occasionally overlap in the moving projection. The flat panels at 43 and 103 seconds expose the full signed train and phase comparisons. Neither film is used as proof.
 
 Explore the [vermilion edition](brand/vermilion/) for the artwork, [nine-second overture](brand/vermilion/motion/ECHO-Overture.mp4) and [design review](brand/vermilion/ECHO-Design.pdf). To try all three return tests, download [ECHO-Lab.html](brand/vermilion/ECHO-Lab.html), open it in a browser and select **Notes**.
