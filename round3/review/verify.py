@@ -117,7 +117,9 @@ def check_observations(rows,update):
         assert row['j']==b['j'] and row['rms_ppm']==b['expected_rms_ppm'],'prediction'
         assert abs(b['measured_std_ppm']/row['rms_ppm']-1)<5e-5,'grid power'
     independent=report('review/probes.json')
-    assert independent['units']=='ppm' and len(independent['xyz'])==6
+    assert independent['units']=='ppm'
+    assert independent['xyz']==[[59,68,52],[45,43,66],[76,55,54],
+                                 [90,79,78],[108,46,15],[114,108,55]],'probe order'
     resolved=0
     for row,cpu in zip(rows,independent['rows'],strict=True):
         assert row['j']==cpu['j'] and abs(row['rms_ppm']-cpu['rms'])<1e-10,'CPU power'

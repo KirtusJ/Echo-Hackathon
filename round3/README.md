@@ -37,7 +37,7 @@ The first command cross-checks stored receipts, sources, film and PDF hashes, ti
 
 ### Shared-log challenge
 
-The step logs share a source. [Issue 18](https://github.com/KirtusJ/Echo-Hackathon/issues/18) identified coherent edits that a comparison between them could miss. Run `python review/mutations.py` to exercise the four rejection cases in memory. The verifier also compares all six signed probes with a separate transform. To regenerate the independent reference with NumPy and SciPy, run `python review/probes.py`. It uses the same packet parameters and random streams. Only absolute differences below 0.00004 ppm are accepted. The sign test applies above 0.01 ppm in absolute reference value.
+The step logs share a source. [Issue 18](https://github.com/KirtusJ/Echo-Hackathon/issues/18) identified coherent edits that a comparison between them could miss. Run `python review/mutations.py` to exercise the four reported cases and a reversal of the six coordinate labels in memory. The verifier also compares all six signed probes with a separate transform. To regenerate the independent reference with NumPy and SciPy, run `python review/probes.py`. It uses the same packet parameters and random streams. Only absolute differences below 0.00004 ppm are accepted. The sign test applies above 0.01 ppm in absolute reference value.
 
 ### Mathematics first
 

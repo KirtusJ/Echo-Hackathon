@@ -37,3 +37,17 @@ if __name__=='__main__':
     for m,reason in [('swap','grid order'),('power','prediction'),('sign','probe magnitude')]:
         check(m,True,reason)
     check('swap',False,'grid order')
+    original=verify.report
+    def reorder(path):
+        obj=original(path)
+        if path=='review/probes.json':
+            obj['xyz'].reverse()
+        return obj
+    with patch.object(verify,'report',reorder),contextlib.redirect_stdout(io.StringIO()):
+        try:
+            verify.check_edition()
+        except AssertionError as e:
+            assert str(e)=='probe order'
+        else:
+            raise RuntimeError('accepted reversed probe coordinates')
+    print('Rejected reversed reference coordinates')
