@@ -1,0 +1,3 @@
+SPO1 R a b
+eq a a * b b * -
+goal eq a b -

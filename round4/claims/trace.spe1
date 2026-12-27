@@ -1,0 +1,20 @@
+SPE1
+SPO1 R a b c d e f
+goal ge 6 a a * b b * + c c * + d d * + e e * + f f * + * a b + c + d + e + f + a b + c + d + e + f + * -
+at 1 1 1 1 1 1
+scale 1
+square 1 a b -
+square 1 a c -
+square 1 a d -
+square 1 a e -
+square 1 a f -
+square 1 b c -
+square 1 b d -
+square 1 b e -
+square 1 b f -
+square 1 c d -
+square 1 c e -
+square 1 c f -
+square 1 d e -
+square 1 d f -
+square 1 e f -

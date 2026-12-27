@@ -1,0 +1,2 @@
+SPO1 R a b c d e f
+goal ge 6 a a * b b * + c c * + d d * + e e * + f f * + * a b + c + d + e + f + a b + c + d + e + f + * -

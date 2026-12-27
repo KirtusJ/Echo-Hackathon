@@ -1,0 +1,4 @@
+SPO1 R x y
+gt x
+eq 3 y * x -
+goal gt y

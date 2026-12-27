@@ -1,0 +1,5 @@
+SPX1
+SPO1 R a b c d e f u
+eq u d - u d - * u e - u e - * + u f - u f - * + u a - u a - * + u b - u b - * + u c - u c - * + a a * b b * + c c * + d d * + e e * + f f * + -
+goal eq u d - u e - + u f - + u a - + u b - + u c - + a b + c + d + e + f + -
+at 1 0 0 0 0 0 0

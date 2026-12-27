@@ -1,0 +1,7 @@
+SPE1
+SPO1 R a b c d e f h
+eq 3 h * a b + c + d + e + f + -
+goal eq 6 a 2 + * 6 b 2 + * + 6 c 2 + * + 6 d 2 + * + 6 e 2 + * + 6 f 2 + * + 18 h 4 + * -
+at -2 -2 -2 -2 -2 -2 -4
+scale 1
+ideal 0 -6

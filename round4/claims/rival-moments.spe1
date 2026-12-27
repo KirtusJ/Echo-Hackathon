@@ -1,0 +1,5 @@
+SPE1
+SPO1 R a b c d e f z
+goal eq a z - b z + + c z - + d z + + e z - + f z + + a b + c + d + e + f + - a z - b z + + c z - + d z + + e z - + f z + + a b + c + d + e + f + - * a z - c z - - d z + - f z + + a c - d - f + - a z - c z - - d z + - f z + + a c - d - f + - * + b z + c z - + e z - - f z + - b c + e - f - - b z + c z - + e z - - f z + - b c + e - f - - * +
+at 3 0 0 0 0 0 1
+scale 1

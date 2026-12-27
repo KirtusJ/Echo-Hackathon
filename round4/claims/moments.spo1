@@ -1,0 +1,2 @@
+SPO1 R a b c d e f u
+goal eq u d - u f - - u a - - u c - + a c - d - f + - u d - u f - - u a - - u c - + a c - d - f + - * u e - u f - + u b - - u c - - b c + e - f - - u e - u f - + u b - - u c - - b c + e - f - - * +

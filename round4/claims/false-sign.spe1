@@ -1,0 +1,5 @@
+SPX1
+SPO1 R a b
+eq a a * b b * -
+goal eq a b -
+at 1 -1

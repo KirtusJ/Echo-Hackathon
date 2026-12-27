@@ -16,3 +16,4 @@ model/frames.bin
 *.partial.mp4
 !*.hn
 !*.hb
+cube/frames.bin

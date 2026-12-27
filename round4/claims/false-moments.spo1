@@ -1,0 +1,6 @@
+SPO1 R a b c d e f
+eq a b + c + d + e + f + 3 -
+eq a a * b b * + c c * + d d * + e e * + f f * + 9 -
+eq a c - d - f + 3 -
+eq b c + e - f -
+goal eq d 2 +
