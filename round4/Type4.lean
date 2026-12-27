@@ -260,7 +260,7 @@ def load (file : String) : IO Font := do
   let mut gs : Array Glyph := Array.replicate 0x2800 {}
   for i in [32:256] do
     gs := gs.set! i (parseGlyph face (glyphIndex d cm i))
-  for c in "—–’“”…×−→←↑↓•↔∆Δ≃≈≥≤⌁○●◯△▽□■⊕⊖∘∑√π√αβγθλμρστφω".toList do
+  for c in "—–'“”…×−→←↑↓•↔∆Δ≃≈≥≤⌁○●◯△▽□■⊕⊖∘∑√π√αβγθλμρστφω".toList do
     gs := gs.set! c.toNat (parseGlyph face (glyphIndex d cm c.toNat))
   return ⟨gs⟩
 
@@ -327,7 +327,9 @@ private def stamp (b : ByteArray) (g : Glyph) (x y px : Float) (color : UInt32) 
   let top := (y+px*g.y0).floor-1
   let stride := nat (x+px*g.x1-left).ceil+2
   let rows := nat (y+px*g.y1-top).ceil+1
-  if left >= 3840 || top >= 2160 || left + real stride <= 0 || top + real rows <= 0 then return b
+  let stridePx := if b.size == 7680*4320*3 then 7680 else 3840
+  let heightPx := if stridePx == 7680 then 4320 else 2160
+  if left >= real stridePx || top >= real heightPx || left + real stride <= 0 || top + real rows <= 0 then return b
   let alpha := fill g px (x-left) (y-top) stride rows
   let red := (color >>> 16) &&& 255
   let green := (color >>> 8) &&& 255
@@ -337,12 +339,12 @@ private def stamp (b : ByteArray) (g : Glyph) (x y px : Float) (color : UInt32) 
   let skip := nat (-left)
   for j in [0:rows] do
     let row := top + real j
-    if row < 0 || row >= 2160 then continue
-    let offset := 3840*nat row + base
+    if row < 0 || row >= real heightPx then continue
+    let offset := stridePx*nat row + base
     let mut a := 0.0
     for i in [0:stride] do
       a := a + alpha[j*stride+i]!
-      if i < skip || i-skip+base >= 3840 then continue
+      if i < skip || i-skip+base >= stridePx then continue
       let k := min 256 (a.abs*256 + 0.5).toUInt32
       if k == 0 then continue
       let p := 3*(offset + (i-skip))
@@ -351,7 +353,7 @@ private def stamp (b : ByteArray) (g : Glyph) (x y px : Float) (color : UInt32) 
       img := writeChannel img (p+2) blue k
   return img
 
-/-- Coordinates refer to the baseline on a top-down RGB24 UHD plane.
+/-- Coordinates refer to the baseline on a top-down RGB24 UHD or 8K plane.
     px is the em height. Tracking adds UHD pixels between characters. -/
 def draw (b : ByteArray) (font : Font) (s : String) (x baseline : Nat)
     (px : Float) (color : UInt32) (tracking : Float := 0.0) : ByteArray := Id.run do

@@ -65,8 +65,11 @@ def interpolate (a b : FloatArray) (z : Float) : FloatArray := Id.run do
   let cur := buf[i]!.toUInt32
   buf.set! i ((cur * (256-k) + c*k + 128) >>> 8).toUInt8
 
+@[inline] def stridePx (b : ByteArray) : Nat := if b.size == 7680*4320*3 then 7680 else W
+@[inline] def rowsPx (b : ByteArray) : Nat := if b.size == 7680*4320*3 then 4320 else H
+
 @[inline] def plot (b : ByteArray) (x y : Nat) (col : UInt32) (opacity : Float) : ByteArray :=
-  let i := (W*y+x)*3
+  let i := (stridePx b*y+x)*3
   let k := (sat opacity*256.0).toUInt32
   let b := mix b i (col >>> 16) k
   let b := mix b (i+1) ((col >>> 8) &&& 255) k
@@ -76,9 +79,9 @@ def disc (b : ByteArray) (cx cy rad : Float) (col : UInt32)
     (opacity : Float := 1.0) (blur : Float := 1.0) : ByteArray := Id.run do
   let m := rad + blur*0.5
   let mut buf := b
-  for y in [idx (hi 0 (cy-m)):min H (idx (cy+m)+1)] do
+  for y in [idx (hi 0 (cy-m)):min (rowsPx b) (idx (cy+m)+1)] do
     let dy := sq (fl y - cy)
-    for x in [idx (hi 0 (cx-m)):min W (idx (cx+m)+1)] do
+    for x in [idx (hi 0 (cx-m)):min (stridePx b) (idx (cx+m)+1)] do
       let d := sq (fl x - cx) + dy
       if d < m*m then
         buf := plot buf x y col (opacity * sat ((m-d.sqrt)/blur))
@@ -91,8 +94,8 @@ def line (b : ByteArray) (x0 y0 x1 y1 width : Float) (col : UInt32) (opacity : F
   let m := width*0.5 + 0.5
   let den := hi 0.00001 (vx*vx + vy*vy)
   let left := idx (hi 0 (lo x0 x1 - m))
-  let right := min W (idx (hi 0 (hi x0 x1 + m))+1)
-  for y in [idx (hi 0 (lo y0 y1-m)):min H (idx (hi 0 (hi y0 y1+m))+1)] do
+  let right := min (stridePx b) (idx (hi 0 (hi x0 x1 + m))+1)
+  for y in [idx (hi 0 (lo y0 y1-m)):min (rowsPx b) (idx (hi 0 (hi y0 y1+m))+1)] do
     let dy := fl y-y0
     for x in [left:right] do
       let dx := fl x-x0
