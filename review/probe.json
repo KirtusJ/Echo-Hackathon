@@ -1,0 +1,266 @@
+{
+  "method": "Nearest multiples of 1/2^bits, ties to even, exact integer comparisons",
+  "order": "Setting rows 00,01,10,11. Within each row counts for outputs 00,01,10,11.",
+  "cutsChecked": 32766,
+  "cutBitRange": [
+    3,
+    16
+  ],
+  "signedKRange": [
+    -120,
+    120
+  ],
+  "sweep": [
+    {
+      "m": 83,
+      "bits": 8,
+      "exactExclusions": 20,
+      "reportedExclusions": 4
+    },
+    {
+      "m": 83,
+      "bits": 9,
+      "exactExclusions": 20,
+      "reportedExclusions": 4
+    },
+    {
+      "m": 83,
+      "bits": 10,
+      "exactExclusions": 20,
+      "reportedExclusions": 12
+    },
+    {
+      "m": 83,
+      "bits": 11,
+      "exactExclusions": 20,
+      "reportedExclusions": 16
+    },
+    {
+      "m": 88,
+      "bits": 8,
+      "exactExclusions": 18,
+      "reportedExclusions": 0
+    },
+    {
+      "m": 88,
+      "bits": 9,
+      "exactExclusions": 18,
+      "reportedExclusions": 2
+    },
+    {
+      "m": 88,
+      "bits": 10,
+      "exactExclusions": 18,
+      "reportedExclusions": 8
+    },
+    {
+      "m": 88,
+      "bits": 11,
+      "exactExclusions": 18,
+      "reportedExclusions": 8
+    }
+  ],
+  "examples": [
+    {
+      "m": 88,
+      "k": -23,
+      "bits": 8,
+      "overlapApprox": 0.060480889475093155,
+      "scoreApprox": 2.003427441728778,
+      "reportedScore": "2",
+      "counts": [
+        [
+          128,
+          0,
+          0,
+          128
+        ],
+        [
+          128,
+          0,
+          0,
+          128
+        ],
+        [
+          64,
+          64,
+          64,
+          64
+        ],
+        [
+          64,
+          64,
+          64,
+          64
+        ]
+      ],
+      "commonTable": true
+    },
+    {
+      "m": 88,
+      "k": -23,
+      "bits": 9,
+      "overlapApprox": 0.060480889475093155,
+      "scoreApprox": 2.003427441728778,
+      "reportedScore": "129/64",
+      "counts": [
+        [
+          256,
+          0,
+          0,
+          256
+        ],
+        [
+          256,
+          0,
+          0,
+          256
+        ],
+        [
+          129,
+          127,
+          127,
+          129
+        ],
+        [
+          127,
+          129,
+          129,
+          127
+        ]
+      ],
+      "commonTable": false
+    },
+    {
+      "m": 88,
+      "k": -23,
+      "bits": 10,
+      "overlapApprox": 0.060480889475093155,
+      "scoreApprox": 2.003427441728778,
+      "reportedScore": "2",
+      "counts": [
+        [
+          511,
+          1,
+          1,
+          511
+        ],
+        [
+          511,
+          1,
+          1,
+          511
+        ],
+        [
+          257,
+          255,
+          255,
+          257
+        ],
+        [
+          255,
+          257,
+          257,
+          255
+        ]
+      ],
+      "commonTable": true
+    },
+    {
+      "m": 88,
+      "k": -23,
+      "bits": 11,
+      "overlapApprox": 0.060480889475093155,
+      "scoreApprox": 2.003427441728778,
+      "reportedScore": "513/256",
+      "counts": [
+        [
+          1023,
+          1,
+          1,
+          1023
+        ],
+        [
+          1023,
+          1,
+          1,
+          1023
+        ],
+        [
+          514,
+          510,
+          510,
+          514
+        ],
+        [
+          510,
+          514,
+          514,
+          510
+        ]
+      ],
+      "commonTable": false
+    },
+    {
+      "m": 83,
+      "k": -120,
+      "bits": 8,
+      "overlapApprox": 0.06781830335244382,
+      "scoreApprox": 2.001796630054112,
+      "reportedScore": "65/32",
+      "counts": [
+        [
+          128,
+          0,
+          0,
+          128
+        ],
+        [
+          128,
+          0,
+          0,
+          128
+        ],
+        [
+          65,
+          63,
+          63,
+          65
+        ],
+        [
+          63,
+          65,
+          65,
+          63
+        ]
+      ],
+      "commonTable": false
+    }
+  ],
+  "twoBitCounterexample": [
+    [
+      2,
+      0,
+      0,
+      2
+    ],
+    [
+      2,
+      0,
+      0,
+      2
+    ],
+    [
+      2,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      2,
+      2,
+      0
+    ]
+  ]
+}

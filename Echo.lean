@@ -24,5 +24,6 @@ import Echo.Oscillator
 import Echo.Projection
 import Echo.Recorder
 import Echo.Records
+import Echo.Resolution
 import Echo.Retune
 import Echo.Supremum

@@ -1,0 +1,198 @@
+{
+  "oracle": {
+    "streams": 25,
+    "ticks_including_silence": 65749,
+    "gate_pairs": 16356,
+    "matched_depth8_files": {
+      "clean": {
+        "rows_including_END": 1278,
+        "sha256": "62a086f523a6f5cf2706c14c41fcbde3cf9417efe004e3fade3e799ce16603e2"
+      },
+      "fault": {
+        "rows_including_END": 1278,
+        "sha256": "4a506a423f5829e12ee78abb881929a6bd800df5b43f4f0643c08670546ce48f"
+      }
+    }
+  },
+  "orders": {
+    "cases_by_depth": {
+      "0": {
+        "assignment_order_pairs": 1,
+        "distinct_wait_orders": 1
+      },
+      "1": {
+        "assignment_order_pairs": 1,
+        "distinct_wait_orders": 1
+      },
+      "2": {
+        "assignment_order_pairs": 4,
+        "distinct_wait_orders": 2
+      },
+      "3": {
+        "assignment_order_pairs": 36,
+        "distinct_wait_orders": 6
+      },
+      "4": {
+        "assignment_order_pairs": 576,
+        "distinct_wait_orders": 24
+      },
+      "8": {
+        "assignment_order_pairs": 9,
+        "distinct_wait_orders": 7
+      }
+    },
+    "peak_frames_by_wait_order_depth8": {
+      "1,2,4,8,16,32,64,128": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "128,64,32,16,8,4,2,1": [
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "16,64,4,1,32,128,2,8": [
+        16,
+        32,
+        4,
+        1,
+        4,
+        4,
+        1,
+        1
+      ]
+    }
+  },
+  "impulses": [
+    {
+      "waits": [],
+      "wire_ticks": 4,
+      "visible_at_root": 2,
+      "nonzero_detail_events": 0
+    },
+    {
+      "waits": [
+        1
+      ],
+      "wire_ticks": 8,
+      "visible_at_root": 4,
+      "nonzero_detail_events": 4
+    },
+    {
+      "waits": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "wire_ticks": 1024,
+      "visible_at_root": 512,
+      "nonzero_detail_events": 4096
+    },
+    {
+      "waits": [
+        16,
+        64,
+        4,
+        1,
+        32,
+        128,
+        2,
+        8
+      ],
+      "wire_ticks": 1024,
+      "visible_at_root": 512,
+      "nonzero_detail_events": 4096
+    }
+  ],
+  "controls": {
+    "clean": {
+      "nonzero_ticks": [
+        1021,
+        1022,
+        1023,
+        1024
+      ],
+      "return": [
+        "3",
+        "4",
+        "-3",
+        "-4"
+      ],
+      "nonzero_details": 0,
+      "malformed_frames": 0
+    },
+    "both_redundant_samples_plus_one": {
+      "return": [
+        "3",
+        "4",
+        "-3",
+        "-4"
+      ],
+      "nonzero_details": 0,
+      "malformed_frames": 256
+    },
+    "reader_one_tick_late": {
+      "return": [
+        "4",
+        "-3",
+        "-4",
+        "3"
+      ],
+      "nonzero_details": 0,
+      "malformed_frames": 188
+    },
+    "valid_frame_quarter_turn": {
+      "return": [
+        "4",
+        "-3",
+        "-4",
+        "3"
+      ],
+      "nonzero_details": 0,
+      "malformed_frames": 0
+    },
+    "reader_one_tick_early": {
+      "return": [
+        "-463/256",
+        "663/256",
+        "463/256",
+        "-663/256"
+      ],
+      "nonzero_details": 255,
+      "malformed_frames": 188
+    },
+    "reader_one_frame_early": {
+      "return": [
+        "561/256",
+        "-51/128",
+        "-561/256",
+        "51/128"
+      ],
+      "nonzero_details": 240,
+      "malformed_frames": 0
+    },
+    "loss_if_stopped_at_last_input_tick": "-4",
+    "depth1_same_through_tick4": {
+      "return_at_tick5": [
+        "3",
+        "7/2"
+      ]
+    }
+  }
+}
