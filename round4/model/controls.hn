@@ -1,0 +1,15 @@
+# Each negative trial receives a private copy. No readback is edited in place.
+fn main(original) {
+    put("test,status_bits\n")
+    for i in 1 .. 4 {
+        copy = join(original)
+        if host(5, "disturb", copy, i) != i { stop("mutation failed") }
+        status = host(5, "status", copy, 1)
+        put(decimal(i), ",", decimal(status), "\n")
+        if host(5, "accept", copy) != 0 { stop("incorrect acceptance") }
+    }
+    short = original[0:len(original)-8]
+    if host(5, "accept", short) != 0 { stop("short input admitted") }
+    put("4,",decimal(host(5,"status",short,1)),"\n")
+    return 0
+}

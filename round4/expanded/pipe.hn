@@ -1,0 +1,26 @@
+# Humboldt pipeline for the stock Windows Canary tools.
+# All arithmetic on simulated states lives in the four checked modules.
+const SIZE = 1009200
+fn pass(part, expected) {
+    if kind(part)==0 { stop("pipeline worker failed") }
+    if len(part)!=expected+1 { stop("short pipeline result") }
+    if part[expected]!=0 { stop("worker status ", decimal(part[expected])) }
+    return part[0:expected]
+}
+fn main() {
+    point = command(".\\band0.exe\0run\0seed.hn\0--allow\0functions","")
+    last = pass(point,SIZE)
+    put(last)
+    blank = bytes(SIZE)
+    for tick in 0 .. 72 {
+        pair = join(last,blank)
+        for band in 0 .. 4 {
+            words = join(".\\band", decimal(band), ".exe\0run\0shift.hn\0-\0--allow\0functions")
+            data = command(words,pair)
+            pair = pass(data,SIZE*2)
+        }
+        last = pair[SIZE:2*SIZE]
+        put(last)
+    }
+    return 0
+}

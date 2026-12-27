@@ -6,3 +6,4 @@
 *.spe1 text eol=lf
 *.bin binary
 *.mp4 binary
+*.csv text eol=lf

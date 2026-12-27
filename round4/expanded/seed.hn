@@ -1,0 +1,8 @@
+# One raw slice, with the six-port seed matrix populated by Canary.
+fn main() {
+    frame = bytes(1009200)
+    n = host(5, "point", frame)
+    if n * 8 != len(frame) { stop("point size") }
+    put(frame)
+    return 0
+}

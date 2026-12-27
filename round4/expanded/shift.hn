@@ -1,0 +1,10 @@
+# The first slice is the previous state. Each band fills only its own
+# distinct addresses in the second. Copy into private writable storage.
+fn main(pair) {
+    if len(pair) != 2018400 { stop("pair input") }
+    data = join(pair)
+    n = host(5, "sweep", data)
+    if n * 8 != len(pair) { stop("pair output") }
+    put(data)
+    return 0
+}

@@ -1,0 +1,248 @@
+# ECHO IV | independent controls for the fixed archive shape.
+# Every reading is integer-valued. Errors have units of 1e-15 in amplitude
+# or energy, floored. A value of 9e18 indicates a malformed or invalid run.
+const FAIL = 9000000000000000000
+const N = 9208950
+const SLAB = 126150
+const CENTRE = 63072
+const SIDE = 145
+const R = 72
+
+fn validity(a: read f64[n], n, step) -> u64
+    if n != N -> bad
+    if step > R -> bad
+    i = step * SLAB
+    end = i + SLAB
+    lo = R - step
+    hi = R + step
+    u = lo + R
+    v = hi + R
+    x = 0
+    y = 0
+    d = 0
+    active = 0
+  link more
+    if i >= end -> done
+    if i >= n -> bad
+    f: f64 = a[i]
+    if f != f -> bad
+    if f == 0.0 -> next
+    if x < lo -> bad
+    if y < lo -> bad
+    if x > hi -> bad
+    if y > hi -> bad
+    x += y
+    if x < u -> bad
+    if x > v -> bad
+    x -= y
+    if step != 0 -> count
+    if f != 1.0 -> bad
+  link count
+    active += 1
+  link next
+    i += 1
+    d += 1
+    if d < 6 -> more
+    d = 0
+    x += 1
+    if x < SIDE -> more
+    x = 0
+    y += 1
+    -> more
+  link done
+    if step != 0 -> ok
+    if active != 6 -> bad
+  link ok
+    return active
+  link bad
+    return FAIL
+
+fn sumerror(a: read f64[n], n, step, power) -> u64
+    if n != N -> bad
+    if step > R -> bad
+    i = step * SLAB
+    end = i + SLAB
+    s: f64 = 0.0
+    c: f64 = 0.0
+  link more
+    if i >= end -> done
+    if i >= n -> bad
+    f: f64 = a[i]
+    if f != f -> bad
+    t: f64 = abs f
+    if t > 3.0 -> bad
+    if power == 0 -> add
+    f = f * f
+  link add
+    f = f - c
+    t = s + f
+    c = t - s
+    c = c - f
+    s = t
+    i += 1
+    -> more
+  link done
+    s = s - 6.0
+    s = abs s
+    if s > 1.0 -> bad
+    s = s * 1000000000000000.0
+    k: i64 = whole s
+    return k
+  link bad
+    return FAIL
+
+# At each old site pull the six port values from their next-step destinations.
+# Apply the local involution to reconstruct each earlier amplitude independently.
+fn backerror(a: read f64[n], n, step) -> u64
+    if n != N -> bad
+    if step > R -> bad
+    if step == 0 -> zero
+    prior = step - 1
+    i = prior * SLAB
+    i += 876
+    end = step * SLAB
+    x = 1
+    y = 1
+    worst: f64 = 0.0
+  link more
+    if i >= end -> done
+    if i > 9081918 -> bad
+    p: f64 = a[i + 126156]
+    q: f64 = a[i + 127021]
+    r: f64 = a[i + 127016]
+    s: f64 = a[i + 126147]
+    t: f64 = a[i + 125284]
+    u: f64 = a[i + 125291]
+    z: f64 = u + t
+    z = z + s
+    z = z + r
+    z = z + q
+    z = z + p
+    z = z / 3.0
+    d: f64 = a[i]
+    d = d + s
+    d = d - z
+    d = abs d
+    if d != d -> bad
+    if d <= worst -> two
+    worst = d
+  link two
+    d = a[i + 1]
+    d = d + t
+    d = d - z
+    d = abs d
+    if d != d -> bad
+    if d <= worst -> three
+    worst = d
+  link three
+    d = a[i + 2]
+    d = d + u
+    d = d - z
+    d = abs d
+    if d != d -> bad
+    if d <= worst -> four
+    worst = d
+  link four
+    d = a[i + 3]
+    d = d + p
+    d = d - z
+    d = abs d
+    if d != d -> bad
+    if d <= worst -> five
+    worst = d
+  link five
+    d = a[i + 4]
+    d = d + q
+    d = d - z
+    d = abs d
+    if d != d -> bad
+    if d <= worst -> six
+    worst = d
+  link six
+    d = a[i + 5]
+    d = d + r
+    d = d - z
+    d = abs d
+    if d != d -> bad
+    if d <= worst -> next
+    worst = d
+  link next
+    i += 6
+    x += 1
+    if x < 144 -> more
+    x = 1
+    i += 12
+    y += 1
+    if y < 144 -> more
+    y = 1
+    i += 1740
+    -> more
+  link done
+    if worst > 3.0 -> bad
+    worst = worst * 1000000000000000.0
+    k: i64 = whole worst
+    return k
+  link zero
+    return 0
+  link bad
+    return FAIL
+
+# Fixed absolute cutoffs in femto-units. These are numerical controls.
+# Mask code 1 shape or support, 2 sum, 4 squared norm, 8 reconstruction.
+fn status(a: read f64[n], n, step) -> u64
+    bits = 0
+    x = validity(a,n,step)
+    if x < FAIL -> signed
+    bits += 1
+  link signed
+    x = sumerror(a,n,step,0)
+    if x < 16 -> energy
+    bits += 2
+  link energy
+    x = sumerror(a,n,step,1)
+    if x < 16 -> inverse
+    bits += 4
+  link inverse
+    x = backerror(a,n,step)
+    if x < 4 -> done
+    bits += 8
+  link done
+    return bits
+
+fn accept(a: read f64[n], n) -> u64
+    if n != N -> bad
+    step = 0
+  link again
+    x = status(a,n,step)
+    if x != 0 -> bad
+    step += 1
+    if step <= R -> again
+    return 1
+  link bad
+    return 0
+
+# Tests perturb only caller-owned copies of the first nonzero step.
+# Move to a different port at the same node, preserving sum and energy.
+# Change the sign only, preserving energy. Or jump beyond the front.
+fn disturb(a: write f64[n], n, task) -> u64
+    if n != N -> bad
+    v: f64 = a[189228]
+    zero: f64 = 0.0
+    if task == 1 -> sign
+    if task == 2 -> direction
+    if task == 3 -> jump
+    -> bad
+  link sign
+    v = zero - v
+    a[189228] = v
+    return 1
+  link direction
+    a[189229] = v
+    a[189228] = zero
+    return 2
+  link jump
+    a[189234] = v
+    a[189228] = zero
+    return 3
+  link bad
+    return 0
