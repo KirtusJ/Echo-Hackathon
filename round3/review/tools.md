@@ -1,0 +1,7 @@
+# Instrument selection before simulation
+
+Intel UHD integrated graphics, Windows driver 31.0.101.2140. A real OpenGL 4.3 context reported workgroups up to 1024 invocations and 2048 cells per 3D texture dimension. A stand-alone fragment workload with a 128³ half-float texture, 72 trilinear samples and a four-channel readback took about 149 ms per UHD frame over five timed draws after one warm-up. This planning estimate excludes the solver, lighting, typography and video. A 45-frame UHD Quick Sync H.264 synthetic encoder exercise also completed. Actual production settings, GPU execution and timings must be checked separately.
+
+Use ModernGL for explicit compute, texture storage and camera rays. Use the already installed NumPy and SciPy for precision controls, Python for orchestration and FFmpeg for a standard MP4. Use the pinned Lean 4.19.0 and Mathlib for theorem statements. The solver does not inherit the correctness of a formal statement until its operations, units and errors are checked. Reusing the available stack avoids changes to system GPU drivers.
+
+A direct visual reference is [Max, Optical Models for Direct Volume Rendering](https://ieeexplore.ieee.org/document/468400/). The optical integral in this project is a visual encoding of an opaque plasma's calculated contrast. Its palette, transparency and viewpoint have no observational standing. For caveats about the thermal bath see [Escudero on neutrino decoupling](https://arxiv.org/abs/2001.04466) and [Saikawa and Shirai on the changing effective species](https://arxiv.org/abs/1803.01038).
