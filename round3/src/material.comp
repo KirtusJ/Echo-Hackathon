@@ -1,0 +1,26 @@
+#version 430
+layout(local_size_x=4,local_size_y=4,local_size_z=4) in;
+layout(binding=1,rgba16f) writeonly uniform image3D medium;
+uniform sampler3D contrast;
+uniform float gain;
+uniform vec3 light;
+uniform float dx;
+float probe(vec3 p) { return textureLod(contrast,p,0.).r*gain; }
+void main() {
+    ivec3 id=ivec3(gl_GlobalInvocationID.xyz);
+    vec3 p=(vec3(id)+.5)*dx;
+    vec3 x=vec3(dx,0.,0.);
+    float d=probe(p);
+    vec3 grad=.5*vec3(probe(p+x.xyz)-probe(p-x.xyz),probe(p+x.zxy)-probe(p-x.zxy),
+                   probe(p+x.yzx)-probe(p-x.yzx));
+    float occlude=0.;
+    for(int j=0;j<10;j++) {
+        float offset=dx*float(j+1)*1.6;
+        float v=abs(probe(p+light*offset));
+        occlude+=min(max(v-.95,0.),2.)*.101;
+    }
+    float len=length(grad);
+    vec3 normal=-sign(d)*grad/(.05+len);
+    float lit=(.58+.42*dot(normal,light))*exp(-occlude);
+    imageStore(medium,id,vec4(d,lit,min(len,2.),0.));
+}

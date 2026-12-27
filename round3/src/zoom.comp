@@ -1,0 +1,18 @@
+#version 430
+// Separable periodic cubic midpoint reconstruction for display only.
+// Keep original samples on even indices and evaluate the midpoints at odd indices.
+layout(local_size_x=8, local_size_y=4, local_size_z=4) in;
+uniform sampler3D grid;
+layout(binding=1, rgba16f) writeonly uniform image3D target;
+uniform ivec3 stride3;
+void main(){
+    ivec3 id=ivec3(gl_GlobalInvocationID.xyz);
+    vec3 d=1./vec3(textureSize(grid,0));
+    vec3 x=(vec3(id)+.5)*d;
+    vec3 h=vec3(stride3)*d;
+    vec4 a=textureLod(grid,x,0.);
+    vec4 b=1.125*textureLod(grid,x+.5*h,0.)-.0625*(textureLod(grid,x-h,0.)+textureLod(grid,x+2.*h,0.));
+    ivec3 dest=id+stride3*id;
+    imageStore(target,dest,a);
+    imageStore(target,dest+stride3,b);
+}

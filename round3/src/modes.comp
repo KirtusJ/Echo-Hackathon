@@ -1,0 +1,44 @@
+#version 430
+// The caller supplies one pilot transition, shared by all modes.
+// Each state is (cos q, sin q) on the launch orbit.
+layout(local_size_x=256) in;
+layout(std430, binding=0) readonly buffer Data { vec4 src[]; };
+layout(std430, binding=1) buffer Modes { vec2 state[]; };
+layout(std430, binding=2) writeonly buffer Output { vec2 freq[]; };
+uniform float u, du;
+uniform int emit_field;
+void main() {
+    uint i=gl_GlobalInvocationID.x;
+    vec4 w=src[i];
+    if (w.w==0.) {
+        if (emit_field!=0) freq[i]=vec2(0.);
+        return;
+    }
+    float h=w.z*du;
+    float s,c;
+    // On the production step |h| < 0.103. Avoid this driver's trigonometric bias.
+    if (abs(h)<=0.125) {
+        float b=h*h;
+        s=h*(1.+b*(-1./6.+b*(1./120.-b/5040.)));
+        c=1.+b*(-.5+b*(1./24.+b*(-1./720.+b/40320.)));
+    } else {
+        // Available for deliberately large-step comparison, never used in the film.
+        s=sin(h);
+        c=cos(h);
+    }
+    vec2 p=state[i];
+    p=vec2(c*p.x-s*p.y,s*p.x+c*p.y);
+    // Compensate FP32 norm drift. Ideal rotations need no rescaling.
+    p*=inversesqrt(dot(p,p));
+    state[i]=p;
+    if (emit_field==0) return;
+    float q=w.z*u, q2=q*q;
+    float wgt;
+    if (abs(q)<0.25) {
+        // Regular launch series near q = 0, not the singular solution.
+        wgt=q2*(1./3.+q2*(-1./30.+q2*(1./840.-q2/45360.)));
+    } else {
+        wgt=p.y/q-p.x;
+    }
+    freq[i]=4.*w.xy*wgt;
+}
