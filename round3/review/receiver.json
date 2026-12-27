@@ -1,0 +1,60 @@
+{
+  "receipt": [
+    {
+      "id": "constraint",
+      "statement": "03fc1de89ae60871d3870d21dd9c62417472cc2f65b460252a4d2f05f990cb97",
+      "evidence": "54eda72729b9a6b6d8fb3fbf24f52efe692a53f8b37e1a55f08aa65e6c6d2ea2",
+      "verdict": "PROVED  domain=Reals scale=1 summands=1 used_mask=0x02 strict_summand=false products=25",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "false-friction",
+      "statement": "86c65de065b15b15bb8e33cc4040842fb4a6db6939337789d25687e065d21e35",
+      "evidence": "b6df7f239c2e8ac67892d588d0ea60d1df85ea01fbb38edb8d3a0277bc41d341",
+      "verdict": "REFUTED  domain=Reals products=19",
+      "mutant": "REJECTED  Point"
+    },
+    {
+      "id": "false-global",
+      "statement": "f2f716b0a893686915b7e761e57de3fe4af28fefac487dd31f3bc2c1d16f8f10",
+      "evidence": "605c3441fc7d7cafe2069c42cf8f1bdc6fa2bad900e7f380c67fe90095cf486d",
+      "verdict": "REFUTED  domain=Reals products=14",
+      "mutant": "REJECTED  Counterexample"
+    },
+    {
+      "id": "false-norm",
+      "statement": "9640b3748e6c3ae13068804db6bf3416e02021b5f8bebb4c6428029925c4bfd1",
+      "evidence": "acd1cfa2e971e1cb379cd32875c74e469db93a2085fda2ccffc5259b99aa27f7",
+      "verdict": "REFUTED  domain=Reals products=6",
+      "mutant": "REJECTED  Point"
+    },
+    {
+      "id": "launch-lower",
+      "statement": "f8929e82de4e82cb4a46fc4fb507620106b91c1d14bd9d914480fb07e8c40900",
+      "evidence": "8fb6ba5cfddc42576ee77832ce44a64039b2edf57e179f46247ad644d92d5254",
+      "verdict": "PROVED  domain=Reals scale=1 summands=3 used_mask=0x03 strict_summand=false products=26",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "launch-upper",
+      "statement": "62be05a8304a01a8543d730517370dde534bd8417b17e0ec69985f2fa500498e",
+      "evidence": "7be7f733d68fc1d18d14c39e7ca01fbb18c8ed3dcf5ecb4c22273ef56a4f68f1",
+      "verdict": "PROVED  domain=Reals scale=16 summands=3 used_mask=0x03 strict_summand=false products=21",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "norm",
+      "statement": "581be91bdde3e43dbbbf9cbcf634c25cd72af3a2ca15a16a80f1e8c2307e4f7b",
+      "evidence": "c2ed1e8bcb7b5dd177194b680bbe3b9d4a47eabddf81c567f2f5e2c8b9f55ff9",
+      "verdict": "PROVED  domain=Reals scale=1 summands=1 used_mask=0x01 strict_summand=false products=28",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "signed-rotation",
+      "statement": "8fe6f1cae1dcc9963ae154fd64d15085a192b65db93d7248dc21c54cdc83e4f4",
+      "evidence": "a3b5f9a468f426d31c6fd8b820c57bcf304e2b33994fe4a31e6b8d0499ca0566",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=12",
+      "mutant": "REJECTED  Syntax"
+    }
+  ]
+}

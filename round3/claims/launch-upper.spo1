@@ -1,0 +1,4 @@
+SPO1 R x
+ge x
+ge 1 16 x * -
+goal ge 15120 x * x 15120 x 1512 x 54 x - * - * - * -

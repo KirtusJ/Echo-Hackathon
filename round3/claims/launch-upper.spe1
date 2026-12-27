@@ -1,0 +1,10 @@
+SPE1
+SPO1 R x
+ge x
+ge 1 16 x * -
+goal ge 15120 x * x 15120 x 1512 x 54 x - * - * - * -
+at 0
+scale 16
+term 24138 0 0
+term 54 0 0 1
+term 16 0 0 0 0

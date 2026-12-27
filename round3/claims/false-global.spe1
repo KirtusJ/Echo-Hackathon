@@ -1,0 +1,5 @@
+SPX1
+SPO1 R x
+ge x
+goal ge 16 x 15120 x 1512 x 54 x - * - * - * * 240408 x * -
+at 1
