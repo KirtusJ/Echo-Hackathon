@@ -2,7 +2,7 @@
 
 **A fictional universe, from one occupied site to 0.2 model seconds.** Six signals leave together. At the first hop their starting site is empty. At the second, six reflections arrive there with the opposite sign.
 
-[Download the 8K film](https://media.githubusercontent.com/media/KirtusJ/Echo-Hackathon/c3b7664934acc73dd060c2b09cab6cd402f8ff8b/round4/release/ECHO-IV.mp4) · [Verify the shot](review/release.md) · [Read the mathematics](proof/Cubic.md) · [Replay the build](review/reproduce.md) · [Review the claims](review/decision.md)
+[Download the 8K film](https://media.githubusercontent.com/media/KirtusJ/Echo-Hackathon/c3b7664934acc73dd060c2b09cab6cd402f8ff8b/round4/release/ECHO-IV.mp4) · [Verify the shot](review/release.md) · [Read the mathematics](proof/Cubic.md) · [Replay the build](review/reproduce.md) · [Review the claims](review/decision.md) · [Can dimension emerge from the signal?](postmortem/README.md)
 
 [![A frame from the cubic walk showing positive and negative traces inside an octahedral limit](release/frame.png)](release/ECHO-IV.mp4)
 
