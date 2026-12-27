@@ -1,0 +1,99 @@
+ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)
+
+High-performance rendering requested. The browser selects the device.
+1440 900 {
+  w: 1440,
+  h: 900,
+  main: 741,
+  width: 567,
+  height: 567,
+  gap: 51,
+  space: 85
+}
+1280 720 {
+  w: 1280,
+  h: 720,
+  main: 593,
+  width: 461,
+  height: 461,
+  gap: 33,
+  space: 45
+}
+393 852 {
+  w: 393,
+  h: 905,
+  main: 730,
+  width: 341,
+  height: 341,
+  gap: 12,
+  space: -136
+}
+320 658 {
+  w: 320,
+  h: 814,
+  main: 620,
+  width: 263,
+  height: 263,
+  gap: 12,
+  space: -123
+}
+820 1100 {
+  w: 820,
+  h: 1235,
+  main: 1060,
+  width: 574,
+  height: 574,
+  gap: 12,
+  space: -153
+}
+944 680 {
+  w: 944,
+  h: 680,
+  main: 538,
+  width: 422,
+  height: 422,
+  gap: 15,
+  space: 55
+}
+1024 768 {
+  w: 1024,
+  h: 768,
+  main: 617,
+  width: 476,
+  height: 476,
+  gap: 24,
+  space: 77
+}
+1600 1200 {
+  w: 1600,
+  h: 1200,
+  main: 990,
+  width: 744,
+  height: 744,
+  gap: 63,
+  space: 148
+}
+1920 1080 {
+  w: 1920,
+  h: 1080,
+  main: 889,
+  width: 691,
+  height: 691,
+  gap: 60,
+  space: 82
+}
+750 400 {
+  w: 750,
+  h: 539,
+  main: 397,
+  width: 300,
+  height: 300,
+  gap: 7,
+  space: 19
+}
+Three receiver cases passed
+All four plates, play/pause, cycle endpoints and notes passed
+Export passed ECHO-04-000deg.png png 4096 4096 green channel SD 71.57
+Export passed ECHO-03-050deg.png png 1100 1100 green channel SD 72.95
+Static fallback passed. No HTTP(S) requests or browser errors.
+No JavaScript fallback passed.

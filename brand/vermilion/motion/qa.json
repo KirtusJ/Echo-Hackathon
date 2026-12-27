@@ -1,0 +1,55 @@
+{
+  "stream": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "avg_frame_rate": "24/1",
+    "nb_frames": "216"
+  },
+  "durationSeconds": 9,
+  "presentationTimesVerified": 216,
+  "contactSheetFrameNumbers": [
+    12,
+    24,
+    36,
+    48,
+    60,
+    72,
+    87,
+    105,
+    127,
+    144,
+    163,
+    206
+  ],
+  "samplingSize": [
+    480,
+    270
+  ],
+  "finalInkPixelCounts": {
+    "headline": 2024,
+    "descriptor": 203,
+    "rule": 169,
+    "title": 382,
+    "subtitle": 411
+  },
+  "decodedPlateBounds": [
+    230,
+    35,
+    456,
+    231
+  ],
+  "motion": {
+    "meanChange": 2.727821688537604,
+    "minChange": 0.8200832615561298,
+    "maxHoldChange": 0.12477749066896354
+  },
+  "decodedPaperRGB": [
+    246,
+    241,
+    234
+  ],
+  "sha256": "b3d0e1cbfaa10229a78251a1c48c9ce1064b3b1ca575faf99c6643210e16eed3"
+}
