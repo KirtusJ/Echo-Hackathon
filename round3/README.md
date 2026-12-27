@@ -24,15 +24,16 @@ We supply the equations and input spectrum. There is no derivation of spatial di
 
 ## Replay
 
-Run commands from **round3** in a clean checkout. Keep Python assertions enabled. The file-only check uses Python 3.11+ and the standard library. The two optional CPU checks need the Python packages below and FFmpeg for video.
+Run commands from **round3** in a clean checkout. Keep Python assertions enabled. The file-only check uses Python 3.11+ and the standard library. The optional CPU checks need the Python packages below and FFmpeg for video.
 
 ```sh
 python review/verify.py
 python review/screen.py
+python review/labels.py
 python review/readings.py
 ```
 
-The first command cross-checks stored receipts, sources, film and PDF hashes, time law and schedule. It trusts the selected revision. The second decodes all 960 frames and separates the 840 timed stamps using full-resolution pixel masks. Its colour conversion may depend on the decoder version. The third regenerates the rounded seed and checks exact fractions against the proof and two recorded pairs of grid readings. Add `--run path/to/final` to compare with locally regenerated raw grids. Only a hardware replay regenerates full fields.
+The first command cross-checks stored receipts, sources, film and PDF hashes, time law and schedule. It trusts the selected revision. The second decodes all 960 frames and separates the 840 timed stamps using full-resolution pixel masks. Its colour conversion may depend on the decoder version. The [four-column test](review/labels.json) uses limited-range luma for all 3,360 readings. The last command regenerates the rounded seed and checks exact fractions against the proof and two recorded pairs of grid readings. Add `--run path/to/final` to compare with locally regenerated raw grids. Only a hardware replay regenerates full fields.
 
 ### Mathematics first
 

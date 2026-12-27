@@ -131,6 +131,21 @@ def check_edition():
     assert dec['frames']==960 and dec['clock_checks']==840 and dec['distinct_labels']==768
     assert 2*dec['clock_worst_error_pixels']<dec['stamp_distance_lower_bound']
     assert dec['max_RGB_MAE']<5
+    labels=report('review/labels.json')
+    assert labels['sha256']==ed['sha256'] and labels['timed_frames']==840
+    assert set(labels['labels'])=={'proper_time','box','sound_horizon','rms'}
+    assert all(2*r['worst']<r['min_hamming'] for r in labels['labels'].values())
+    trial=report('review/isolation.json')
+    assert trial['reproduced'] and trial['passed'] and trial['isolated_unchanged']
+    assert trial['before']['device_sha256_lf']==ed['hashes']['device.py']
+    assert trial['after']['device_sha256_lf']==update['patched_sha256']
+    digest=hashlib.sha256()
+    for x in records('proof/steps.jsonl'):
+        digest.update(bytes.fromhex(x['grid']))
+    assert digest.hexdigest()==update['sha256_of_concatenated_binary_grid_digests']
+    shell=report('proof/shell2.json')
+    assert all(shell['checks'].values()) and len(shell['rows'])==10
+    assert shell['metrics']['half_first_step_control_relative_L2']>.49
     new=records('proof/edition/steps.jsonl')
     check_times(new)
     for x,y in zip(records('proof/steps.jsonl'),new,strict=True):

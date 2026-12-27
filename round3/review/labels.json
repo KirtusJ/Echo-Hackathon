@@ -1,0 +1,28 @@
+{
+  "sha256": "422774d4c0f633b443fa5ec93e01126862fbf0ab597e38fa2c29751ec2c9f278",
+  "timed_frames": 840,
+  "layout": "BASIC",
+  "rms_reference": "recorded CPU spectral prediction",
+  "labels": {
+    "proper_time": {
+      "distinct": 768,
+      "min_hamming": 867,
+      "worst": 202
+    },
+    "box": {
+      "distinct": 768,
+      "min_hamming": 364,
+      "worst": 70
+    },
+    "sound_horizon": {
+      "distinct": 768,
+      "min_hamming": 662,
+      "worst": 69
+    },
+    "rms": {
+      "distinct": 456,
+      "min_hamming": 287,
+      "worst": 75
+    }
+  }
+}
