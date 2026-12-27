@@ -1,0 +1,16 @@
+build/
+*.olean
+*.ilean
+*.obj
+*.o
+*.exe
+*.c
+*.ll
+*.canary
+*.tmp
+*.log
+model/frames.bin
+*.raw
+*.rgba
+.lake/
+*.partial.mp4
