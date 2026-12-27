@@ -1,10 +1,14 @@
-# ECHO · The geometry of a returning signal
+[![ECHO — A fictional ontology. When has a signal really returned?](brand/vermilion/print/ECHO-Preview.png)](brand/vermilion/ECHO-Return.pdf)
 
-**A fictional ontology.** One point, an ordered pair of samples and a switchable delay. At the widest point of the filmed run, 256 arrivals share a single spatial address. Run every fork in reverse and the signed input returns. Turn half the arrivals by half a cycle and the same power comes back through the wrong port.
+# The geometry of a returning signal
 
-[Read the 42-page paper](release/ECHO.pdf) · [Download the 4K film](https://raw.githubusercontent.com/KirtusJ/Echo-Hackathon/main/release/ECHO.mp4) · [Open the adversarial review](review/responses.md)
+**ECHO is a fictional ontology.** It starts with one spatial point, an ordered pair of samples and a switchable delay. At the widest point of the filmed run, 256 arrivals share a single address. Reverse every fork and the signed input returns. Shift half the arrivals by half a cycle and the same power comes back through the wrong port.
+
+[Illustrated introduction](brand/vermilion/ECHO-Return.pdf) · [42-page paper](release/ECHO.pdf) · [Download the 4K film](https://raw.githubusercontent.com/KirtusJ/Echo-Hackathon/main/release/ECHO.mp4) · [Adversarial review](review/responses.md)
 
 The film is silent, 143 seconds, 3840 × 2160, 30 fps with twelve chapters. This repository contains the smaller UHD screening encode. The research master has its own [frame report](review/encoded.json) and [motion report](review/reversal.json). Individual clocks occasionally overlap in the moving projection. The flat panels at 43 and 103 seconds expose the full signed train and phase comparisons. Neither film is used as proof.
+
+Explore the [vermilion edition](brand/vermilion/) for the artwork, [nine-second overture](brand/vermilion/motion/ECHO-Overture.mp4) and [design review](brand/vermilion/ECHO-Design.pdf). To try all three return tests, download [ECHO-Lab.html](brand/vermilion/ECHO-Lab.html), open it in a browser and select **Notes**.
 
 ## What survived
 
