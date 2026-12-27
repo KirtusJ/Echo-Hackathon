@@ -2,7 +2,7 @@
 
 ## G1 · What is under test
 
-The owner commissioned a fictional point launch through 0.2 model seconds. The project lead assigned this review. It covers the [opening questions](opening.md), the working sources below, a local Windows x64 replay and the eventual encoded film. The reviewer did not author the model or its tests. Authors and reviewer share a model provider, host, tools, working tree and design information. This is internal, unblinded quality assurance.
+The owner commissioned a fictional point launch through 0.2 model seconds. The project lead assigned this review. It covers the [opening questions](opening.md), the working sources below, a local Windows x64 replay and the final encoded film. The reviewer did not author the model or its tests. Authors and reviewer share a model provider, host, tools, working tree and design information. This is internal, unblinded quality assurance.
 
 The review used the ACR Core 1.0 gate map with the Mathematics, Science and Quality Assurance 1.0 guidance via the local PCP package 1.0.18. Source and executable checks were tool-assisted. The compilers and interpreters were treated as black boxes. There was no observational sample, study of viewers or attempt to validate a physical theory. The [coined walk reference](https://arxiv.org/pdf/1207.7283#page=37) supplies background on direction conventions. No novelty, publication-status or correction search was performed for this review.
 
@@ -14,7 +14,7 @@ The planar walk is a **failed presentation control**. The replacement [cubic mod
 
 The new six directions are the positive x, y, z axes followed by their negatives. A unit on each port at a single site gives a trace of six. The first hop has six positive neighbours and an empty centre. At hop two each return contributes −2/3. This predicts one blue centre with trace −4, six positive tips with trace 1/3 and twelve other positive sites with trace 2/3. All three coordinates are required for these exact sites. The camera alone could not establish that claim.
 
-The [proof](../proof/Cubic.lean) uses exact arithmetic. Its thin support at launch, paired directions, finite cutoff, inverse and rational clock have different obligations from the [binary64 implementation](../cube/README.md). The clock maps sample k to (k/720)²/5 model seconds. Integer hops occur every 20 samples. The visible markers illustrate the first six links, then blend neighbouring layers. The threshold, changing scale, lighting, depth order, guide and varying camera angle are [display choices](../Light.lean).
+The [proof](../proof/Cubic.lean) uses exact arithmetic. Its single occupied launch site, paired directions, finite cutoff, inverse and rational clock have different obligations from the [binary64 implementation](../cube/README.md). The clock maps sample k to (k/720)²/5 model seconds. Integer hops occur every 20 samples. The visible markers illustrate the first six links, then blend neighbouring layers. The threshold, changing scale, lighting, depth order, guide and varying camera angle are [display choices](../Light.lean).
 
 ## G3 · What could invalidate that reading
 
@@ -32,7 +32,7 @@ The [proof](../proof/Cubic.lean) uses exact arithmetic. Its thin support at laun
 
 ## G5 · Decoded opening
 
-I decoded completed H.264 parts at 7680 × 4320, 24 fps using one FFmpeg decoder thread. The first two files had SHA-256 prefixes `aa3832ea9a144468` and `95b222193928e460`. I inspected full views and central crops. The key reads **Positive signal**, **Negative signal** and **Reach limit**. There is no second panel. At k = 8 the opening point has become a tight cluster. By k = 20 the six neighbours are distinct. A blue return appears amid gold arrivals at k = 40. A further decoded view at k = 240 shows both signs and the projected octahedral guide within the frame.
+I first inspected the two opening segments. The lead then replaced the first segment to regularize timestamps. I repeated the visual inspection and the checks below on the delivered MP4, including the adverse file-order test. The first RGB crop sequence changed, while the second retained its hash. The three anchor counts and polarities survived. The key reads **Positive signal**, **Negative signal** and **Reach limit**. There is no second panel. At k = 8 the opening point has become a tight cluster. By k = 20 the six neighbours are distinct. A blue return appears amid gold arrivals at k = 40. A further decoded view at k = 240 shows both signs and the projected octahedral guide within the frame.
 
 | Frame in the cut, zero based | Sample | Gold regions | Blue regions | Centre |
 |---:|---:|---:|---:|---|
@@ -42,11 +42,11 @@ I decoded completed H.264 parts at 7680 × 4320, 24 fps using one FFmpeg decoder
 
 For this diagnostic I inspected the opening, then selected the mask. [QA.lean](QA.lean) reads independent 832-pixel square RGB crops centred on (3744,2160). Every fourth pixel is sampled along both axes. Red exceeding blue by more than 65 counts as gold, and the reverse as blue. Four-connected regions of at least 20 samples are retained. The sampled span uses all selected pixels before area filtering. Reversing the two input files caused a nonzero exit at the first anchor. The test distinguishes the three configurations. It cannot validate every gesture, reconstruct signed magnitudes, or replace a viewer study.
 
-**A limit survives.** The sampled colour span contracts from 192 pixels to 164 by k = 5 before growing to 428 at k = 20. Stacked light and shrinking glyphs affect that footprint. Six regions resolve by k = 14. The launch is traceable in the inspected views. Strictly increasing visible width is refuted for this threshold. The [camera calculation](volume.md) also exceeds two pixels per step on some intervals. Neither measurement supports the discarded planar continuity test.
+**A limit survives.** In the final MP4, the sampled colour span contracts from 192 pixels to 168 by k = 5 before growing to 428 at k = 20. The superseded segment measured 164 at k = 5. Stacked light and shrinking glyphs affect that footprint. Six regions resolve by k = 14. The launch is traceable in the inspected views. Strictly increasing visible width is refuted for this threshold. The [camera calculation](volume.md) also exceeds two pixels per step on some intervals. Neither measurement supports the discarded planar continuity test.
 
 ### Reproduce from the joined film
 
-I used part 00 frames 0 and 48–68, then part 01 frame 16. The commands below give the corresponding checks on a joined cut with the same ordering. Use fresh scratch filenames and run from `round4`.
+Use fresh scratch filenames, replace the movie path and run from `round4`. Each crop samples the original 8K grid without resizing.
 
 ```powershell
 lean -j1 --run review/QA.lean counts
@@ -58,7 +58,13 @@ lean -j1 --run review/QA.lean first.rgb second.rgb
 
 ## G6 · Release scope
 
-The opening and sampled internal views support the intended reading. The terminal hold, cut duration, final frame count and joined file remain open in this pass.
+**Supported for this fictional presentation.** I checked `ECHO-IV.mp4`, 483,394,374 bytes, SHA-256 `d0f17ab455f952b90008c7519e0dce8670c6292cfdbe2bb9b48e4f3e2486de9c`. The delivered file contains one silent progressive H.264 video stream at 7680 × 4320, 24 fps, 34 seconds. Its metadata identifies the experiment as fictional. FFmpeg 9.0.2 reports limited-range 4:2:0 with a BT.709 matrix. It reports the primaries and transfer as unknown.
+
+I inspected the stream-copy packet table and separately decoded the entire file with FFmpeg error checking enabled. A small Lean check verified all 816 packet rows. For zero-based frame j, presentation and decoding times both equal 1,000j ticks, duration 1,000 ticks, time base 1/24,000 second. The decoded table independently contained 816 consecutive one-frame intervals at 24 Hz. The assigned sample is min(720, max(0, j−48)). The cut has 48 opening copies before the 721 samples, then 47 more copies of the last sample. Frame 768 lands on 0.2 model seconds at playback time 32 seconds. Frames 768–815 hold the final view for two seconds.
+
+I examined views downsampled to 1536 × 864 as well as the opening crops at native pitch. At frames 768 and 815 the dense gold and blue pattern, octahedral outline and upper-right key remain on screen. Comparing adjacent downsampled pictures with FFmpeg `scale=1536:864:flags=area,signalstats`, the maximum mean absolute luma change was 0.000797 code units or less in the opening hold, 1.19419 in the moving interval, and 0.036722 or less between pictures in the closing hold. The holds are visually steady. Lossy coding leaves small pixel differences. The complete decode establishes readable frames and timing. I judged appearance only at selected frames.
+
+**How to read the guide.** The wire guide fades in after hop one. At integer hops where it is visible, its projected outline bounds the convex hull of reachable site centres. Between hops the guide follows k/20, while the next integer layer can already contribute light. In frame 620, k = 572, marks along the lower-right edge extend just beyond the line. The guide is at 28.6 hops and the next layer at 29. Marker radii also cross the line. The outline is therefore an interpolated reference. A pixel outside it does not demonstrate a violation of discrete propagation. The film gives no measurement of physical elapsed time, no derivation of the graph and no evidence of a cosmological singularity.
 
 ---
 

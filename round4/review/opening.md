@@ -2,6 +2,8 @@
 
 A fictional signal experiment in a separate branch of [ECHO](https://github.com/KirtusJ/Echo-Hackathon). The machine booted the supplied Tailorbird image in a private QEMU guest. The desktop and serial ready signal were confirmed at 22:01:05 UTC on 27 December 2026. The five-minute grace period precedes a forty-minute round ending at 22:46:05 UTC.
 
+> Historical opening. The user challenged this design. [The final decision](decision.md) records the move to three dimensions and the removal of the fixed marker.
+
 ## G1 · What an observer should see
 
 In the [preceding film](../../round3/README.md), frames 119–122 cut from a light card to black, then two regions, then a field across the image. The cropped mean luma in limited-range code values goes 217, 16, 25, 58. The defect is the change of visual reference. There is no observer-traceable point from which the field develops.

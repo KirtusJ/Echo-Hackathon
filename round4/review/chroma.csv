@@ -1,0 +1,6 @@
+file,active,mae_milli,strong_pixels,opposite
+end-yuv420p.rgb,730222,7249,650951,10330
+end-yuv444p.rgb,730222,378,650951,0
+end-lanczos.rgb,730222,6866,650951,1467
+end-bilinear.rgb,730222,8278,650951,2780
+end-bicubic.rgb,730222,7092,650951,1783
