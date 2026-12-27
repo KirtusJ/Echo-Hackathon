@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.ttf binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.spo1 text eol=lf
+*.spe1 text eol=lf

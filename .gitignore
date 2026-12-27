@@ -1,0 +1,13 @@
+/.lake/
+*.olean
+*.ilean
+*.trace
+*.olean.*
+node_modules/
+build/
+*.tmp
+*.part.mp4
+*.log
+*.hn
+*.hb
+.DS_Store

@@ -1,0 +1,27 @@
+# ECHO · External bearings
+
+The following comparisons set tests for a fictional construction. This targeted reading uses the primary records and abstracts for scope. It is not a systematic review. No new experimental evidence or precedence claim is offered. Recent manuscripts are identified by version or arXiv number. A preprint is evidence of an argument being made, not a settled consensus.
+
+| Source | What to check here |
+|---|---|
+| Goyal, Knuth and Skilling, [Origin of Complex Quantum Amplitudes and Feynman's Rules](https://arxiv.org/abs/0907.0909), 2010 revision | Their reconstruction starts from number pairs and symmetry principles. Identify exactly where a real pair and a rule for composing processes enter ECHO. |
+| Hoffreumon and Woods, [The Locality of Quantum Theory Does Not Require Complex Numbers](https://arxiv.org/abs/2504.02808v3), Nov 2026 | Real representations can retain operational features by changing other structure. Coordinates alone cannot settle the physical choice of scalar field. |
+| Bang, Cho and Baek, [Hidden Complex Structure in Quotient-Space Real Quantum Mechanics](https://arxiv.org/abs/2607.05865), 2026 | A recent critique of a particular quotient construction isolates a distinguished J and restrictions on effects and composition. Test what supplies J here and who preserves it. This paper and the preceding one address different proposals. |
+| Müller and Masanes, [Three-dimensionality of space and the quantum bit](https://arxiv.org/abs/1206.0630), v4 | Their direction-information assumptions matter. Distinguish a sphere of states from a spatial sphere. |
+| Clements et al., [An Optimal Design for Universal Multiport Interferometers](https://arxiv.org/abs/1603.08788), 2017 revision | An interferometer can implement linear transformations in classical as well as quantum optics. Use this as a rival explanation. |
+| Ghose, [Bell-like States in Classical Optics](https://arxiv.org/abs/2602.14508), 2026 | A recent analysis treats Bell-like correlations in optical modes. Check whether the output is a normalized intensity or a pair of detection events. |
+| Hensen et al., [Experimental loophole-free violation of a Bell inequality](https://arxiv.org/abs/1508.05949), 2015 | Physical comparison. The roles of spatial separation, settings and actual trials are absent at a single site. No transfer of experimental data. |
+| Arrighi and Martiel, [Quantum Causal Graph Dynamics](https://arxiv.org/abs/1607.06700), v2 | Graph distance can constrain dynamics. Ask whether ECHO's derived distance actually constrains allowed operations. |
+| Brambilla, Tosini and Perinotti, [Local Measurement Theory for Quantum Cellular Automata](https://arxiv.org/abs/2610.26587), 2026 | A local measurement needs an implementation and a domain of support. Identify every global intervention used to recover a distance. |
+
+## Review basis
+
+User-directed ECHO review. [ACR public Core 1.0](https://github.com/KirtusJ/acr-protocol/blob/532032da7f9b6182f3da14076672cb0a590ec90f/method/MODULES/01_Core/SOURCE/Specification.md), 13 Nov 2026. The locally paired personal packet 1.0.18 has Core dated 12 Nov, Mathematics and Science 1.0. The [earlier instrument record](https://github.com/KirtusJ/Ontology-Hackathon/blob/0e6042fe7328d3e5073c464b90a510e9bd950464/GROUNDING.md) gives the exact digests. Apply the paired specialist checks and the common six gates. The Core editions differ on instruments and calibration. No cross-edition compliance claim.
+
+Compare every transition to the physical program separately using the [Z29 register](https://github.com/KirtusJ/From-Prephysical-Hypotheses-to-Physical-Models/blob/c4a3b314c081640463c177d93b62db3d65b98f4a/edition/PROGRAM/registers/ONTOLOGY_GATE_MAP.json). The source's thirteen open obligations cannot be closed by adopting definitions in a fictional domain.
+
+## Tools selected in the grounding period
+
+* Lean 4.19.0 and [Mathlib](https://github.com/leanprover-community/mathlib4/tree/c44e0c8ee63ca166450922a373c7409c5d26b00b). Kernel-checked statements take precedence. Inspect theorem declarations and axiom dependencies. Classify any unresolved bridge separately.
+* [Splendida](https://github.com/KirtusJ/Splendida/tree/229b72d5b2b566f139eb50a7de7455df45afa2bc), offline release build of splendida-order. Check the receiver's independent SPO1 file against SPE1. Inspect the verdict as well as the exit status. A counterexample can itself be accepted evidence. The implementation is a separate trust base.
+* [Humboldt](https://github.com/KirtusJ/Humboldt/tree/32e42db79d6a222f8ee434e8cf417022855d6b6c) 0.6.0 for bounded integer replay. [Canary](https://github.com/KirtusJ/Canary/tree/c4fff4b2cd0ab9afb8341ff56eb597610a6aa665) for checked graph traversal. A calling contract does not establish a numerical or scientific conclusion. No cross-language speed ranking is assumed.
