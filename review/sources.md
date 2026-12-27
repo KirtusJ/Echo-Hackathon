@@ -14,6 +14,8 @@ The following comparisons set tests for a fictional construction. This targeted 
 | Arrighi and Martiel, [Quantum Causal Graph Dynamics](https://arxiv.org/abs/1607.06700), v2 | Graph distance can constrain dynamics. Ask whether ECHO's derived distance actually constrains allowed operations. |
 | Brambilla, Tosini and Perinotti, [Local Measurement Theory for Quantum Cellular Automata](https://arxiv.org/abs/2610.26587), 2026 | A local measurement needs an implementation and a domain of support. Identify every global intervention used to recover a distance. |
 
+The detector question deserves particular care. Caves, Fuchs, Manne and Renes obtain [a Gleason-type theorem](https://arxiv.org/abs/quant-ph/0306179) for a richer measurement family that covers dimension two. Hall gives [a counterexample](https://arxiv.org/abs/1611.00613) to a claimed shortcut for projective qubit measurements. ECHO must disclose its own response assumptions instead of importing an unavailable conclusion.
+
 ## Review basis
 
 User-directed ECHO review. [ACR public Core 1.0](https://github.com/KirtusJ/acr-protocol/blob/532032da7f9b6182f3da14076672cb0a590ec90f/method/MODULES/01_Core/SOURCE/Specification.md), 13 Nov 2026. The locally paired personal packet 1.0.18 has Core dated 12 Nov, Mathematics and Science 1.0. The [earlier instrument record](https://github.com/KirtusJ/Ontology-Hackathon/blob/0e6042fe7328d3e5073c464b90a510e9bd950464/GROUNDING.md) gives the exact digests. Apply the paired specialist checks and the common six gates. The Core editions differ on instruments and calibration. No cross-edition compliance claim.
