@@ -21,6 +21,10 @@ A point alone forces none of the machinery. Time, a restricted carrier law, a sh
 
 The 4/5, 3/5 analyser is an ideal comparison. It has no raw fixed-gate realization on the unit basis and blank inputs under the stated restrictions. It becomes exact on a selected 25/27 of the power with a bypass. A different circuit reaches the score $2\sqrt{2}$ with a reusable blank and a balanced phase loop. Both improvements came from [outside challenges](https://github.com/KirtusJ/Echo-Hackathon/issues/3).
 
+## Check a downloaded copy
+
+Run `python review/verify.py` from a checkout with Python 3.10 or newer. It needs only the standard library. It checks the published MP4 and PDF hashes, source and certificate digests, root imports, signed figure data and recorded counts. Use `--master /path/to/ECHO.mp4` to include the separately supplied master. A repository copy and its receipts share a trust boundary. For an actual proof replay or a fresh simulation, use the commands below.
+
 ## Run a universe without drawing it
 
 Use Node 26 and [Humboldt 0.6.0](https://github.com/KirtusJ/Humboldt/tree/32e42db79d6a222f8ee434e8cf417022855d6b6c). Put the executable on PATH as `humboldt` or set `HUMBOLDT` to its absolute path. From this repository's root run
