@@ -35,6 +35,10 @@ python review/readings.py
 
 The first command cross-checks stored receipts, sources, film and PDF hashes, time law and schedule. It trusts the selected revision. The second decodes all 960 frames and separates the 840 timed stamps using full-resolution pixel masks. Its colour conversion may depend on the decoder version. The [four-column test](review/labels.json) uses limited-range luma for all 3,360 readings. The last command regenerates the rounded seed and checks exact fractions against the proof and two recorded pairs of grid readings. Add `--run path/to/final` to compare with locally regenerated raw grids. Only a hardware replay regenerates full fields.
 
+### Shared-log challenge
+
+The step logs share a source. [Issue 18](https://github.com/KirtusJ/Echo-Hackathon/issues/18) identified coherent edits that a comparison between them could miss. Run `python review/mutations.py` to exercise the four rejection cases in memory. The verifier also compares all six signed probes with a separate transform. To regenerate the independent reference with NumPy and SciPy, run `python review/probes.py`. It uses the same packet parameters and random streams. Only absolute differences below 0.00004 ppm are accepted. The sign test applies above 0.01 ppm in absolute reference value.
+
 ### Mathematics first
 
 Lean 4.19.0 and Mathlib revision `c44e0c8ee63ca166450922a373c7409c5d26b00b` are specified in the toolchain and Lake files. The script places new objects in an empty directory first in `LEAN_PATH`, checks dependency order and matches each printed axiom closure against a short allowlist. A locally installed matching Mathlib can be provided on `LEAN_PATH`. The default clean route uses Lake and Node.

@@ -78,6 +78,10 @@ On 26 checkpoints half-step evolution gave worst relative error 2.455 × 10⁻�
 | Sound horizon | 768 | 69 | 662 |
 | Contrast RMS | 456 | 75 | 287 |
 
+**Late reopening of the file check.** [Issue 18](https://github.com/KirtusJ/Echo-Hackathon/issues/18) correctly challenged the shared ancestry of both logs. Equality between them can hide a common error. [The revised check](verify.py) uses the patched single-solver grid sequence digest and compares each nonzero spectral RMS to the replay and measured standard deviation. The separate [QA transform](probes.py) computes six signed probes by a direct sampled Gaussian transform, regrouping the Fourier terms by squared radius. It agrees within 0.00004 ppm at all 4,614 positions, including zero time. All 4,600 above 0.01 ppm in reference magnitude agree in sign. It checks RMS independently to 10⁻¹⁰ ppm. The tolerances describe this fixture.
+
+[In-memory regressions](mutations.py) rejected a shared grid-digest exchange at j = 144 and 146, doubled RMS at j = 256, a sign reversal of the first probe there and a grid exchange in the edition log alone. These are consistency checks for the selected evidence. They cannot detect coordinated replacement of all trusted references. Neither released artifact changed.
+
 ## G5 · Checking and judgment
 
 | Proposition | Disposition | Scope and remaining risk |
@@ -92,7 +96,6 @@ On 26 checkpoints half-step evolution gave worst relative error 2.455 × 10⁻�
 Lean 4.19.0 compiled thirteen modules and the root from clean local objects. All 145 printed closures use only the ordinary base axioms or a subset. The [Lean replay](kernel.json) lists each source, direct imports and printed axiom dependencies. The [Splendida receipt](receiver.json) is supplementary. [Independent QA](quality.md) includes contrary evidence, intervention details, calculations and open trust assumptions. Neither the proof count nor matching image hashes can decide a physical hypothesis.
 
 ## G6 · Findings and release
-
 Release the [film](../release/ECHO-III.mp4) and [illustrated report](../release/ECHO-III.pdf) with [digests](../release/SHA256SUMS) and [replay instructions](../README.md). One historical correction and a new identity pass are documented. The final shot is a full re-exposure, with no splice. [All 769 records agree except for image hashes](edition.json) and all 40,697,856 tested pre-encode bytes below the header in the evolving thumbnails agree. The [decoded release](vermilion.json) has maximum frame-mean thumbnail error below 2.692 levels. The [previous cut](decoded.json) has a separate digest. The last proper-time reading is nominally one second, with a floating displacement of roughly 1.07 × 10⁻¹³ s.
 
 A separate sparse checkout of [the delivery commit](https://github.com/KirtusJ/Echo-Hackathon/tree/4e459a1/round3) reproduced the file-only checks, the eight Splendida verdicts and 16 rejections, the fractional input check, both title images, the font setup and the 840 time stamps. Local rebuilding changed PDF creation metadata. All 17 page rasters agreed exactly at 144 dpi. This checkout test did not rerun Lean or re-encode the film.

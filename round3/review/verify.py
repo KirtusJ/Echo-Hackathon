@@ -104,7 +104,29 @@ def check_times(rows):
     assert all(p['mismatches']==0 and 0<=p['relL2']<5e-5 for p in trial['rows'])
     assert trial['hash_matches']==769
     assert trial['step_sensitivity']['double']['max_rel']>5e-5
-    print('All clocks, signs, physical readouts and sample counts agree with the record.')
+    print('Pilot, physical scales, exposure counts and archived comparison totals agree.')
+
+
+def check_observations(rows,update):
+    # The two step logs share ancestry. Use separate GPU and CPU computations.
+    digest=hashlib.sha256()
+    for row in rows:
+        digest.update(bytes.fromhex(row['grid']))
+    assert digest.hexdigest()==update['sha256_of_concatenated_binary_grid_digests'],'grid order'
+    for row,b in zip(rows[1:],update['readings'],strict=True):
+        assert row['j']==b['j'] and row['rms_ppm']==b['expected_rms_ppm'],'prediction'
+        assert abs(b['measured_std_ppm']/row['rms_ppm']-1)<5e-5,'grid power'
+    independent=report('review/probes.json')
+    assert independent['units']=='ppm' and len(independent['xyz'])==6
+    resolved=0
+    for row,cpu in zip(rows,independent['rows'],strict=True):
+        assert row['j']==cpu['j'] and abs(row['rms_ppm']-cpu['rms'])<1e-10,'CPU power'
+        for x,y in zip(row['signed_probe_ppm'],cpu['probes'],strict=True):
+            assert abs(x-y)<4e-5,'probe magnitude'
+            if abs(y)>.01:
+                assert x*y>0,'resolved sign'
+                resolved+=1
+    assert resolved==4600
 
 
 def check_edition():
@@ -139,15 +161,12 @@ def check_edition():
     assert trial['reproduced'] and trial['passed'] and trial['isolated_unchanged']
     assert trial['before']['device_sha256_lf']==ed['hashes']['device.py']
     assert trial['after']['device_sha256_lf']==update['patched_sha256']
-    digest=hashlib.sha256()
-    for x in records('proof/steps.jsonl'):
-        digest.update(bytes.fromhex(x['grid']))
-    assert digest.hexdigest()==update['sha256_of_concatenated_binary_grid_digests']
     shell=report('proof/shell2.json')
     assert all(shell['checks'].values()) and len(shell['rows'])==10
     assert shell['metrics']['half_first_step_control_relative_L2']>.49
     new=records('proof/edition/steps.jsonl')
     check_times(new)
+    check_observations(new,update)
     for x,y in zip(records('proof/steps.jsonl'),new,strict=True):
         assert x.pop('rgba')!=y.pop('rgba') and x==y
     files={}
@@ -157,7 +176,7 @@ def check_edition():
         assert sha('release/'+path)==h
         files[path]=h
     assert len(files)==2
-    print('Both release files match. The two exposure records agree outside the image hashes.')
+    print('Both files, ordered grid digest, 768 power checks and 4600 resolved probe signs agree.')
 
 
 if __name__=='__main__':
