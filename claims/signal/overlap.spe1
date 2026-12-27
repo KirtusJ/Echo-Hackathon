@@ -1,0 +1,5 @@
+SPE1
+SPO1 R a b c d e f g h
+goal eq 2 a e * b f * + c g * + d h * + a e * b f * + c g * + d h * + * a f * b e * - c h * d g * - + a f * b e * - c h * d g * - + * + * a a * b b * + c c * d d * + + e e * f f * + g g * h h * + + * 2 a c * b d * + * 2 e g * f h * + * * 2 a d * b c * - * 2 e h * f g * - * * + a a * b b * + c c * d d * + - e e * f f * + g g * h h * + - * + + -
+at 0 0 0 0 0 0 0 0
+scale 1

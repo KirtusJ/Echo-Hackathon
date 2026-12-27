@@ -1,0 +1,3 @@
+SPO1 R a b c d
+eq a c - a c - * b d - b d - * +
+goal ge -1 a c - a c - * *

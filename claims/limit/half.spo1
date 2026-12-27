@@ -1,0 +1,3 @@
+SPO1 R x
+eq 2 x * 1 -
+goal eq 4 x * x * 1 -

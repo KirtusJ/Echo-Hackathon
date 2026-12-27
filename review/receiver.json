@@ -1,0 +1,264 @@
+{
+  "receipt": [
+    {
+      "id": "signal/chart",
+      "statement": "f96934469f921592bd187ce678ca9b1af4a69b53af94e8ba754713e8f1876495",
+      "evidence": "fcae0755b4ebf1874ec3c07798d60a4dedd2afa9b34ceb06b73bcfa2bcb0f31e",
+      "verdict": "PROVED  domain=Reals scale=1 summands=1 used_mask=0x01 strict_summand=false products=17",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "signal/exact-energy",
+      "statement": "b1781f8eddd2875b8a499ce105de28c61ff59f53ce300ea044cf2121a967050c",
+      "evidence": "36ea0b852d4855051e8449a31758836a0684d235b8eb148ad9af17e628aaf188",
+      "verdict": "PROVED  domain=Integers scale=1 summands=0 used_mask=0x00 strict_summand=false products=24",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "signal/exact-restore",
+      "statement": "5fa59849e7ce05e2efe310db1e86a185a4472a47e61c7bf73a76728198ec7803",
+      "evidence": "af6cacc565f81d0dfd99168c89a5a4d1e52eb327407dfd699af7beed7afdf824",
+      "verdict": "PROVED  domain=Integers scale=1 summands=2 used_mask=0x03 strict_summand=false products=32",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "signal/false-collapsed",
+      "statement": "9b52aef89b378bfd5d8b5c90f581a6902ba998cd560b12677dbdef4f21b416fa",
+      "evidence": "c3c1d7dab29d28ce0b47fb317bb779ee93eb137d7a4de5088d8b66f74d9955d6",
+      "verdict": "REFUTED  domain=Integers products=12",
+      "mutant": "REJECTED  Counterexample"
+    },
+    {
+      "id": "signal/false-equal-return",
+      "statement": "824f2c35a21d3e7ad32f7ccc31f57aa688cf79a4bc31084c93fbd47a996f4d0b",
+      "evidence": "2567387422077562db18bb0cdf496a5e44bb6fecdb98d8b406171e7692ec459c",
+      "verdict": "REFUTED  domain=Reals products=12",
+      "mutant": "REJECTED  Counterexample"
+    },
+    {
+      "id": "signal/false-erase",
+      "statement": "9be2df25413746c042375e4ca01667443896a5a284a8e1afaac436a35712a11c",
+      "evidence": "3edd1ee2b1a07f7d96899cf0b0d16c3947615e00feb4d9eb63345d8fbe9074d6",
+      "verdict": "REFUTED  domain=Integers products=12",
+      "mutant": "REJECTED  Counterexample"
+    },
+    {
+      "id": "signal/false-independent",
+      "statement": "54e11654d932444d443e31051328953444c45461cbf2a9cdfc73158f5dc51455",
+      "evidence": "323274d53bdb5a90b98c640bc28e90cf08c4aab31fc17cec0e5b8f2177518802",
+      "verdict": "REFUTED  domain=Reals products=48",
+      "mutant": "REJECTED  Counterexample"
+    },
+    {
+      "id": "signal/loop-power",
+      "statement": "eb69dad4a556f3c0b432768c20c214acb3bc3b8101e803a25e331be5ac8a3e9c",
+      "evidence": "2d63c534455d234db0f1561cc529ba4cf936ea6634cb7ecda1af3268dfcc7850",
+      "verdict": "PROVED  domain=Reals scale=1 summands=1 used_mask=0x01 strict_summand=false products=28",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "signal/mixed-tick",
+      "statement": "9cc1581d1f7227d3fa11fb3b39254091bbd3ad9cfd6013c14cc49b8085744f6c",
+      "evidence": "5469b2b467be7585a6c98745706a403903f9a1d8a561338cb9911f49f2fa3c15",
+      "verdict": "PROVED  domain=Reals scale=2 summands=3 used_mask=0x07 strict_summand=false products=23",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "signal/overlap",
+      "statement": "b283690709bf80d7846e14b8d954353e13f66c06725ca89d3bc81d934e81adf4",
+      "evidence": "6efd0858f1d849dbf8260043126783d8329c8f81d692294435403bb8e9ff5469",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=136",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "signal/phase-detail",
+      "statement": "7041ff313d7029d8e7a9c183b6f8f7cd1fc9dbecc8891c5567910c5558c0de15",
+      "evidence": "f88509a450c133433735748283c41c5f7738d5ce1eb23e232630f0136ae37472",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=9",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "signal/phase-loop",
+      "statement": "6919163b7a950e7efd3c90e5428b6fc7836e156c1416bc1e0627d2329f1cf6f9",
+      "evidence": "93d6ef1fa7883d3f6f66c4c0dbc01955307c85ab1bc8a8b8382afdcb35bc33d4",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=19",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "signal/read-x",
+      "statement": "a6e9ea0751276d700d6cd7851d8464ebd97f5fd9219ebfe257f0e6d7d2592332",
+      "evidence": "24428c1cb6282d1cbaf512d924ee7f8171f9833bec6ed48bda55a988f928e8b6",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=22",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "signal/read-y",
+      "statement": "3410be3fa61bbf561857308c94ea1fe7d6a2cebf509dfb32d85fff9581b0ef4c",
+      "evidence": "e9bd4d50a5412722cb8aa9824a8b8391a5eaac9646105426d1975eebf06535c4",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=26",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "signal/record-law",
+      "statement": "6fc91c2a0eb2a39621fc55b24e88ec21f5defc7ebfe1aa7d24e8afafdcadb5d0",
+      "evidence": "cea2d0bb5bd1e0c06ab2f35af0757cc727c0c027d10b3401e6e2e6aef2f60814",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=18",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "signal/sphere",
+      "statement": "5523d31f4919f8c4f260d11a07d65c35faff6ee51d629310089c0c2bc9bea313",
+      "evidence": "9b4666426af976e9a34f75fe1dc41ad52504d05f2d9b5846f9487650f6fbb5f8",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=72",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "signal/unit-dark",
+      "statement": "6d6c2c6c7c5ce9a75b8145474a629a1673587378fdfd27e265ed75f8812b5598",
+      "evidence": "cc96e2a8789591684327d242ae43f7aa3837635800512f732536cf5316294f8d",
+      "verdict": "PROVED  domain=Reals scale=1 summands=2 used_mask=0x03 strict_summand=false products=22",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "signal/unit-mixer",
+      "statement": "7b1446a0e6d3a4d7a30bbc606f4d45cfff860bafc53eb5be23bdfc6b2d33a68e",
+      "evidence": "768cdf6054c03722b6c444cf44ee506f43a356a20ee2eea0a5dfc81a66a13248",
+      "verdict": "PROVED  domain=Reals scale=1 summands=1 used_mask=0x01 strict_summand=false products=54",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "signal/wrong-hand",
+      "statement": "7e15f6df509b58c0ae078806099c7d633447dc5c786318c974e76b5847b2c7cb",
+      "evidence": "0c75dd323f5f84d8408478ff3eabd205f7c5849aaf0e3113c2a2ca6095602485",
+      "verdict": "REFUTED  domain=Reals products=26",
+      "mutant": "REJECTED  Counterexample"
+    },
+    {
+      "id": "signal/zero-dark",
+      "statement": "66e2d97de51583fdeb1c765b01b3c3f59b32d2ceee897ddbbf20f87e0dcd6e20",
+      "evidence": "c83e881ed70ffe6c88071e815c7397554cd735412a3e34d43680f57209448e0c",
+      "verdict": "PROVED  domain=Reals scale=1 summands=2 used_mask=0x01 strict_summand=false products=25",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "bench/adaptive-gap",
+      "statement": "7321ec4afc5335c0fd8831b5377a2d2e976b2cdbf5b98472c82036cc65fdad8e",
+      "evidence": "5b2d7d3c9e538845f11dd73a405a8643e7d264be6bc15b9313ef8cf8a077ad99",
+      "verdict": "PROVED  domain=Reals scale=1 summands=3 used_mask=0x03 strict_summand=true products=39",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "bench/adaptive-norm",
+      "statement": "8799c284f328fb545e791f6626d99c0cfad825df1958e4c9d5fe446f51e77bf1",
+      "evidence": "29ed3cc3394bd7a00a5920a80f0aaf62b9f14849e1351c3bf0b4faa1930be3a3",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=15",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "bench/envelope-sharp",
+      "statement": "f55632df7fcc13fff3f9bc9b377f12d55a2c79be1f2cf31af1da40a14bebdab1",
+      "evidence": "2f09bd3a5f92878720f43bad0ddebff9a500067dd5bfaca0f61131ed68de2185",
+      "verdict": "PROVED  domain=Reals scale=1 summands=1 used_mask=0x01 strict_summand=false products=34",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "bench/envelope",
+      "statement": "bf456af41b35ca5519609acd0bab071c479c6905d546aa231e7dfcac5148505b",
+      "evidence": "0847f80754901ac002b4b5c45e8d4b0af34b197681f74f038e483b3e331a8c1b",
+      "verdict": "PROVED  domain=Reals scale=1 summands=3 used_mask=0x03 strict_summand=false products=80",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "bench/false-intrinsic",
+      "statement": "4c92ba1c2aa67cc6f973ab891da41c2984f8a770e94a6c4d2dbd7f78c3369d68",
+      "evidence": "88e237d4c0d736a908d1815331f9d29894530676ec7343e63c9a040e169ef1c2",
+      "verdict": "REFUTED  domain=Reals products=12",
+      "mutant": "REJECTED  Point"
+    },
+    {
+      "id": "bench/false-whitening",
+      "statement": "780853015dc5f63db529cd516e292d40c80745deb1027c1de5cd3ffad1be308c",
+      "evidence": "e5537610a09d7be978a625c10ddfebd922a0f91f7ce38ee5fab5b43e4b84ac96",
+      "verdict": "REFUTED  domain=Reals products=2",
+      "mutant": "REJECTED  Counterexample"
+    },
+    {
+      "id": "bench/fixed-bound",
+      "statement": "51b1612f590881d8cd170392cf06f4fe900e5f293a25eaf3bde04dcc7758f22f",
+      "evidence": "eea5b45abc656a418715867ac6699d9454da1398b4d0874f701d150fdc258470",
+      "verdict": "PROVED  domain=Reals scale=12 summands=1 used_mask=0x01 strict_summand=false products=4",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "bench/fixed-statistic",
+      "statement": "14b055a571314f9efa4340c8b6738510aeb9282eb4794a5ff8d6631fa09e9027",
+      "evidence": "94d9606b5b92f84f8cae44f88418a0587a1aac1f8d0facf7fe25f665dfba2873",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=15",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "bench/plan-marginals",
+      "statement": "cc434c8b99fed7119d9e8d0a13102f9c0353c28eac84248a6b5193e79cf4b268",
+      "evidence": "8ffe67317792802db7e957e88ff0fe4a6e2ad2ff05bbbd53344040971b69ed24",
+      "verdict": "PROVED  domain=Reals scale=1 summands=3 used_mask=0x07 strict_summand=false products=50",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "bench/plan-weights",
+      "statement": "2c159afeea06eb025b43b26d32ada2249922e3788ad0d1c5878b91dbf3c0eb1b",
+      "evidence": "fcbff60afaae646a12cfd241f08bd028d4cbe90293a8348b614a05a528aac752",
+      "verdict": "PROVED  domain=Reals scale=1 summands=4 used_mask=0x03 strict_summand=false products=23",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "bench/plan",
+      "statement": "1f395fb38d68466efa938b87c52449ae4f845afc4e11f52179450f97f15aa81a",
+      "evidence": "4483d2b5f936c4a4c1a48165765e53df1e760b62e538c9f7c035118f8c4009b4",
+      "verdict": "PROVED  domain=Reals scale=1 summands=4 used_mask=0x0f strict_summand=false products=62",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "bench/relative-sign",
+      "statement": "09c3cb895b9492e83f45cda22634fb0827dceb529449a14bd670b98f68ec6c77",
+      "evidence": "057703310972463103de7daae90f8c0f3c502489c2f58f01af2d1e0aa750103d",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=28",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "bench/row-00",
+      "statement": "68d23faeb92a18e006a4fe892b1e876d0c8ce211b66cc3b8d66246045967fb5c",
+      "evidence": "de00dd432521460b8d64dbc15ad7f5c93eb53ba4d1133a52755f46982e848fe6",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=32",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "bench/row-01",
+      "statement": "398cafa7b51d157fe9d06e345932d54092da292dd7fbece3cebe1d198de2417e",
+      "evidence": "e7127d43f69bc30839fc574e287ded8019c887c66d763ab5a3911992621f81c7",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=32",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "bench/row-10",
+      "statement": "79acdaff631b7a4b5a5bdf42336aa5aeee4132d0342f88c646e0adb7872ae0b1",
+      "evidence": "2d2ee39eb09ab7d30d18b5ebbde76e9afa981150186464dc034f45e448fbc7d3",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=80",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "bench/row-11",
+      "statement": "f1cab4ae37f21b0c2fa727df9678f3447a8b9defbc9fce04c6ac4934bd73208f",
+      "evidence": "79ced54dbd1ff93276e76c6bfb60e070ab69922727c02923933ec60b00444795",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=80",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "bench/tunable",
+      "statement": "d27d0042aa5d7b6c7e8de33e779a394b1eeba1f47265946d32675206af8c2d80",
+      "evidence": "15236e8a5b9cd8e0c7e8c88242560b7201ce15f8dafec4d49e8ee1de71e35f83",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=31",
+      "mutant": "REJECTED  Syntax"
+    }
+  ],
+  "limit": "INCONCLUSIVE  bounded search found no evidence"
+}

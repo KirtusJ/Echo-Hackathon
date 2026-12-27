@@ -1,0 +1,5 @@
+SPO1 R a b x y z
+eq x 1 -
+eq z x -
+eq 2 y *
+goal eq x a a * * y a * b * + z b b * * + a a * b b * + -

@@ -1,0 +1,2 @@
+SPO1 R a b c d
+goal eq a a * b b * + c c * d d * + + a a * b b * + c c * d d * + + * 2 a c * b d * + * 2 a c * b d * + * * 2 a d * b c * - * 2 a d * b c * - * * + a a * b b * + c c * d d * + - a a * b b * + c c * d d * + - * + -

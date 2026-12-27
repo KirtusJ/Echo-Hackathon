@@ -170,6 +170,18 @@ theorem ray_add {R : Mode → ℝ} (split : Split R) (z : Mode) (x y : ℝ)
     rw [split _ _ _ balance, smul_smul, smul_smul,
         div_mul_cancel₀ _ ne, div_mul_cancel₀ _ ne]
 
+private theorem nat_scale (w : ℝ → ℝ)
+    (add : ∀ x y, 0 ≤ x → 0 ≤ y → w (x + y) = w x + w y) :
+    ∀ n : ℕ, ∀ y, 0 ≤ y → w (n*y) = n*w y := by
+  intro n y hy
+  induction n with
+  | zero =>
+    have e := add 0 0 le_rfl le_rfl
+    simpa using (show w 0 = 0 by simpa using e)
+  | succ n ih =>
+    rw [Nat.cast_succ, add_mul, one_mul, add _ _ (by positivity) hy, ih]
+    ring
+
 /-- A monotone additive response on the positive half-line is proportional to
 its input. Squeeze n*x between adjacent integers. The resulting error for x
 is at most w(1)/n, and the Archimedean property removes the error. -/
@@ -181,15 +193,7 @@ theorem positive_additive (w : ℝ → ℝ) (nn : ∀ x, 0 ≤ x → 0 ≤ w x)
     have e := add a (b-a) ha (sub_nonneg.mpr hab)
     rw [add_sub_cancel] at e
     linarith only [e, nn (b-a) (sub_nonneg.mpr hab)]
-  have scale : ∀ n : ℕ, ∀ y, 0 ≤ y → w (n*y) = n*w y := by
-    intro n y hy
-    induction n with
-    | zero =>
-      have e := add 0 0 le_rfl le_rfl
-      simpa using (show w 0 = 0 by simpa using e)
-    | succ n ih =>
-      rw [Nat.cast_succ, add_mul, one_mul, add _ _ (by positivity) hy, ih]
-      ring
+  have scale := nat_scale w add
   have wn (n : ℕ) : w n = n*w 1 := by simpa using scale n 1 zero_le_one
   have h1 := nn 1 zero_le_one
   have bound (n : ℕ) : (n:ℝ) * |w x - x*w 1| ≤ w 1 := by
@@ -244,16 +248,17 @@ theorem power_nonneg (z : Mode) : 0 ≤ power z :=
 
 theorem power_unit : power (1,0) = 1 := by norm_num [power]
 
-/-- Phase invariance extends the axis theorem to the entire sample plane.
-The assertion concerns a deterministic response. It includes no click law. -/
-theorem square_unique {R : Mode → ℝ} (nn : ∀ z, 0 ≤ R z)
-    (unit : R (1,0) = 1) (split : Split R) (phase : PhaseInvariant R)
-    (z : Mode) : R z = power z := by
+/-- Phase independence identifies a reading with that of the nonnegative
+real representative. No assumption on the response at zero is needed. -/
+theorem radial {R : Mode → ℝ} (phase : PhaseInvariant R) (z : Mode) :
+    R z = ray R (1,0) (power z) := by
+  simp [ray]
   rcases (power_nonneg z).eq_or_lt with h | h
   · have h1 : z.1 = 0 := by unfold power at h; nlinarith [sq_nonneg z.2]
     have h2 : z.2 = 0 := by unfold power at h; nlinarith [sq_nonneg z.1]
     have hz : z = (0 : Mode) := Prod.ext h1 h2
-    rw [← h, hz, split_zero split]
+    rw [← h, hz]
+    simp
   · let r := Real.sqrt (power z)
     have ne : r ≠ 0 := (Real.sqrt_pos.2 h).ne'
     have sq : r^2 = power z := Real.sq_sqrt h.le
@@ -267,8 +272,15 @@ theorem square_unique {R : Mode → ℝ} (nn : ∀ z, 0 ≤ R z)
     calc
       R z = R (act u (r,0)) := congrArg R hz.symm
       _ = R (r,0) := phase u (r,0) hu
-      _ = r^2 := axis_square nn unit split r
-      _ = power z := sq
+
+/-- Phase invariance extends the axis theorem to the entire sample plane.
+The assertion concerns a deterministic response. It includes no click law. -/
+theorem square_unique {R : Mode → ℝ} (nn : ∀ z, 0 ≤ R z)
+    (unit : R (1,0) = 1) (split : Split R) (phase : PhaseInvariant R)
+    (z : Mode) : R z = power z := by
+  rw [radial phase]
+  unfold ray
+  rw [ray_square nn split, unit, mul_one, Real.sq_sqrt (power_nonneg z)]
 
 theorem square_iff (R : Mode → ℝ) :
     ((∀ z, 0 ≤ R z) ∧ R (1,0) = 1 ∧ Split R ∧ PhaseInvariant R) ↔ R = power := by
@@ -277,6 +289,139 @@ theorem square_iff (R : Mode → ℝ) :
     exact funext (square_unique nn unit split phase)
   · rintro rfl
     exact ⟨power_nonneg, power_unit, power_split, power_phase⟩
+
+/-! ## One coupler with two occupied inputs
+
+Ask only for balance on a real input and a quadrature input of arbitrary
+amplitudes. There is a cost even here. Counting *both* inputs at zero allows
+a background signal, so silence of the blank has to be tested separately.
+-/
+
+/-- The coupler is fed (a,0) and (0,b) and reports the sum and difference,
+each scaled by the same real gain k. -/
+def Quadrature (k : ℝ) (R : Mode → ℝ) : Prop :=
+  ∀ a b : ℝ, R (k • (a,b)) + R (k • (a,-b)) = R (a,0) + R (0,b)
+
+/-- Complete classification. A constant response cannot identify the gain.
+Every nonconstant solution fixes its squared value to one half. -/
+theorem quadrature_iff (k : ℝ) (R : Mode → ℝ) :
+    ((∀ z, 0 ≤ R z) ∧ R (1,0) = 1 ∧ PhaseInvariant R ∧ Quadrature k R) ↔
+    ∃ d : ℝ, 0 ≤ d ∧ d ≤ 1 ∧ (d = 1 ∨ k^2 = 1/2) ∧
+      ∀ z, R z = d + (1-d)*power z := by
+  constructor
+  · rintro ⟨nn, unit, phase, mix⟩
+    let w := ray R (1,0)
+    let g (x : ℝ) := w x - w 0
+    have rel (x y : ℝ) (hx : 0 ≤ x) (hy : 0 ≤ y) :
+        w (k^2*(x+y)) + w (k^2*(x+y)) = w x + w y := by
+      have h := mix (Real.sqrt x) (Real.sqrt y)
+      simp only [radial phase, power_scalar] at h
+      simp only [power, neg_sq, Real.sq_sqrt hx, Real.sq_sqrt hy,
+          zero_pow (by decide : (2:ℕ) ≠ 0), zero_add, add_zero] at h
+      exact h
+    have add (x y : ℝ) (hx : 0 ≤ x) (hy : 0 ≤ y) : g (x+y) = g x + g y := by
+      have pair := rel (x+y) 0 (add_nonneg hx hy) le_rfl
+      rw [add_zero] at pair
+      unfold g
+      linarith only [rel x y hx hy, pair]
+    -- A negative increment would force a negative reading on a large multiple.
+    have pos (x : ℝ) (hx : 0 ≤ x) : 0 ≤ g x := by
+      apply le_of_not_gt
+      intro h
+      obtain ⟨n, hn⟩ := exists_nat_gt (w 0 / -g x)
+      have high := (div_lt_iff₀ (neg_pos.mpr h)).mp hn
+      have low : 0 ≤ w (n*x) := nn _
+      have many := nat_scale g add n x hx
+      unfold g at high many
+      linarith only [low, high, many]
+    have h1 : w 1 = 1 := by simp [w, ray, unit]
+    have bound : w 0 ≤ 1 := by
+      have h := pos 1 zero_le_one
+      unfold g at h
+      linarith
+    have law (z : Mode) : R z = w 0 + (1-w 0)*power z := by
+      have e := positive_additive g pos add (power z) (power_nonneg z)
+      unfold g at e
+      rw [h1] at e
+      change w (power z) - w 0 = _ at e
+      rw [show R z = w (power z) from radial phase z]
+      linarith only [e]
+    refine ⟨w 0, nn _, bound, ?_, law⟩
+    have e := mix 1 0
+    simp only [law, power_scalar] at e
+    norm_num [power] at e
+    have h : (1-w 0)*(k^2-1/2) = 0 := by linarith only [e]
+    rcases mul_eq_zero.mp h with d | d
+    · exact Or.inl (by linarith)
+    · exact Or.inr (by linarith)
+  · rintro ⟨d, nd, bd, gain, law⟩
+    refine ⟨?_, ?_, ?_, ?_⟩
+    · intro z
+      rw [law]
+      exact add_nonneg nd (mul_nonneg (sub_nonneg.mpr bd) (power_nonneg z))
+    · rw [law, power_unit]
+      ring
+    · intro u z hu
+      rw [law, law z, power_phase u z hu]
+    · intro a b
+      simp only [law, power_scalar]
+      simp only [power, neg_sq]
+      rcases gain with h | h <;> rw [h] <;> ring
+
+/-- One quadrature mixing test family and a silent blank force the squared
+gain and the square law. This version still assumes full phase invariance. -/
+theorem quadrature_square {k : ℝ} {R : Mode → ℝ} (nn : ∀ z, 0 ≤ R z)
+    (unit : R (1,0) = 1) (phase : PhaseInvariant R) (mix : Quadrature k R)
+    (dark : R 0 = 0) : k^2 = 1/2 ∧ R = power := by
+  obtain ⟨d, _, _, gain, law⟩ := (quadrature_iff k R).mp ⟨nn, unit, phase, mix⟩
+  have dz : d = 0 := by simpa [power, dark] using (law 0).symm
+  rw [dz] at law gain
+  refine ⟨gain.resolve_left zero_ne_one, ?_⟩
+  funext z
+  simpa using law z
+
+/-- A lossless processor commuting with the tick acts by a unit scalar.
+Conversely, every unit scalar defines such a processor. -/
+theorem lossless_iff (L : Mode →ₗ[ℝ] Mode) :
+    ((∀ z, L (J z) = J (L z)) ∧ ∀ z, power (L z) = power z) ↔
+    ∃ u, power u = 1 ∧ ∀ z, L z = act u z := by
+  constructor
+  · rintro ⟨clock, norm⟩
+    exact ⟨L (1,0), (norm _).trans power_unit, (processor_iff L).mp clock⟩
+  · rintro ⟨u, hu, huL⟩
+    constructor
+    · intro z
+      rw [huL, huL]
+      apply Prod.ext <;> simp [J, act] <;> ring
+    · intro z
+      rw [huL, power_act, hu, one_mul]
+
+/-- This quantifies over every lossless real-linear processor that respects J.
+Clock symmetry alone does not postulate access to all those processors. -/
+theorem phase_iff (R : Mode → ℝ) : PhaseInvariant R ↔
+    ∀ (L : Mode →ₗ[ℝ] Mode), (∀ z, L (J z) = J (L z)) →
+      (∀ z, power (L z) = power z) → ∀ z, R (L z) = R z := by
+  constructor
+  · intro phase L clock norm z
+    obtain ⟨u, hu, hL⟩ := (lossless_iff L).mp ⟨clock, norm⟩
+    rw [hL]
+    exact phase u z hu
+  · intro all u z hu
+    let L : Mode →ₗ[ℝ] Mode := {
+      toFun := act u
+      map_add' := by intros; apply Prod.ext <;> simp [act] <;> ring
+      map_smul' := by intros; apply Prod.ext <;> simp [act] <;> ring }
+    have pair := (lossless_iff L).mpr ⟨u, hu, fun _ => rfl⟩
+    exact all L pair.1 pair.2 z
+
+/-- Even the axis response cannot be the probability of a click on
+arbitrary unnormalised inputs. A trial model needs a separate rule. -/
+theorem no_raw_probability {R : Mode → ℝ} (nn : ∀ z, 0 ≤ R z) (unit : R (1,0) = 1)
+    (split : Split R) : ¬ ∀ z, R z ≤ 1 := by
+  intro bound
+  have e := bound (2,0)
+  rw [axis_square nn unit split] at e
+  norm_num at e
 
 /-! ## Separating tests -/
 
@@ -434,19 +579,168 @@ theorem rational_insufficient :
   intro split
   exact diff (funext (square_unique (fun z => (bounds z).1) unit split phase))
 
+/-! ## An equal-only detector with controlled variation
+
+A real power x drives the envelope of a family of two-piece linear functions.
+Doubling x just relabels the family and doubles its height. This gives a
+counterexample with slope bounds, independent of rationality tests.
+-/
+
+private def tooth (x : ℝ) (n : ℤ) : ℝ := min (2^n) (2*x - 2^n)
+
+private def envelope (x : ℝ) := sSup (Set.range (tooth x))
+
+private theorem tooth_below (x : ℝ) (n : ℤ) : tooth x n ≤ x := by
+  unfold tooth
+  rcases le_total ((2:ℝ)^n) x with h | h
+  · exact le_trans (min_le_left _ _) h
+  · exact le_trans (min_le_right _ _) (by linarith)
+
+private theorem tooth_le (x : ℝ) (n : ℤ) : tooth x n ≤ envelope x := by
+  apply le_csSup _ (Set.mem_range_self n)
+  refine ⟨x, ?_⟩
+  rintro _ ⟨k, rfl⟩
+  exact tooth_below x k
+
+private theorem envelope_le {x b : ℝ} (h : ∀ n, tooth x n ≤ b) : envelope x ≤ b := by
+  apply csSup_le (Set.range_nonempty _)
+  rintro _ ⟨n, rfl⟩
+  exact h n
+
+private theorem envelope_double (x : ℝ) : envelope (2*x) = 2 * envelope x := by
+  have shift (n : ℤ) : tooth (2*x) (n+1) = 2 * tooth x n := by
+    unfold tooth
+    rw [zpow_add₀ (by norm_num : (2:ℝ) ≠ 0), zpow_one,
+        mul_min_of_nonneg _ _ (by norm_num : (0:ℝ) ≤ 2)]
+    congr 1 <;> ring
+  apply le_antisymm
+  · apply envelope_le
+    intro n
+    have hs := shift (n-1)
+    rw [sub_add_cancel] at hs
+    rw [hs]
+    exact mul_le_mul_of_nonneg_left (tooth_le x _) (by norm_num)
+  · have ub : envelope x ≤ envelope (2*x) / 2 := by
+      apply envelope_le
+      intro n
+      have h := tooth_le (2*x) (n+1)
+      rw [shift] at h
+      linarith
+    linarith
+
+/-- A strictly increasing response as a function of intensity. -/
+def dyadic (x : ℝ) : ℝ := (x + envelope x) / 2
+
+theorem dyadic_double (x : ℝ) : dyadic (2*x) = 2 * dyadic x := by
+  unfold dyadic
+  rw [envelope_double]
+  ring
+
+theorem dyadic_bounds {x y : ℝ} (h : x ≤ y) :
+    (y-x)/2 ≤ dyadic y - dyadic x ∧ dyadic y - dyadic x ≤ 3*(y-x)/2 := by
+  have lo : envelope x ≤ envelope y := by
+    apply envelope_le
+    intro n
+    apply le_trans _ (tooth_le y n)
+    exact min_le_min le_rfl (by linarith)
+  have hi : envelope y ≤ envelope x + 2*(y-x) := by
+    apply envelope_le
+    intro n
+    have hx := tooth_le x n
+    have h₁ : tooth y n ≤ (2:ℝ)^n := min_le_left _ _
+    have h₂ : tooth y n ≤ 2*y-(2:ℝ)^n := min_le_right _ _
+    unfold tooth at hx
+    rcases min_le_iff.mp hx with a | a <;> linarith
+  unfold dyadic
+  constructor <;> linarith
+
+theorem dyadic_zero : dyadic 0 = 0 := by
+  have h := dyadic_double 0
+  rw [mul_zero] at h
+  linarith
+
+theorem dyadic_one : dyadic 1 = 1 := by
+  have a := tooth_le 1 0
+  norm_num [tooth] at a
+  unfold dyadic
+  linarith [envelope_le (tooth_below 1)]
+
+theorem dyadic_gap : dyadic (3/2) = 5/4 := by
+  have a := tooth_le (3/2) 0
+  norm_num [tooth] at a
+  have b : envelope (3/2) ≤ 1 := by
+    apply envelope_le
+    intro n
+    rcases le_or_gt n 0 with h | h
+    · apply le_trans (min_le_left _ _)
+      simpa using zpow_le_zpow_right₀ (by norm_num : (1:ℝ) ≤ 2) h
+    · have big : (2:ℝ) ≤ 2^n := by
+        simpa using zpow_le_zpow_right₀ (by norm_num : (1:ℝ) ≤ 2) (show 1 ≤ n by omega)
+      exact le_trans (min_le_right _ _) (by linarith)
+  unfold dyadic
+  linarith
+
+def equalResponse (z : Mode) := dyadic (power z)
+
+/-- An equal split does not determine the detector even with strictly
+increasing, Lipschitz response in the intensity. See `dyadic_bounds`. -/
+theorem equal_insufficient :
+    (∀ z, 0 ≤ equalResponse z) ∧ equalResponse (1,0) = 1 ∧ PhaseInvariant equalResponse ∧
+    (∀ (c s : ℝ) (z : Mode), c^2+s^2 = 1 → c^2 = s^2 →
+      equalResponse z = equalResponse (c • z) + equalResponse (s • z)) ∧
+    equalResponse ≠ power ∧ ¬ Split equalResponse := by
+  have nn (z : Mode) : 0 ≤ equalResponse z := by
+    unfold equalResponse
+    linarith [(dyadic_bounds (power_nonneg z)).1, dyadic_zero, power_nonneg z]
+  have unit : equalResponse (1,0) = 1 := by rw [equalResponse, power_unit, dyadic_one]
+  have phase : PhaseInvariant equalResponse := by
+    intro u z hu
+    unfold equalResponse
+    rw [power_phase u z hu]
+  have diff : equalResponse ≠ power := by
+    intro h
+    have e := congrFun h (Real.sqrt (3/2), 0)
+    have pow : power (Real.sqrt (3/2), 0) = 3/2 := by
+      change (Real.sqrt (3/2))^2 + 0^2 = (3:ℝ)/2
+      rw [Real.sq_sqrt (by norm_num), zero_pow (by decide), add_zero]
+    unfold equalResponse at e
+    rw [pow, dyadic_gap] at e
+    norm_num at e
+  refine ⟨nn, unit, phase, ?_, diff, ?_⟩
+  · intro c s z bal eq
+    unfold equalResponse
+    rw [power_scalar, power_scalar, eq, ← two_mul, ← dyadic_double, ← mul_assoc,
+        show 2 * s^2 = 1 by linarith, one_mul]
+  · intro split
+    exact diff (funext (square_unique nn unit split phase))
+
+#print axioms sampleEquiv
+#print axioms tick_samples
+#print axioms J_sq
+#print axioms four_ticks
+#print axioms one_sample_insufficient
 #print axioms coordinateEquiv
+#print axioms readC_J
+#print axioms readC_act
+#print axioms processor_iff
+#print axioms common_tick_iff
 #print axioms mirror_breaks_tick
 #print axioms calibrated_quadratic
 #print axioms divider_iff
 #print axioms cross_example
-#print axioms skew_equal_split
-#print axioms rational_insufficient
-#print axioms sampleEquiv
-#print axioms tick_samples
-#print axioms processor_iff
-#print axioms common_tick_iff
+#print axioms lossless_iff
+#print axioms phase_iff
+#print axioms positive_additive
 #print axioms ray_square
 #print axioms axis_square
 #print axioms square_iff
+#print axioms quadrature_iff
+#print axioms quadrature_square
+#print axioms no_raw_probability
 #print axioms tick_insufficient
+#print axioms skew_equal_split
+#print axioms rational_insufficient
+#print axioms dyadic_bounds
+#print axioms dyadic_gap
+#print axioms equal_insufficient
 end Echo.Carrier
