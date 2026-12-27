@@ -335,6 +335,90 @@
       "evidence": "e98e57e5c2804d19abee5503ff1185c8bc80629e171fc36808ec4b49dc2e6a00",
       "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=15",
       "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "audit/false-no-bypass",
+      "statement": "b06a96b240058bc06f9d235339888c3090abdc12cab478824634555219799f42",
+      "evidence": "8a3f1c70945f16d27f49159cd5de69852cc7f45d2c88c300207453be2b89f1e5",
+      "verdict": "REFUTED  domain=Reals products=20",
+      "mutant": "REJECTED  Counterexample"
+    },
+    {
+      "id": "audit/false-same-phase",
+      "statement": "977e530eeaa126b6ee46b9b8b1f8b00b122ec56688569d6ba711bcb644a08845",
+      "evidence": "f879b5d613661e1370c6e35182f8fd3f651f3e0a19673b6a9207cbd4575b7f7f",
+      "verdict": "REFUTED  domain=Reals products=8",
+      "mutant": "REJECTED  Counterexample"
+    },
+    {
+      "id": "audit/late-reference",
+      "statement": "dbd0e398684cec906d57ca7de0fb2e1eed968d3d008cb00ab58bc0501ec60f53",
+      "evidence": "5771064fcac2f94a9aa4add21fd8d441c4dca98529664155aba79c739f6ee657",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=12",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "audit/minus-residual-x",
+      "statement": "2046a4a8f2aa3a14e04039e1cf666c29b2f5af5deefc1901058326157569a418",
+      "evidence": "64b70762e987a59be3ff5a684a2ea3b02d1d9d78e696c225b2b7669f4bccb248",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=5",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "audit/minus-residual-y",
+      "statement": "8d1f683460148ed0d699e5deb2f515d432ee542eab500d8f3ae45091dfe222fd",
+      "evidence": "088c8cddc2bc18509f963b379cfec4b72e4e4c218df272f9a25644e24014c22f",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=5",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "audit/minus-x",
+      "statement": "bddc4ae7443942ef10cbd77e59634cba6ac417e39a35d11336ce259d3b0c5915",
+      "evidence": "0a215947520998fb7e4a3136c19e22d4e27438674b83c48d093f1d7777d74513",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=9",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "audit/minus-y",
+      "statement": "776238520bc9c475d027b3d8c472a767f066c4d1aea29b36039c233bb33203f8",
+      "evidence": "ac6dbba3c0b468bc1696a6b2cde90df9bcdab19918dbd04c66716e5a9f4c9aed",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=9",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "audit/plus-residual-x",
+      "statement": "8a0b01f3c823508f52b754a531cfc36e93107b6c8462454480f4697dbac3b0a3",
+      "evidence": "6c823928e7b3b0220d2acedf18fef55f8e1e3211dcabb88a344fe09e5b0a2eda",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=5",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "audit/plus-residual-y",
+      "statement": "9b71a797818db93afe805677674b6074eceeaa57cffd6b566943b77b2e946a95",
+      "evidence": "2c18172e10d8b761a79370746d07d33f079c1bb010cdef908d2ff0d95a7854a0",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=5",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "audit/plus-x",
+      "statement": "d3b37a4ed9cdf3b865786f61bc11dcee59c789ee10dbc821d1d31ee28cc7ee4a",
+      "evidence": "1ee92227e2b21c9d6a5066ea361bd794a25cf3605c1a363073c3fe50608cbac9",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=9",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "audit/plus-y",
+      "statement": "0a7d7c09907ffb35af330f3b72f2894114499e454f9a57ddff9b74cebddba994",
+      "evidence": "6660a7aac25851186cc282be428ba386e1b0bae1d5aad7c7e148e148072fee98",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=9",
+      "mutant": "REJECTED  Syntax"
+    },
+    {
+      "id": "audit/retained",
+      "statement": "a9d75da7c1ed4d54ac6c9672194246181374248905105e758ed9e39ec9e3789b",
+      "evidence": "6b9d634e1130f1282bbaab4762492897298df2bd11a2f69a8e3127165ecaba57",
+      "verdict": "PROVED  domain=Reals scale=1 summands=0 used_mask=0x00 strict_summand=false products=20",
+      "mutant": "REJECTED  Syntax"
     }
   ],
   "limit": "INCONCLUSIVE  bounded search found no evidence"

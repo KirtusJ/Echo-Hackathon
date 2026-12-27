@@ -30,3 +30,9 @@ Eleven further claims test arguments introduced after the first challenge. The t
 ## Honest incompleteness
 
 The statement in `limit/half.spo1` has real domain and premise $2x=1$. Its conclusion $4x^2=1$ follows in [Lean](../Echo/Boundary.lean). No integer point can witness that premise. The receiver format requires an integer feasibility witness even for real claims. The pinned producer returns INCONCLUSIVE. No failed search counts against the theorem.
+
+## Outside challenge sector
+
+The audit folder checks the polynomial core of the [conditional analyser](https://github.com/KirtusJ/Echo-Hackathon/issues/3#issuecomment-8128827927) supplied by an outside auditor. Set $R(x,y)=(-y,x)$ and choose $d=1$ or $-1$. Multiply each third mixer by $\sqrt3$, leave out the common denominator, and factor $\sqrt2$ out of the second pair. The first mix and controlled turn on the first pair leave $(a,b)=dR(x,y)$ and the scaled original. After the next mix the first pair is $(a+2x,b+2y)$ and the second is $(a-x,b-y)$ in these units. The controlled turn on the latter gives $(d(b-y),-d(a-x))$. The last mix must give $(4x-3dy,4y+3dx)$ and the original $(x,y)$ in scaled units. Each of these eight coordinate conclusions has a separate certificate. The two-coordinate energy identity checks the retained factor 25. It applies to each quadrature. The statement that all 27 units remain there has a counterexample.
+
+The remaining two statements check the doubled difference power against a one-tick-late target and refute the claim that such a delay always preserves both samples. See [Reference](../Echo/Reference.lean) for the protocol theorem. The output of the checked receiver now consists of 49 proved and 11 refuted statements across four sectors, with 120 rejected substitutions. The certificate language does not express the full circuit contract, probability interpretation or minimum resource cost.

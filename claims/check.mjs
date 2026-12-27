@@ -20,10 +20,10 @@ function run(args,exit,match){
 const negative=new Set(["bench/false-intrinsic","bench/false-whitening",
  "signal/false-collapsed","signal/false-equal-return","signal/false-erase",
  "signal/false-independent","signal/wrong-hand",
- "extension/false-exterior","extension/false-joint"]);
+ "extension/false-exterior","extension/false-joint","audit/false-no-bypass","audit/false-same-phase"]);
 const receipt=[];
 const hash=b=>createHash("sha256").update(b).digest("hex");
-for(const sector of ["signal","bench","extension"]){
+for(const sector of ["signal","bench","extension","audit"]){
   const dir="claims/"+sector+"/", names=readdirSync(dir).sort();
   for(const name of names.filter(n=>n.endsWith(".spo1"))){
     const id=sector+"/"+name.slice(0,-5);
@@ -48,7 +48,7 @@ for(const sector of ["signal","bench","extension"]){
     receipt.push({id,statement:hash(statement),evidence:hash(proof),verdict,mutant:reject});
   }
 }
-assert.equal(receipt.length,48);
+assert.equal(receipt.length,60);
 assert.equal(receipt.filter(x=>x.verdict.startsWith("REFUTED")).length,negative.size);
 const limit=run(["solve","claims/limit/half.spo1"],3,/^INCONCLUSIVE /);
 writeFileSync("review/receiver.json",JSON.stringify({receipt,limit},null,2)+"\n");

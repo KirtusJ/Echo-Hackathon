@@ -1,0 +1,2 @@
+SPO1 R x y
+goal eq -1 x * 2 y * + 2 1 1 y * x - * * + 4 y * -3 x * + -

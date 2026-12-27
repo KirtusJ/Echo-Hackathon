@@ -21,9 +21,11 @@ import Echo.Link
 import Echo.OneGate
 import Echo.Optics
 import Echo.Oscillator
+import Echo.Peak
 import Echo.Projection
 import Echo.Recorder
 import Echo.Records
+import Echo.Reference
 import Echo.Resolution
 import Echo.Retune
 import Echo.Supremum

@@ -1,0 +1,159 @@
+{
+  "overlapping_lags": 8178,
+  "per_depth": [
+    {
+      "depth": 1,
+      "overlapping_lags": 1,
+      "half_R": [
+        0,
+        -1
+      ],
+      "energies_plus_i_minus_i": [
+        3,
+        1
+      ]
+    },
+    {
+      "depth": 2,
+      "overlapping_lags": 3,
+      "half_R": [
+        0,
+        -2
+      ],
+      "energies_plus_i_minus_i": [
+        3,
+        1
+      ]
+    },
+    {
+      "depth": 3,
+      "overlapping_lags": 7,
+      "half_R": [
+        0,
+        -4
+      ],
+      "energies_plus_i_minus_i": [
+        3,
+        1
+      ]
+    },
+    {
+      "depth": 4,
+      "overlapping_lags": 15,
+      "half_R": [
+        0,
+        -8
+      ],
+      "energies_plus_i_minus_i": [
+        3,
+        1
+      ]
+    },
+    {
+      "depth": 5,
+      "overlapping_lags": 31,
+      "half_R": [
+        0,
+        -16
+      ],
+      "energies_plus_i_minus_i": [
+        3,
+        1
+      ]
+    },
+    {
+      "depth": 6,
+      "overlapping_lags": 63,
+      "half_R": [
+        0,
+        -32
+      ],
+      "energies_plus_i_minus_i": [
+        3,
+        1
+      ]
+    },
+    {
+      "depth": 7,
+      "overlapping_lags": 127,
+      "half_R": [
+        0,
+        -64
+      ],
+      "energies_plus_i_minus_i": [
+        3,
+        1
+      ]
+    },
+    {
+      "depth": 8,
+      "overlapping_lags": 255,
+      "half_R": [
+        0,
+        -128
+      ],
+      "energies_plus_i_minus_i": [
+        3,
+        1
+      ]
+    },
+    {
+      "depth": 9,
+      "overlapping_lags": 511,
+      "half_R": [
+        0,
+        -256
+      ],
+      "energies_plus_i_minus_i": [
+        3,
+        1
+      ]
+    },
+    {
+      "depth": 10,
+      "overlapping_lags": 1023,
+      "half_R": [
+        0,
+        -512
+      ],
+      "energies_plus_i_minus_i": [
+        3,
+        1
+      ]
+    },
+    {
+      "depth": 11,
+      "overlapping_lags": 2047,
+      "half_R": [
+        0,
+        -1024
+      ],
+      "energies_plus_i_minus_i": [
+        3,
+        1
+      ]
+    },
+    {
+      "depth": 12,
+      "overlapping_lags": 4095,
+      "half_R": [
+        0,
+        -2048
+      ],
+      "energies_plus_i_minus_i": [
+        3,
+        1
+      ]
+    }
+  ],
+  "absolute_error_floor_intervals": {
+    "two_columns": [
+      "0.158918622597890",
+      "0.158918622597892"
+    ],
+    "causal_zero_prehistory": [
+      "0.166925267711093",
+      "0.166925267711095"
+    ]
+  }
+}

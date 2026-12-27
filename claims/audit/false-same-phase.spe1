@@ -1,0 +1,4 @@
+SPX1
+SPO1 R x y
+goal eq x y - x y - * y x + y x + * +
+at 3 4
