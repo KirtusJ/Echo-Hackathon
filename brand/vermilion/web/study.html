@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f3eb">
+<title>ECHO  ·  A study of return</title>
+<style>
+#CSS#
+:root{--paper:#f6f3eb;--ink:#191817;--red:#b8341f;--soft:#615e58;--line:#99958e;--cap:clamp(10px,.87vw,15px)}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);margin:0;font:400 clamp(15px,1.3vw,23px)/1.48 Inter,Arial,sans-serif;letter-spacing:-.025em}
+button,input,dialog{font:inherit;letter-spacing:inherit;color:inherit}
+button{cursor:pointer;background:transparent;padding:0;border:0}
+button:hover{color:var(--red)}
+button:disabled,input:disabled{cursor:default;opacity:.52}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+p,h1,h2,figure{margin:0}
+[hidden]{display:none!important}
+.micro{font:400 var(--cap)/1.28 Plex,monospace;text-transform:uppercase;letter-spacing:.065em}
+.wrap{margin:auto;width:min(89.6vw,1720px);min-height:100svh;display:flex;flex-direction:column}
+header,footer,.row,.control,.titlebar,.id{display:flex;align-items:center;justify-content:space-between}
+header{height:clamp(74px,10.6svh,112px);border-bottom:1px solid var(--ink);gap:2.5vw}
+.id{margin-right:auto;gap:1.2vw}
+.id svg{width:clamp(34px,3.5vw,68px)}
+#which{color:var(--red)}
+.note,.save,.play{display:flex;align-items:center;justify-content:center;gap:.72em;min-height:44px}
+.note svg{width:18px;height:18px}
+main{flex:1;display:grid;grid-template-columns:42% 58%;grid-template-rows:1fr auto;grid-template-areas:"intro stage" "actions control";padding:clamp(22px,3.5svh,50px) 0 clamp(24px,4.6svh,68px);align-items:center;row-gap:1.8svh}
+.intro{grid-area:intro;align-self:center}
+h1{font:400 min(11.85vw,227px)/1 Bodoni,serif;letter-spacing:-.055em;margin-left:-.045em}
+h2{font:italic 400 min(3.44vw,66px)/1.1 Bodoni,serif;letter-spacing:-.05em;color:var(--red)}
+.lead{max-width:19em;font-size:clamp(15px,1.56vw,30px);line-height:1.42;letter-spacing:-.036em;margin:clamp(25px,4svh,60px) 0 clamp(26px,6.6svh,98px);text-wrap:balance}
+.selector{display:flex;width:91%;gap:5%;justify-content:space-between}
+.thumb{width:21%;position:relative;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.thumb img{width:100%;display:block;mix-blend-mode:multiply;filter:grayscale(1) contrast(.87) brightness(1.12);opacity:.7}
+.thumb:hover img,.thumb[aria-pressed=true] img{filter:none;opacity:1;mix-blend-mode:normal}
+.thumb[aria-pressed=true]{border-bottom:3px solid var(--red);padding-bottom:8px}
+figure{grid-area:stage;justify-self:end;width:min(100%,max(62svh,40vw));aspect-ratio:1}
+canvas,#still{display:block;height:100%;width:100%;user-select:none}
+.actions{grid-area:actions;display:flex;align-items:center;gap:1.5em}
+.save{background:var(--ink);color:var(--paper);padding:.85em 1.25em;gap:1.6em;font-size:.88em}
+.save:hover{background:var(--red);color:var(--paper)}
+.save svg{width:1.2em;height:1.2em}
+#size{color:var(--soft);letter-spacing:.015em}
+.control{grid-area:control;justify-self:end;width:min(100%,max(62svh,40vw));gap:clamp(12px,1.8vw,38px)}
+.play{font-size:.9em;width:4.75em;justify-content:flex-start}
+.play svg{width:.95em;height:.95em;fill:currentColor}
+input[type=range]{flex:1;width:10px;height:44px;appearance:none;cursor:ew-resize;margin:0;background:linear-gradient(to right,var(--red) 0 var(--pos,0%),var(--line) var(--pos,0%) 100%) center/100% 2px no-repeat}
+input[type=range]::-webkit-slider-thumb{appearance:none;background:var(--red);border:2px solid var(--paper);width:18px;height:18px;border-radius:50%}
+input[type=range]::-moz-range-thumb{background:var(--red);border:2px solid var(--paper);width:14px;height:14px;border-radius:50%}
+.deg{font-size:max(13px,1.1vw);text-align:right;letter-spacing:.03em}
+footer{border-top:1px solid var(--ink);min-height:clamp(68px,9svh,98px);gap:20px}
+.caption,.driver{font-size:.8em;color:var(--soft)}
+.caption{letter-spacing:-.012em}
+.caption span{color:var(--ink);margin-right:1.5em}
+.driver{font-size:var(--cap);letter-spacing:.02em;flex-shrink:0;min-height:44px}
+.driver::before{content:"";display:inline-block;width:.65em;height:.65em;background:var(--red);border-radius:50%;margin-right:.8em}
+dialog{background:var(--paper);border:0;color:var(--ink);width:min(90vw,580px);font-size:16px;padding:clamp(16px,3.7vw,44px)}
+dialog::backdrop{background:#17120fc9}
+dialog .titlebar{border-bottom:1px solid var(--ink);margin-bottom:24px}
+dialog h2{font-size:2.4em}
+dialog p{margin:1.05em 0}
+dialog .micro{font-size:11px}
+#details{overflow-wrap:anywhere;letter-spacing:0;color:var(--soft);font:13px/1.4 Plex,monospace}
+#dismiss{width:44px;height:44px;font-size:26px}
+#feedback{position:fixed;bottom:3vh;left:50%;transform:translateX(-50%);width:max-content;max-width:90vw;padding:.8em 1.3em;background:var(--ink);color:var(--paper);font-size:14px;z-index:2}
+#feedback:empty{display:none}
+@media(max-width:850px) and (orientation:portrait), (max-width:680px){
+ :root{--cap:10px}
+ .wrap{width:89vw}
+ header{height:66px;gap:5vw}
+ .id{gap:2vw}.id svg{width:30px}
+ .note{gap:4px}.note svg{width:15px}
+ main{grid-template-columns:1fr;grid-template-rows:auto 1fr auto auto auto;grid-template-areas:"intro" "stage" "control" "plates" "actions";row-gap:12px;padding:5.5vw 0 24px}
+ .intro{display:contents}
+ .copy{grid-area:intro;display:flex;align-items:baseline;flex-wrap:wrap;justify-content:space-between}
+ h1{font-size:16vw}h2{font-size:6vw}
+ .lead{max-width:100%;font-size:clamp(15px,3.9vw,22px);margin:12px 0 0;text-wrap:balance;line-height:1.36}
+ figure{justify-self:center;width:min(100%,max(40svh,70vw))}
+ .control{width:100%}
+ .selector{grid-area:plates;width:100%;gap:3%;justify-content:space-between}
+ .thumb{width:21%;padding-bottom:6px}
+ .thumb[aria-pressed=true]{padding-bottom:4px}
+ .thumb img{max-width:90px;margin:auto}
+ .actions{margin-top:11px;justify-content:space-between}
+ .save{padding:.8em 1.15em;font-size:14px}
+ .caption{font-size:13px}
+ .caption span{display:block;margin-bottom:5px}
+ footer{flex-flow:column;align-items:start;gap:4px;padding:17px 0 6px}
+}
+@media(max-width:370px){header{gap:2.8vw}.micro{letter-spacing:0}.id svg{width:24px}.lead{font-size:14px}h2{font-size:5.6vw}}
+
+@media(min-width:960px) and (min-aspect-ratio: 17/11){
+  header{height:clamp(64px,9.7svh,108px)}
+  footer{min-height:clamp(52px,8svh,90px)}
+  main{padding:2.1svh 0 2.7svh;row-gap:1.7svh}
+  figure,.control{width:min(100%,max(63svh,36vw))}
+}
+@media(max-width:435px){
+ header{gap:2.8vw}
+ #which{white-space:nowrap}
+ .id{white-space:nowrap}
+ .id svg{flex-shrink:0}
+}
+@media(max-width:355px){
+ .note svg{display:none}
+ .id{gap:1.6vw}
+}
+#details{white-space:pre-line;font-size:12px;line-height:1.34}
+dialog{max-height:min(91svh,940px);width:min(94vw,640px);padding:clamp(17px,3vw,36px);scrollbar-color:var(--soft) var(--paper)}
+dialog p{font-size:15px;line-height:1.4;letter-spacing:-.018em;margin:14px 0}
+dialog .titlebar{margin-bottom:18px}
+dialog h2{font-size:2.25em}
+#cases{display:flex;align-items:stretch;gap:5px;margin:20px 0 12px}
+#cases button{flex:1;font-size:14px;min-height:44px;border:1px solid var(--soft);padding:6px}
+#cases button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+table{width:100%;border-collapse:collapse;font:14px/1.4 Plex,monospace;letter-spacing:0}
+th{font-size:12px;color:var(--soft);font-weight:400}
+td,th{border-bottom:1px solid #aaa69e;padding:5px 0;text-align:right}
+td:first-child,th:first-child{text-align:left}
+#finding{color:var(--red)}
+#tip{margin-top:18px;border-top:1px solid var(--ink);padding-top:16px}
+@media(max-width:500px){
+ dialog p{font-size:14px}
+ #cases button,table{font-size:12px}
+ th{font-size:11px}
+}
+@media print{header .note,.control,.actions,.selector,.driver{display:none}main{display:block}figure{width:70%;margin:auto}.lead{max-width:100%;margin:8px 0}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}.wrap{min-height:auto}}
+</style>
+<noscript><style>.control,.actions,.note,.selector,.driver,#form{display:none}#still[hidden]{display:block!important}</style></noscript>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="id micro">#SEAL#<span>A fictional ontology</span></div>
+<span class="micro" id="which" aria-live="polite">Plate 01 / 04</span>
+<button class="note micro" id="notes" aria-haspopup="dialog">Notes <svg aria-hidden="true" viewBox="0 0 18 18"><path d="M9 1v16M1 9h16" stroke="currentColor" stroke-width="1.3"/></svg></button>
+</header>
+<main>
+<section class="intro" aria-label="A study of return">
+<div class="copy">
+<h1>ECHO</h1>
+<h2>A study of return</h2>
+<p class="lead">Can a signal keep all its power and still return to the wrong port?</p>
+</div>
+<noscript>Open with JavaScript enabled to explore all four plates.</noscript>
+<div class="selector" role="group" aria-label="Choose a plate"></div>
+</section>
+<figure aria-label="Decorative surface">
+<canvas width="720" height="720" id="form" aria-label="A vermilion loop with fine engraved lines twisting around its folds." role="img"></canvas>
+<img id="still" src="#FIRST#" hidden alt="A still of the engraved vermilion loop.">
+</figure>
+<div class="actions">
+<button id="save" class="save"><span>Save PNG</span><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg></button>
+<span class="micro" id="size">4096 × 4096 px</span>
+</div>
+<div class="control">
+<button class="play" id="play"><svg aria-hidden="true" viewBox="0 0 12 12"><path id="symbol" d="M1 0L12 6 1 12Z"/></svg><span id="playtext">Play</span></button>
+<input id="scrub" type="range" min="0" max="360" step="1" value="0" aria-label="Cycle position in degrees">
+<span class="deg micro" id="angle" aria-hidden="true">000°</span>
+</div>
+</main>
+<footer>
+<p class="caption"><span class="micro">Artwork</span>A decorative surface inspired by the return of a signal.</p>
+<button class="driver micro" id="driver" aria-haspopup="dialog">Checking renderer</button>
+</footer>
+</div>
+<dialog id="about" aria-labelledby="noteheading">
+<div class="titlebar micro">ECHO &nbsp; / &nbsp; Plate notes <button id="dismiss" aria-label="Close notes">×</button></div>
+<h2 id="noteheading">A study of return</h2>
+<p>ECHO starts with the signed pair (3, 4) and splits it into 256 arrivals. At the last mixer, two normalized contributions combine by addition at the source and subtraction at the root detail port. Each output’s power is its squared length.</p>
+<div role="group" aria-label="Receiver experiment" id="cases">
+<button aria-pressed="true">Clean</button>
+<button aria-pressed="false">Flip 128–255</button>
+<button aria-pressed="false">Flip all</button>
+</div>
+<div aria-live="polite" aria-atomic="true">
+<table aria-label="Output of the last mixer">
+<thead><tr><th>Port</th><th>Signed pair</th><th>Power</th></tr></thead>
+<tbody>
+<tr><td>Source</td><td id="pair0"></td><td id="power0"></td></tr>
+<tr><td>Root detail</td><td id="pair1"></td><td id="power1"></td></tr>
+</tbody>
+</table>
+<p id="finding"></p>
+</div>
+<p>The other 254 detail ports remain empty in all three runs. The illustration stays independent of this calculation.</p>
+<p id="tip">Select a plate, press Play or drag the slider. The angle tracks one cycle of the artwork. Save PNG pauses playback and renders the surface alone.</p>
+<div class="micro">Local renderer</div>
+<p id="details"></p>
+</dialog>
+<div id="feedback" role="status"></div>
+<script>
+#RENDERER#
+</script>
+<script>
+(()=>{
+'use strict';
+const $=id=>document.getElementById(id);
+const pics=[$('still').src,...#PLATES#];
+const form=$('form'),scrub=$('scrub'),play=$('play'),save=$('save'),still=$('still');
+const choices=[...document.querySelectorAll('#cases button')];
+function experiment(run){
+  const p=[3,4];
+  const L=p.map(x=>(run===2?-1:1)*x/2),R=p.map(x=>(run===0?1:-1)*x/2);
+  const ports=[L.map((x,j)=>x+R[j]),L.map((x,j)=>x-R[j])];
+  ports.forEach(([a,b],j)=>{
+    $('pair'+j).textContent=('('+a+', '+b+')').replaceAll('-','−');
+    $('power'+j).textContent=String(a*a+b*b);
+  });
+  choices.forEach((button,j)=>button.setAttribute('aria-pressed',String(run===j)));
+  $('finding').textContent=[
+    'The two halves agree. The source recovers the original pair.',
+    'Negating the second half sends all 25 units to the root detail port.',
+    'Every power reading matches the clean run. Both signs at the source have changed.'
+  ][run];
+}
+choices.forEach((button,j)=>button.onclick=()=>experiment(j));
+experiment(0);
+const start=[0,119.88,50.4,255.6];
+let view=0,angle=0,playing=false,prev=0,raf=0,live=null,software=false,busy=false,timer;
+function msg(s){clearTimeout(timer);$('feedback').textContent=s;timer=setTimeout(()=>$('feedback').textContent='',5500)}
+function label(){
+ const a=Math.round(angle);
+ scrub.value=String(a);scrub.style.setProperty('--pos',a/3.6+'%');
+ scrub.setAttribute('aria-valuetext',a+' degrees');
+ $('angle').textContent=String(a).padStart(3,'0')+'°';
+}
+function render(){label();if(live)live.draw(angle/360,view)}
+function next(time){
+ if(!playing)return;
+ if(!prev)prev=time;
+ if(time-prev>=(software?65:16)){
+   angle=(angle+Math.min(time-prev,220)*360/16000)%360;
+   prev=time; render();
+ }
+ raf=requestAnimationFrame(next);
+}
+function toggle(on){
+ playing=!!on&&!!live;prev=0;cancelAnimationFrame(raf);
+ $('playtext').textContent=playing?'Pause':'Play';
+ $('symbol').setAttribute('d',playing?'M1 0h4v12H1ZM7 0h4v12H7Z':'M1 0L12 6 1 12Z');
+ if(playing)raf=requestAnimationFrame(next);
+}
+function select(i){
+ toggle(false);view=i;angle=start[i];
+ document.querySelectorAll('.thumb').forEach((el,j)=>el.setAttribute('aria-pressed',i===j?'true':'false'));
+ $('which').textContent='Plate 0'+(i+1)+' / 04';
+ still.src=pics[i];render();
+}
+pics.forEach((url,i)=>{
+ const b=document.createElement('button'),im=new Image();
+ b.className='thumb';b.setAttribute('aria-label','Plate 0'+(i+1));b.title='Plate 0'+(i+1);
+ im.src=url;im.alt='';b.append(im);b.onclick=()=>select(i);
+ document.querySelector('.selector').append(b);
+});
+function resize(){
+ if(!live)return;
+ const s=Math.min(software?1000:2100,Math.max(480,Math.round(form.clientWidth*Math.max(1.65,devicePixelRatio))));
+ if(form.width!==s)form.width=form.height=s;
+ render();
+}
+function fallback(why){
+ toggle(false);live=null;
+ form.hidden=true;still.hidden=false;
+ scrub.disabled=play.disabled=true;
+ $('driver').textContent='Static plates';
+ $('details').textContent=String(why)+'. Showing embedded stills. Open in a WebGL 2 browser to animate and export at 4096 px.';
+ $('tip').textContent='Select a plate to view its still. Save PNG exports the embedded still at 1100 × 1100 pixels.';
+ $('size').textContent='1100 × 1100 px';
+ select(view);
+}
+function init(){
+ try{
+  live=plate(form);form.hidden=false;still.hidden=true;
+  software=/swiftshader|llvmpipe|softpipe|lavapipe|software|warp|basic render driver/i.test(live.renderer);
+  $('driver').textContent=software?'WebGL 2  ·  Software':'WebGL 2  ·  Driver info';
+  $('details').textContent=live.renderer+'\n\nHigh-performance rendering requested. The browser selects the device.';
+  scrub.disabled=play.disabled=false;
+  $('size').textContent='4096 × 4096 px';
+  resize();select(view);
+ }catch(e){fallback(e.message)}
+}
+form.addEventListener('webglcontextlost',e=>{e.preventDefault();fallback('WebGL context lost')});
+form.addEventListener('webglcontextrestored',()=>location.reload());
+init();new ResizeObserver(resize).observe(form);
+play.onclick=()=>toggle(!playing);
+scrub.oninput=()=>{toggle(false);angle=Number(scrub.value);render()};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)toggle(false)});
+$('driver').onclick=$('notes').onclick=()=>{$('about').showModal()};
+$('dismiss').onclick=()=>$('about').close();
+async function png(canvas){return new Promise((ok,no)=>canvas.toBlob(blob=>blob?ok(blob):no(Error('PNG unavailable')),'image/png'))}
+save.onclick=async()=>{
+ if(busy)return;
+ busy=true;toggle(false);save.disabled=true;save.querySelector('span').textContent='Saving…';
+ const i=view,deg=angle,n=live?4096:1100;
+ const out=document.createElement('canvas');out.width=out.height=n;
+ let gl;
+ try{
+  if(live){
+   const p=plate(out,false);gl=out.getContext('webgl2');
+   if(gl.drawingBufferWidth!==n||gl.drawingBufferHeight!==n)throw Error('Size unavailable');
+   p.draw(deg/360,i);
+   if(gl.isContextLost()||gl.getError()!==gl.NO_ERROR)throw Error('Device limit');
+  }else{
+   const im=new Image();im.src=pics[i];await im.decode();
+   out.getContext('2d').drawImage(im,0,0);
+  }
+  const data=await png(out);
+  if(gl&&gl.isContextLost())throw Error('Context lost');
+  const link=document.createElement('a');link.href=URL.createObjectURL(data);
+  link.download='ECHO-0'+(i+1)+'-'+String(Math.round(deg)).padStart(3,'0')+'deg.png';
+  document.body.append(link);link.click();link.remove();
+  setTimeout(()=>URL.revokeObjectURL(link.href),30000);
+ }catch(e){msg('The browser could not export this size. Try a WebGL 2 desktop browser with more graphics memory.')}
+ finally{if(gl)gl.getExtension('WEBGL_lose_context')?.loseContext();out.width=out.height=1;busy=false;save.disabled=false;save.querySelector('span').textContent='Save PNG'}
+};
+})();
+</script>
+<script type="text/plain" id="type-licences">
+#LICENSES#
+</script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+clean  | source (3, 4), root detail (0, 0), 254 other details zero, total power 25
+half  | source (0, 0), root detail (3, 4), 254 other details zero, total power 25
+Rejected all power-preserving numerical controls and all deliberate SVG faults.
+{"pairSign":512,"coordinateSign":1024,"adjacentSwap":256,"globalSign":2,"svg":6}

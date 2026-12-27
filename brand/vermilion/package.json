@@ -1,0 +1,10 @@
+{
+  "name": "echo-vermilion", "version": "1.0.0", "private": true,
+  "engines": {"node": ">=22"},
+  "dependencies": {"playwright": "1.62.1", "sharp": "0.35.6"},
+  "scripts": {
+    "render": "node src/snapshot.cjs full && node src/book.cjs && node src/design.cjs && node web/build.cjs",
+    "verify": "node figures/check-ports.mjs && python checks/edition.py && node motion/render.cjs qa",
+    "film": "node motion/render.cjs"
+  }
+}

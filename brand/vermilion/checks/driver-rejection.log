@@ -1,0 +1,25 @@
+ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)
+Error: Refusing a software or undisclosed graphics driver
+    at src/snapshot.cjs:9:130
+{
+  boxes: [
+    [ 'ECHO', 124, 365, 760, 552 ],
+    [ 'A FICTIONAL ONTOLOGY', 132, 261, 523.6997680664062, 280 ],
+    [ 'The geometry of', 132, 687, 635.1001586914062, 756 ],
+    [ 'a returning signal', 132, 768, 646.5501708984375, 837 ]
+  ],
+  renderer: 'ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)',
+  sampleFrame: 88,
+  shaderPhase: 0.5086203100061806,
+  shaderResolution: 1968
+}
+AssertionError [ERR_ASSERTION]: Unknown or software driver detected. Check browser GPU access.
+    at make (motion/render.cjs:98:7)
+    at async main (motion/render.cjs:193:18) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
