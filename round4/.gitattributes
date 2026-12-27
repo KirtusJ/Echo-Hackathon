@@ -7,3 +7,4 @@
 *.bin binary
 *.mp4 binary
 *.csv text eol=lf
+release/ECHO-IV.mp4 filter=lfs diff=lfs merge=lfs -text
