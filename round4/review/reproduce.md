@@ -68,3 +68,19 @@ ffmpeg -i build/ECHO-IV.mp4 -c:v copy -map 0:v:0 -f framehash -hash sha256 build
 ```
 
 All 816 video packets should span 1,000 ticks each on a 24,000-tick time base. The packet hashes describe compressed packets. The frame checks describe decoded pixels. Neither verifies a mathematical law. See the [release record](release.md) for scope and results.
+
+## Recheck timestamps and hold stability
+
+The [independent timing check](Packet.lean) reads packet timestamps, decoded timestamps at 24 Hz and adjacent-plane signal statistics. Run in `round4` with fresh scratch names for these three text outputs. The decoded frame digest format is used for its timing columns.
+
+```text
+ffmpeg -v error -i release/ECHO-IV.mp4 -map 0:v:0 -c copy -f framecrc joined-crc.txt
+ffmpeg -v error -xerror -threads 2 -i release/ECHO-IV.mp4 -vf "scale=1536:864:flags=area,signalstats,metadata=print:file=all-signal.txt" -fps_mode passthrough -f framemd5 all.md5
+lean -j1 --run review/Packet.lean full
+```
+
+The [opening strip](opening.png) takes matching 832 × 832 crops from frames 48, 68 and 88. It is a diagnostic of the final MP4. The key lies outside this crop.
+
+```text
+ffmpeg -i release/ECHO-IV.mp4 -vf "select='eq(n,48)+eq(n,68)+eq(n,88)',crop=832:832:3328:1744,scale=in_color_matrix=bt709,format=rgb24,tile=3x1:nb_frames=3:padding=12:color=0x20232a" -frames:v 1 build/opening.png
+```

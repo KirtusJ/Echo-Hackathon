@@ -24,6 +24,10 @@ The three marks in the key are the only on-screen text and symbols outside the s
 
 ## Does the source persist?
 
+![One gold point, six arrivals with an empty centre, then a blue return surrounded by eighteen positive sites](review/opening.png)
+
+*The same 832 × 832 region of the decoded film at frames 48, 68 and 88, from left to right. The camera is already moving. The centre coordinate stays fixed on screen.*
+
 The old [planar study](review/opening.md) painted a white registration point over the answer. In the new shot there is **no fixed marker and no repeated injection**. The launch coordinate remains part of the graph. Its six values all vanish on every odd hop. Even hops can bring waves back to it. The [first three decoded observations](review/quality.md) separate these cases.
 
 The graph itself is assumed. It has six neighbours per site along three independent axes. The support at every positive hop spans three dimensions in the exact model. This changes the former planar dynamics. A camera turn alone would leave the mathematics planar.

@@ -8,6 +8,8 @@ The release consists of a single [8K movie](../release/ECHO-IV.mp4). The [lossle
 | frame.png | `831a033956af5c0677fcf3fa42f6347cb26136c5116ca7d21b93dd139f3895f6` |
 | Regenerated cube/frames.bin | `0ade3309f901f9c54867504adc2e88f5ff6d9320e11047ee3fb641959d49646d` |
 
+The [release checksums](../release/SHA256SUMS) refer to the media after Git LFS checkout. Extracting RGB24 from the PNG reproduced all 99,532,800 bytes of the original terminal RGB plane. Its raw SHA-256 is `8aa66d5752698695cf2b3e658849557a374fbc4e2da82ac9bf9f653c9bfa9db4`.
+
 The MP4 is **483,394,374 bytes**. A fresh Git LFS fetch of the media commit `c3b7664934acc73dd060c2b09cab6cd402f8ff8b` into a second local object store returned the same SHA-256. The repository branch is `echo-iv/first-fifth`.
 
 ## Which time is which?
