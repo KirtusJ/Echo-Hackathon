@@ -5,3 +5,7 @@ import First.Channel
 import First.Geometry
 import First.Potential
 import First.Acoustic
+import First.Front
+import First.Cost
+import First.Local
+import First.Price

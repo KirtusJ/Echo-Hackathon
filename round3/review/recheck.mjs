@@ -44,7 +44,7 @@ function check(module) {
 }
 // The root must explicitly import every file. Include the foundational
 // modules first and the late challenge modules last for readable logs.
-const core=["Background","Pilot","Waves","Channel","Geometry","Potential","Acoustic"];
+const core=["Background","Pilot","Waves","Channel","Geometry","Potential","Acoustic","Front","Cost","Local","Price"];
 for (const m of core) check("First/"+m);
 const listed=()=>readdirSync("First").filter(f=>f.endsWith(".lean")).map(f=>"First/"+f.slice(0,-5)).sort();
 for (const m of listed())check(m);
