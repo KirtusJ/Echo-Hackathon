@@ -2,9 +2,16 @@
 // Only the right-hand model field is included, excluding titles and labels.
 import {spawn} from "node:child_process";
 import {once} from "node:events";
-import {statSync, writeFileSync} from "node:fs";
+import {createHash} from "node:crypto";
+import {checkTiming,guard} from "./timing.mjs";
+import {createReadStream,statSync, writeFileSync} from "node:fs";
 import assert from "node:assert/strict";
 const src=process.argv[2], dest=process.argv[3];
+const snapshot=statSync(src,{bigint:true});
+const timing=checkTiming(src,dest);
+const hash=createHash("sha256");
+for await(const buf of createReadStream(src)) hash.update(buf);
+const sha256=hash.digest('hex');
 const decoder=spawn(process.env.FFMPEG||"ffmpeg",[
  "-nostdin","-hide_banner","-v","error","-xerror","-threads","2","-i",src,
  "-map","0:v:0","-an","-filter_threads","1",
@@ -38,7 +45,9 @@ for await(const chunk of decoder.stdout) {
 const [exit]=await close;
 assert.equal(exit,0);assert.equal(frame,4290);assert.equal(buffer.length,0);
 const mean=x=>x.reduce((sum,v)=>sum+v,0)/x.length;
-const report={frames:frame,bytes:statSync(src).size,paired:scores.length,
+const after=statSync(src,{bigint:true});
+assert.ok(snapshot.size===after.size&&snapshot.mtimeNs===after.mtimeNs&&snapshot.ino===after.ino,"movie changed during check");
+const report={sha256,timing,frames:frame,bytes:statSync(src).size,paired:scores.length,
  method:"Decode all frames, compare reversal pairs between 108.5s and 129.5s inclusive, outward time = 146s minus inward time. Crop 2080x1744 at (1440,156). Area downsample to 260x218 grayscale. Mean absolute error in 8-bit units.",
  alignedMean:mean(scores),alignedMax:Math.max(...scores),offsetOneSecondMean:mean(shifted),
  unit:"8-bit luma",shiftRule:"move reference one second later, or earlier when at or beyond 37s",
@@ -46,4 +55,5 @@ const report={frames:frame,bytes:statSync(src).size,paired:scores.length,
 console.log(JSON.stringify(report));
 assert.equal(scores.length,631);
 assert.ok(report.alignedMean<report.offsetOneSecondMean);
+guard(src,dest);
 if(dest)writeFileSync(dest,JSON.stringify(report,null,2)+"\n");

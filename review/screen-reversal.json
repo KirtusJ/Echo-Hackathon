@@ -1,4 +1,12 @@
 {
+  "sha256": "2f2e4ee2b6ad51fb67db840791beb3d1f51274b68f63313d1013a2dbd12bd9ea",
+  "timing": {
+    "timeBase": "1/15360",
+    "packets": 4290,
+    "grid": "i/30 s",
+    "duration": "1/30 s",
+    "endSeconds": 143
+  },
   "frames": 4290,
   "bytes": 89997238,
   "paired": 631,

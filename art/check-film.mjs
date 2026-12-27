@@ -7,13 +7,16 @@ import {createHash} from 'node:crypto';
 import {createReadStream, statSync, writeFileSync} from 'node:fs';
 import {basename, resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {checkTiming} from './timing.mjs';
 
 const ffmpeg = process.env.FFMPEG || 'ffmpeg';
 const width = 3840, height = 2160;
 const limits = {
   minRayGap: 96, maxAngleErrorDegrees: 5,
   minStrokeGap: 48, maxLengthClassError: 0.25,
-  minReturnRingGap: 70, maxBlankRay: 24
+  minReturnRingGap: 70, minRingLevel: 60,
+  blankRadius: 130, maxBlankLevel: 24, activeRadius: 185,
+  shaftAllowance: 5, maxOffShaftLevel: 48, minShaftLevel: 120
 };
 
 // No scaling. PGM includes the actual raster dimensions and a single channel.
@@ -174,14 +177,44 @@ export function checkTrain(plane) {
 // After the panel transition there are four large return ports. A zero is
 // explicitly drawn as a small hollow ring. A missing drawing must fail too.
 function ringLevel(plane, cx, cy, radius) {
-  let sum = 0;
-  for (let i=0; i<180; i++) {
-    const angle = 2*Math.PI*i/180;
+  let sum = 0, low = 255;
+  // Less than one pixel in arc length between successive samples.
+  const samples = 1440;
+  for (let i=0; i<samples; i++) {
+    const angle = 2*Math.PI*i/samples;
     const x = Math.floor(cx + radius*Math.cos(angle));
     const y = Math.floor(cy - radius*Math.sin(angle));
-    sum += plane[y*width+x];
+    const level = plane[y*width+x];
+    sum += level;
+    low = Math.min(low, level);
   }
-  return sum/180;
+  return {mean:sum/samples, low};
+}
+
+// Issue 8. A hollow ring must be dark in every direction. Test every
+// pixel center in a disk stopping five pixels short of the small rim.
+// For occupied ports also reject extra shafts or a truncated source ray.
+function interior(plane, cx, cy) {
+  let diskPeak = 0, offShaftPeak = 0;
+  const spine = new Uint8Array(175); // one bin per pixel from 5 to 180
+  const r = limits.activeRadius;
+  for (let py=cy-r; py<cy+r; py++) {
+    const y = cy-py-0.5;
+    for (let px=cx-r; px<cx+r; px++) {
+      const x = px+0.5-cx, rr = x*x+y*y;
+      if (rr >= r*r) continue;
+      const v = plane[py*width+px];
+      if (rr < limits.blankRadius**2) diskPeak = Math.max(diskPeak, v);
+      const along = (3*x+4*y)/5, across = Math.abs(4*x-3*y)/5;
+      if (along < -limits.shaftAllowance || across > limits.shaftAllowance)
+        offShaftPeak = Math.max(offShaftPeak, v);
+      if (along >= 5 && along < 180 && across <= 1.5) {
+        const index = Math.floor(along)-5;
+        spine[index] = Math.max(spine[index], v);
+      }
+    }
+  }
+  return {diskPeak, offShaftPeak, minSpine:Math.min(...spine)};
 }
 
 export function checkReturns(plane) {
@@ -191,20 +224,63 @@ export function checkReturns(plane) {
       const cx = 2*(257 + 905*panel + 386*port), cy = 2*549;
       const inner = ringLevel(plane, cx, cy, 202*0.67);
       const outer = ringLevel(plane, cx, cy, 202);
+      const scan = interior(plane, cx, cy);
       const {observed, gap, angle, peak} = readNeedle(plane, cx, cy);
-      const active = outer-inner >= limits.minReturnRingGap && gap >= limits.minRayGap &&
+      const active = outer.mean-inner.mean >= limits.minReturnRingGap &&
+        outer.low >= limits.minRingLevel && gap >= limits.minRayGap &&
+        scan.offShaftPeak <= limits.maxOffShaftLevel && scan.minSpine >= limits.minShaftLevel &&
         angle <= limits.maxAngleErrorDegrees && observed === 0;
-      const blank = inner-outer >= limits.minReturnRingGap && peak <= limits.maxBlankRay;
+      const blank = inner.mean-outer.mean >= limits.minReturnRingGap &&
+        inner.low >= limits.minRingLevel && scan.diskPeak <= limits.maxBlankLevel;
       const expected = panel === port ? 'source direction' : 'blank';
       const measured = active ? 'source direction' : blank ? 'blank' : 'undetermined';
       ports.push({
         panel:panel ? 'fault' : 'clean', port:port ? 'root detail' : 'source',
-        expected, measured, innerRing:round(inner), outerRing:round(outer), peak:round(peak),
+        expected, measured, innerRing:round(inner.mean), outerRing:round(outer.mean),
+        minExpectedRingLevel:panel === port ? outer.low : inner.low, ...scan, peak:round(peak),
         rayGap:round(gap), angleErrorDegrees:active ? round(angle) : null
       });
     }
   }
   return {timeSeconds:106, tested:4, invalid:ports.filter(p => p.expected !== p.measured).length, ports};
+}
+
+// Challenge each port separately on a fresh copy. Record success only when
+// exactly the edited port fails. All coordinates are native pixel positions.
+export function returnMutations(plane) {
+  const work = Buffer.from(plane), rejected = {};
+  const cy = 1098;
+  const rect = (x,y,w,h,v) => {
+    for (let j=y; j<y+h; j++) work.fill(v, j*width+x, j*width+x+w);
+  };
+  for (const [name,index,cx,blank] of [
+    ['cleanSource',0,514,false], ['cleanDetail',1,1286,true],
+    ['faultSource',2,2324,true], ['faultDetail',3,3096,false]
+  ]) {
+    const tests = rejected[name] = {};
+    const probe = (key, edit) => {
+      work.set(plane);
+      edit();
+      const {invalid, ports} = checkReturns(work);
+      const p = ports[index];
+      tests[key] = invalid === 1 && p.expected !== p.measured ? 1 : 0;
+    };
+    if (blank) {
+      // Exactly the 120 by 4 horizontal shaft reported in issue 8.
+      probe('horizontal', () => rect(cx,cy-2,120,4,255));
+      probe('diagonal', () => {
+        for (let i=0; i<85; i++) rect(cx+i,cy-i-2,1,4,255);
+      });
+      probe('isolatedMark', () => rect(cx-60,cy+60,4,4,255));
+      probe('missingRing', () => rect(cx-143,cy-143,286,286,0));
+    } else {
+      // Leave the small central probe untouched in all these trials.
+      probe('secondShaft', () => rect(cx+25,cy-2,120,4,255));
+      probe('brokenShaft', () => rect(cx+30,cy-105,45,63,0));
+      probe('brokenRing', () => rect(cx+198,cy-15,9,30,0));
+    }
+  }
+  return rejected;
 }
 
 // Mutate copies of decoded pixels, without changing any prediction. These
@@ -241,27 +317,30 @@ export function mutations(train, needles) {
 async function run() {
   const [file, output, ...extra] = process.argv.slice(2);
   if (!file || extra.length) throw Error('Usage: node art/check-film.mjs movie.mp4 [report.json]');
-  if (output && (!output.toLowerCase().endsWith('.json') || resolve(file) === resolve(output)))
-    throw Error('Specify a separate JSON report path.');
+  checkTiming(file, output);
   const before = statSync(file), digest = createHash('sha256');
   for await (const chunk of createReadStream(file)) digest.update(chunk);
   const strokes = readFrame(file, 43), shafts = readFrame(file, 103);
   const train = checkTrain(strokes), needles = checkNeedles(shafts);
-  const returns = checkReturns(readFrame(file, 106));
+  const frame = readFrame(file, 106), returns = checkReturns(frame);
   const mutationRejections = mutations(strokes, shafts);
+  const returnRejections = returnMutations(frame);
   const after = statSync(file);
   if (before.mtimeMs !== after.mtimeMs || before.size !== after.size)
     throw Error('The input changed during the check.');
   const decoder = spawnSync(ffmpeg, ['-version'], {encoding:'utf8'}).stdout.split(/\r?\n/)[0];
-  const ok = returns.invalid === 0 && mutationRejections.reversedStroke === 1 && mutationRejections.reversedNeedle === 1 &&
+  const ok = returns.invalid === 0 &&
+    Object.values(returnRejections).every(port => Object.values(port).every(v => v === 1)) &&
+    mutationRejections.reversedStroke === 1 && mutationRejections.reversedNeedle === 1 &&
     mutationRejections.duplicateFaultShafts === 128 && [train,needles].every(r => !r.invalid &&
     Object.values(r.alternativeMismatches).every(count => count > 0));
   const report = {
     ok, movie:basename(file), bytes:before.size, sha256:digest.digest('hex'),
     decoder, width, height,
-    scope:'Three native-size decoded frames. Geometry from the storyboard. Expected phases use popcount and (3,4), with a half-turn on slots 128 through 255 of the fault panel. Return ports test blank glyphs and direction only.',
+    scope:'Three native-size decoded frames. Geometry from the storyboard. Expected phases use popcount and (3,4), with a half-turn on slots 128 through 255 of the fault panel. Return ports test glyphs, not numeric labels.',
     units:'Gaps in 8-bit gray levels. Angles compare the bright-pixel moment with the classified ray. Length error is the deviation of normalized tip brightness from zero or one.',
-    limits, train, needles, returns, mutationRejections
+    returnTest:'Blank ports require a continuous sampled rim and every pixel in the inner disk to be dark. Active ports require a continuous source shaft, a dark off-shaft region and the larger rim. Radii in pixels. A return rejection of 1 means exactly the mutated port failed.',
+    limits, train, needles, returns, mutationRejections, returnRejections
   };
   const json = JSON.stringify(report, null, 2) + '\n';
   if (output) writeFileSync(output, json);

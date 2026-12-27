@@ -6,15 +6,22 @@
   "decoder": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
   "width": 3840,
   "height": 2160,
-  "scope": "Three native-size decoded frames. Geometry from the storyboard. Expected phases use popcount and (3,4), with a half-turn on slots 128 through 255 of the fault panel. Return ports test blank glyphs and direction only.",
+  "scope": "Three native-size decoded frames. Geometry from the storyboard. Expected phases use popcount and (3,4), with a half-turn on slots 128 through 255 of the fault panel. Return ports test glyphs, not numeric labels.",
   "units": "Gaps in 8-bit gray levels. Angles compare the bright-pixel moment with the classified ray. Length error is the deviation of normalized tip brightness from zero or one.",
+  "returnTest": "Blank ports require a continuous sampled rim and every pixel in the inner disk to be dark. Active ports require a continuous source shaft, a dark off-shaft region and the larger rim. Radii in pixels. A return rejection of 1 means exactly the mutated port failed.",
   "limits": {
     "minRayGap": 96,
     "maxAngleErrorDegrees": 5,
     "minStrokeGap": 48,
     "maxLengthClassError": 0.25,
     "minReturnRingGap": 70,
-    "maxBlankRay": 24
+    "minRingLevel": 60,
+    "blankRadius": 130,
+    "maxBlankLevel": 24,
+    "activeRadius": 185,
+    "shaftAllowance": 5,
+    "maxOffShaftLevel": 48,
+    "minShaftLevel": 120
   },
   "train": {
     "timeSeconds": 43,
@@ -71,8 +78,12 @@
         "port": "source",
         "expected": "source direction",
         "measured": "source direction",
-        "innerRing": 3.017,
-        "outerRing": 174.361,
+        "innerRing": 2.507,
+        "outerRing": 174.074,
+        "minExpectedRingLevel": 165,
+        "diskPeak": 255,
+        "offShaftPeak": 11,
+        "minSpine": 250,
         "peak": 252.2,
         "rayGap": 250.933,
         "angleErrorDegrees": 0.026
@@ -82,8 +93,12 @@
         "port": "root detail",
         "expected": "blank",
         "measured": "blank",
-        "innerRing": 137.778,
+        "innerRing": 137.855,
         "outerRing": 0,
+        "minExpectedRingLevel": 132,
+        "diskPeak": 5,
+        "offShaftPeak": 144,
+        "minSpine": 0,
         "peak": 0,
         "rayGap": 0,
         "angleErrorDegrees": null
@@ -93,8 +108,12 @@
         "port": "source",
         "expected": "blank",
         "measured": "blank",
-        "innerRing": 138.061,
+        "innerRing": 137.92,
         "outerRing": 0,
+        "minExpectedRingLevel": 131,
+        "diskPeak": 6,
+        "offShaftPeak": 144,
+        "minSpine": 0,
         "peak": 0,
         "rayGap": 0,
         "angleErrorDegrees": null
@@ -104,8 +123,12 @@
         "port": "root detail",
         "expected": "source direction",
         "measured": "source direction",
-        "innerRing": 3.167,
-        "outerRing": 174.111,
+        "innerRing": 2.522,
+        "outerRing": 174.017,
+        "minExpectedRingLevel": 168,
+        "diskPeak": 255,
+        "offShaftPeak": 10,
+        "minSpine": 250,
         "peak": 251.533,
         "rayGap": 250.133,
         "angleErrorDegrees": 0.051
@@ -116,5 +139,29 @@
     "reversedStroke": 1,
     "reversedNeedle": 1,
     "duplicateFaultShafts": 128
+  },
+  "returnRejections": {
+    "cleanSource": {
+      "secondShaft": 1,
+      "brokenShaft": 1,
+      "brokenRing": 1
+    },
+    "cleanDetail": {
+      "horizontal": 1,
+      "diagonal": 1,
+      "isolatedMark": 1,
+      "missingRing": 1
+    },
+    "faultSource": {
+      "horizontal": 1,
+      "diagonal": 1,
+      "isolatedMark": 1,
+      "missingRing": 1
+    },
+    "faultDetail": {
+      "secondShaft": 1,
+      "brokenShaft": 1,
+      "brokenRing": 1
+    }
   }
 }

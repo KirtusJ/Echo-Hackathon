@@ -1,0 +1,309 @@
+{
+  "menus": {
+    "examples": [
+      {
+        "masks": [
+          1,
+          2,
+          4
+        ],
+        "signatures": 8,
+        "pairs": {
+          "1": 12,
+          "2": 12,
+          "3": 4
+        }
+      },
+      {
+        "masks": [
+          2,
+          1,
+          4
+        ],
+        "signatures": 8,
+        "pairs": {
+          "1": 12,
+          "2": 12,
+          "3": 4
+        }
+      },
+      {
+        "masks": [
+          3,
+          2,
+          4
+        ],
+        "signatures": 8,
+        "pairs": {
+          "1": 12,
+          "2": 12,
+          "3": 4
+        }
+      },
+      {
+        "masks": [
+          7
+        ],
+        "signatures": 2,
+        "pairs": {
+          "0": 12,
+          "1": 16
+        }
+      },
+      {
+        "masks": [
+          1,
+          2,
+          4,
+          3
+        ],
+        "signatures": 8,
+        "pairs": {
+          "1": 4,
+          "2": 12,
+          "3": 12
+        }
+      },
+      {
+        "masks": [
+          1,
+          2,
+          4,
+          7
+        ],
+        "signatures": 8,
+        "pairs": {
+          "2": 24,
+          "4": 4
+        }
+      },
+      {
+        "masks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "signatures": 8,
+        "pairs": {
+          "4": 28
+        }
+      },
+      {
+        "masks": [
+          2,
+          4,
+          5,
+          6
+        ],
+        "signatures": 8,
+        "pairs": {
+          "1": 4,
+          "2": 12,
+          "3": 12
+        }
+      },
+      {
+        "masks": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "signatures": 8,
+        "pairs": {
+          "2": 24,
+          "4": 4
+        }
+      }
+    ],
+    "fourMaskCountsByMinimumDistance": {
+      "1": 28,
+      "2": 7
+    }
+  },
+  "depthLargestAndExtraSigns": [
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      2,
+      2,
+      1
+    ],
+    [
+      3,
+      3,
+      2
+    ],
+    [
+      4,
+      6,
+      3
+    ],
+    [
+      5,
+      10,
+      4
+    ],
+    [
+      6,
+      20,
+      5
+    ],
+    [
+      7,
+      36,
+      6
+    ],
+    [
+      8,
+      72,
+      7
+    ],
+    [
+      9,
+      136,
+      8
+    ],
+    [
+      10,
+      272,
+      9
+    ],
+    [
+      11,
+      528,
+      10
+    ],
+    [
+      12,
+      1056,
+      11
+    ],
+    [
+      13,
+      2080,
+      12
+    ],
+    [
+      14,
+      4160,
+      13
+    ]
+  ],
+  "histories": {
+    "endpointMultiplicities": [
+      56,
+      64,
+      64,
+      72
+    ],
+    "snapshotsByBudget": [
+      1,
+      4,
+      16,
+      48,
+      81,
+      108,
+      144,
+      192,
+      256
+    ],
+    "degreeRange": [
+      1,
+      8
+    ],
+    "metricChecks": {
+      "bits": [
+        8,
+        1024
+      ],
+      "prefix": [
+        8,
+        576
+      ],
+      "weighted": [
+        255,
+        128
+      ],
+      "accumulator": [
+        255,
+        255
+      ]
+    }
+  },
+  "routing": {
+    "arcSymmetricDifference": 48,
+    "firstBitDetail": [
+      [
+        0,
+        0
+      ],
+      [
+        12,
+        16
+      ]
+    ],
+    "order": [
+      "clean",
+      7,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "invisibleTranspositions": [
+      8128,
+      4032,
+      1984,
+      960,
+      448,
+      192,
+      64,
+      0
+    ]
+  },
+  "gates": {
+    "activeTreeEdges": 255,
+    "translationClosureEdges": 1024,
+    "distance127to255": 15
+  },
+  "binary": {
+    "edges": 1024,
+    "maximum": 128,
+    "spanSum": 32640,
+    "squareSum": 2796160,
+    "launchDelayCount": 8,
+    "rank42": 42,
+    "rank43": 43,
+    "finalSlot": 255,
+    "blankDetails": 255
+  },
+  "hales": {
+    "edges": 1024,
+    "maximum": 78,
+    "spanSum": 51480,
+    "squareSum": 2997120,
+    "launchDelayCount": 78,
+    "rank42": 78,
+    "rank43": 156,
+    "finalSlot": 255,
+    "blankDetails": 255
+  },
+  "ascending": {
+    "peakPairs": 8,
+    "pairSlots": 1024
+  },
+  "descending": {
+    "peakPairs": 128,
+    "pairSlots": 21845
+  }
+}
