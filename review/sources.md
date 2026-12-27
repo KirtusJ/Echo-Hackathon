@@ -16,6 +16,16 @@ The following comparisons set tests for a fictional construction. This targeted 
 
 The detector question deserves particular care. Caves, Fuchs, Manne and Renes obtain [a Gleason-type theorem](https://arxiv.org/abs/quant-ph/0306179) for a richer measurement family that covers dimension two. Hall gives [a counterexample](https://arxiv.org/abs/1611.00613) to a claimed shortcut for projective qubit measurements. ECHO must disclose its own response assumptions instead of importing an unavailable conclusion.
 
+### New questions before design lock
+
+* Rytter and Andersen, [Characterization and Compilation of Optical Loop-Based Time-Bin Interferometers](https://arxiv.org/abs/2612.35526), 21 Dec 2026 preprint. Their specific divisible sequential architectures have implementability restrictions. A useful challenge for ECHO is to disprove the jump from state preparation to a universal one-pass device. Our wiring and proof differ from theirs.
+* Motes et al., [Scalable boson-sampling with time-bin encoding using a loop-based architecture](https://arxiv.org/abs/1403.4007), 2014. Concrete time-bin optics require switches and storage. ECHO's delay arithmetic cannot supply these as free resources.
+* D'Ariano, Perinotti and Tosini, [Information and disturbance in operational probabilistic theories](https://arxiv.org/abs/1907.07043v3), 2020 revision. Test the state of a retained register separately from restoration of a source. Their framework is more general than our finite isometric test.
+* Nakahira, [Two Operational Principles Single Out Quantum Theory](https://arxiv.org/abs/2605.23217v2), 2026 preprint. The reconstruction assumes a causal operational probabilistic framework. ECHO has no general instrument or stochastic postulate at its starting point. An overlap experiment supplies less.
+* Englert, [Fringe Visibility and Which-Way Information](https://doi.org/10.1103/PhysRevLett.77.2154), 1996. Keep the signed overlap of real records distinct from nonnegative fringe visibility or optimal distinguishability.
+* Horodecki, Horodecki and Horodecki, [Violating Bell inequality by mixed spin-½ states](https://doi.org/10.1016/0375-9601%2895%2900214-N), 1995. Optimizing settings for a mixed state is an established question. ECHO's result is a derivation within an explicit restricted analyser family. No priority claim.
+* Jordan and von Neumann, [On Inner Products in Linear, Metric Spaces](https://doi.org/10.2307/1968653), 1935. The parallelogram identity is the classical comparison for the two-input argument. The ECHO proof imposes a balance test along one input axis and supplies its own periodicity argument.
+
 ## Review basis
 
 User-directed ECHO review. [ACR public Core 1.0](https://github.com/KirtusJ/acr-protocol/blob/532032da7f9b6182f3da14076672cb0a590ec90f/method/MODULES/01_Core/SOURCE/Specification.md), 13 Nov 2026. The locally paired personal packet 1.0.18 has Core dated 12 Nov, Mathematics and Science 1.0. The [earlier instrument record](https://github.com/KirtusJ/Ontology-Hackathon/blob/0e6042fe7328d3e5073c464b90a510e9bd950464/GROUNDING.md) gives the exact digests. Apply the paired specialist checks and the common six gates. The Core editions differ on instruments and calibration. No cross-edition compliance claim.
