@@ -1,0 +1,4 @@
+SPO1 R c s v z
+eq c c * s s * + 1 -
+eq z 2 c c * s s * - * 4 v * c * s * + -
+goal ge 4 1 v v * + * z z * -

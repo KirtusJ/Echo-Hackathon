@@ -1,0 +1,5 @@
+SPE1
+SPO1 R v
+goal eq 16 v v * - 16 v v * - * 8 v * 8 v * * + 16 v v * + 16 v v * + * -
+at 0
+scale 1

@@ -1,0 +1,10 @@
+SPE1
+SPO1 R v
+gt v
+ge 1 v -
+goal gt 2 16 v v * - 16 v v * - * 8 v * 8 v * * - * 4 v * 16 v v * - * 8 v * * + 2 16 v v * + 16 v v * + * * -
+at 1
+scale 1
+term 224 0 0
+term 32 0 0 1
+term 32 0 0 0 1

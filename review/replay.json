@@ -1,0 +1,218 @@
+{
+  "streams": [
+    {
+      "n": 0,
+      "flip": 0,
+      "rows": 2,
+      "sha256": "d7de32b5ed4d55ac530f1e70058523a6144757b6ca80f8155f467dbb8e373b45"
+    },
+    {
+      "n": 1,
+      "flip": 0,
+      "rows": 7,
+      "sha256": "6c53c50894e505efb0f092de32ddd63fc1c2bba8ac0cb09c85aafdc70be73e18"
+    },
+    {
+      "n": 1,
+      "flip": 1,
+      "rows": 7,
+      "sha256": "234aed91cd0c2699020b020d314b4c2e9330303a7d4b8100eeb285c168b24e2d"
+    },
+    {
+      "n": 2,
+      "flip": 0,
+      "rows": 17,
+      "sha256": "0feb359d33fce85707cc0538c9ddb4597c6f42b0130f59cd548cf7f956c0420b"
+    },
+    {
+      "n": 2,
+      "flip": 1,
+      "rows": 17,
+      "sha256": "ad51a515b884b3b36e04d54201e9f538b6fffb55e382696e6638e4050371e3f9"
+    },
+    {
+      "n": 3,
+      "flip": 0,
+      "rows": 37,
+      "sha256": "3a20cf6c7259b2b7094721385cb593a8d8d745bc25f05e27c9a37db015538413"
+    },
+    {
+      "n": 3,
+      "flip": 1,
+      "rows": 37,
+      "sha256": "3f77181b05f3b39ec1aad261fb32208b8f0b95e3cb721ca6109c75cfc4c22304"
+    },
+    {
+      "n": 4,
+      "flip": 0,
+      "rows": 77,
+      "sha256": "8fc5a3560d12ccd77c53ce1b2fac03aff6946f1c0f89f74b75360515c852e000"
+    },
+    {
+      "n": 4,
+      "flip": 1,
+      "rows": 77,
+      "sha256": "fefcacad46d5301b89448fd34122b61b3c2ec5b1e6369b540339f37027f24e76"
+    },
+    {
+      "n": 5,
+      "flip": 0,
+      "rows": 157,
+      "sha256": "f1bb8867401211378a13899ea60c46fddcc634955b8c74953d150300a0186068"
+    },
+    {
+      "n": 5,
+      "flip": 1,
+      "rows": 157,
+      "sha256": "90084aea3ce91383bc6a53e220b3c754adb8639b7e09e6f86ce99e0fe4d33ec1"
+    },
+    {
+      "n": 6,
+      "flip": 0,
+      "rows": 317,
+      "sha256": "b7529b61a3b3b97eda3b771a71b2e88a51b1bb6a19f907fbf00874b4f1c05ca1"
+    },
+    {
+      "n": 6,
+      "flip": 1,
+      "rows": 317,
+      "sha256": "69805e8259eab0633842cf4e1339d594fb2abaebdc85086fc17a92b8b82254ab"
+    },
+    {
+      "n": 7,
+      "flip": 0,
+      "rows": 637,
+      "sha256": "58e6e23eb621d3aa8dd506ffd844bd219e6c0dd7dcd20354128c6860402a9b36"
+    },
+    {
+      "n": 7,
+      "flip": 1,
+      "rows": 637,
+      "sha256": "df7c0a534182ea11726b1e93a501cf113b7afc70f9b96b8733c5a8cf69bd96fb"
+    },
+    {
+      "n": 8,
+      "flip": 0,
+      "rows": 1277,
+      "sha256": "62a086f523a6f5cf2706c14c41fcbde3cf9417efe004e3fade3e799ce16603e2"
+    },
+    {
+      "n": 8,
+      "flip": 1,
+      "rows": 1277,
+      "sha256": "4a506a423f5829e12ee78abb881929a6bd800df5b43f4f0643c08670546ce48f"
+    },
+    {
+      "n": 9,
+      "flip": 0,
+      "rows": 2557,
+      "sha256": "7d7abb369ca925c33617d3fe3e5017344a4ffbbf4dc9fd28eef2072bc974ce72"
+    },
+    {
+      "n": 9,
+      "flip": 1,
+      "rows": 2557,
+      "sha256": "99d81a1b80c0fcc0e527790856c683dbcaa7f0814f69beeeb76610a70059108d"
+    },
+    {
+      "n": 10,
+      "flip": 0,
+      "rows": 5117,
+      "sha256": "56e7b0893568e6730d1f6a6c2052c01043839f27327e8b0be45047a38ba1647b"
+    },
+    {
+      "n": 10,
+      "flip": 1,
+      "rows": 5117,
+      "sha256": "221c19109cf13f7c1350335cd193c346b6052b961936c3ac219a67e3c6dedfe4"
+    },
+    {
+      "n": 11,
+      "flip": 0,
+      "rows": 10237,
+      "sha256": "65eac0e1e166551c7bf0ece50c0884e8735aef45443351ceb43eea571120b9c1"
+    },
+    {
+      "n": 11,
+      "flip": 1,
+      "rows": 10237,
+      "sha256": "a96817be7e1f8f82004155250556b385599af9717e5fb777ec817401b735d01e"
+    },
+    {
+      "n": 12,
+      "flip": 0,
+      "rows": 20477,
+      "sha256": "6c9df2989fb4201fc89535a683fb08c3df781a9f3e8120fbabb54336cdfa4361"
+    },
+    {
+      "n": 12,
+      "flip": 1,
+      "rows": 20477,
+      "sha256": "7b8ad69b6a77e6ee0d867b78312b8fc78d12e80db36bac0363801d3fe045a116"
+    }
+  ],
+  "headless": [
+    "END 0 0 3 4 0 0 0",
+    "END 1 0 6 8 0 0 0",
+    "END 1 1 0 0 6 8 0",
+    "END 2 0 12 16 0 0 0",
+    "END 2 1 0 0 12 16 0",
+    "END 3 0 24 32 0 0 0",
+    "END 3 1 0 0 24 32 0",
+    "END 4 0 48 64 0 0 0",
+    "END 4 1 0 0 48 64 0",
+    "END 5 0 96 128 0 0 0",
+    "END 5 1 0 0 96 128 0",
+    "END 6 0 192 256 0 0 0",
+    "END 6 1 0 0 192 256 0",
+    "END 7 0 384 512 0 0 0",
+    "END 7 1 0 0 384 512 0",
+    "END 8 0 768 1024 0 0 0",
+    "END 8 1 0 0 768 1024 0",
+    "END 9 0 1536 2048 0 0 0",
+    "END 9 1 0 0 1536 2048 0",
+    "END 10 0 3072 4096 0 0 0",
+    "END 10 1 0 0 3072 4096 0",
+    "END 11 0 6144 8192 0 0 0",
+    "END 11 1 0 0 6144 8192 0",
+    "END 12 0 12288 16384 0 0 0",
+    "END 12 1 0 0 12288 16384 0",
+    "END 13 0 24576 32768 0 0 0",
+    "END 13 1 0 0 24576 32768 0",
+    "END 14 0 49152 65536 0 0 0",
+    "END 14 1 0 0 49152 65536 0",
+    "END 15 0 98304 131072 0 0 0",
+    "END 15 1 0 0 98304 131072 0",
+    "END 16 0 196608 262144 0 0 0",
+    "END 16 1 0 0 196608 262144 0",
+    "END 17 0 393216 524288 0 0 0",
+    "END 17 1 0 0 393216 524288 0",
+    "END 18 0 786432 1048576 0 0 0",
+    "END 18 1 0 0 786432 1048576 0"
+  ],
+  "mutations": [
+    "reflect one sample",
+    "collapse all negative signs",
+    "swap two equal-power addresses",
+    "use the fault for the clean trajectory",
+    "discard the root detail"
+  ],
+  "graph": {
+    "6": {
+      "vertices": 64,
+      "arcs": 384,
+      "origins": 64,
+      "comparisons": 4096
+    },
+    "8": {
+      "vertices": 256,
+      "arcs": 2048,
+      "origins": 1,
+      "comparisons": 256
+    }
+  },
+  "canaryControls": {
+    "shortBuffer": "rejected",
+    "outOfRangeTarget": "ignored"
+  }
+}

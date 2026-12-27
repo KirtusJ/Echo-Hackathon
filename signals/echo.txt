@@ -1,0 +1,88 @@
+# ECHO. Three decimal inputs: depth, flip-right bit, emit-trace bit.
+# Store signed (I,Q) numerators, dividing both by sqrt(2) conceptually
+# for each coupler traversed. No division in the transition itself.
+# For n <= 18, |coordinate| <= 4*2^18 in both specified trials.
+# O outbound, A after intervention, R return, D difference, END receipt.
+
+fn main(depth, fault, trace) {
+    if kind(depth) != 2 or kind(fault) != 2 or kind(trace) != 2 { return "invalid\n" }
+    n = number(depth)
+    if decimal(n) != depth or n < 0 or n > 18 { return "invalid\n" }
+    if fault != "0" and fault != "1" { return "invalid\n" }
+    if trace != "0" and trace != "1" { return "invalid\n" }
+    cut = number(fault)
+    full = number(trace)
+    if cut and n == 0 { return "invalid\n" }
+    if full and n > 12 { return "invalid\n" }
+    size = 1 << n
+    x = list(size)
+    y = list(size)
+    x[0] = 3
+    y[0] = 4
+    if full { prefix("O",0,0) coord(3,4) }
+    width = 1
+    for k in 1 .. n + 1 {
+        # Fill children back to front. A blank at a balanced input
+        # duplicates the numerator. On the second child, apply J.
+        i = width
+        while i > 0 {
+            i -= 1
+            a = x[i]
+            b = y[i]
+            x[2*i] = a
+            y[2*i] = b
+            x[2*i+1] = 0-b
+            y[2*i+1] = a
+        }
+        width *= 2
+        if full {
+            for i in 0 .. width { prefix("O",k,i) coord(x[i],y[i]) }
+        }
+    }
+    if cut {
+        for i in size/2 .. size {
+            x[i] = 0-x[i]
+            y[i] = 0-y[i]
+        }
+    }
+    if full {
+        for i in 0 .. width { prefix("A",n,i) coord(x[i],y[i]) }
+    }
+    return backward(x,y,n,full+2*cut)
+}
+
+fn backward(x,y,n,options) {
+    width = len(x)
+    k = n
+    dx = 0
+    dy = 0
+    bad = 0
+    while k > 0 {
+        k -= 1
+        width /= 2
+        for i in 0 .. width {
+            # Unwind (a,b) and (e,f) as (a,b) plus or minus (f,-e).
+            dx = x[2*i]-y[2*i+1]
+            dy = y[2*i]+x[2*i+1]
+            x[i] = x[2*i]+y[2*i+1]
+            y[i] = y[2*i]-x[2*i+1]
+            if k > 0 and (dx != 0 or dy != 0) { bad += 1 }
+            if options & 1 {
+                prefix("R",k,i) coord(x[i],y[i])
+                prefix("D",k,i) coord(dx,dy)
+            }
+        }
+    }
+    put("END ",decimal(n)," ",decimal(options >> 1)," ",decimal(x[0])," ",decimal(y[0]),
+        " ",decimal(dx)," ",decimal(dy)," ",decimal(bad),"\n")
+    return 0
+}
+
+fn prefix(tag,k,i) {
+    put(tag," ",decimal(k)," ",decimal(i)," ")
+    return 0
+}
+fn coord(a,b) {
+    put(decimal(a)," ",decimal(b),"\n")
+    return 0
+}

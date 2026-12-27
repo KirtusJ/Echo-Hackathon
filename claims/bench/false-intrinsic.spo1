@@ -1,0 +1,7 @@
+SPO1 R c s w
+gt c c * s s * +
+ge c
+ge s
+ge w
+ge 2 w -
+goal ge 2 c c * s s * + * 2 c c * s s * - * - w c * s * -

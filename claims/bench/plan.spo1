@@ -1,0 +1,6 @@
+SPO1 R l m r s
+eq l l * 1 -
+eq m m * 1 -
+eq r r * 1 -
+eq s s * 1 -
+goal eq l r s + * m r s - * + l r s + * m r s - * + * 4 -

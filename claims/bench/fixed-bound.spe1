@@ -1,0 +1,7 @@
+SPE1
+SPO1 R v
+ge 50 14 48 v * + -
+goal ge 3 4 v * -
+at 0
+scale 12
+term 1 0

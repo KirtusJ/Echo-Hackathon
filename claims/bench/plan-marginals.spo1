@@ -1,0 +1,5 @@
+SPO1 R p q r v a b c d
+eq p 32 24 v * - -
+eq q 18 24 v * - -
+eq r 48 v * -
+goal eq a 2 p * r + * b 2 q * r + * + c p q + 2 r * + * + d p q + * + 64 a * 36 b * + 50 48 v * + c * + 50 48 v * - d * + -

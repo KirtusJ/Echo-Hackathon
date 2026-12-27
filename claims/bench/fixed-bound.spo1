@@ -1,0 +1,3 @@
+SPO1 R v
+ge 50 14 48 v * + -
+goal ge 3 4 v * -

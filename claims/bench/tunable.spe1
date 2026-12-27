@@ -1,0 +1,5 @@
+SPE1
+SPO1 R c s v
+goal eq 4 c c * s s * - * v c s + c s + * c s - c s - * - c s - c s - * - c s + c s + * + * + 2 2 c c * s s * - * 4 v * c * s * + * -
+at 0 0 0
+scale 1
