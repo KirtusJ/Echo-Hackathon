@@ -1,6 +1,6 @@
 *.lean text eol=lf
 *.rows text eol=lf
-*.emps text eol=lf
+*.emps binary
 *.hn text eol=lf
 *.spo1 text eol=lf
 *.spe1 text eol=lf

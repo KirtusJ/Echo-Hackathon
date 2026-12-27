@@ -1,0 +1,2 @@
+checked 9208950 ports, 2239128 exact nonzero, 2085888 above 1e-12, 0 tiny sign failures
+peak error × 1e16 3.330669 for port, 11.102230 for charge

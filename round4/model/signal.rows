@@ -1,0 +1,96 @@
+# ECHO IV | One source, six ports, a real reflection, then transport.
+# The archive is one contiguous f64 array, indexed [t][y][x][d].
+# Input n is its capacity in f64 values. No work can silently truncate.
+const R = 72
+const SIDEM1 = 2 * R
+const SIDE = SIDEM1 + 1
+const D = 6
+const ROW = D * SIDE
+const SLICE = ROW * SIDE
+const LAST = SLICE * R
+const TOTAL = LAST + SLICE
+const FIRST = ROW + D
+const CENTRE = FIRST * R
+const TAIL = FIRST + D
+const STOP = LAST - TAIL
+const TURN = 2 * D
+const PAD = 2 * ROW
+# Destination addresses relative to each source site. The d-th
+# value moves by +x, +y, -x+y, -x, -y, +x-y in that order.
+const EAST = SLICE + D
+const NORTH = SLICE + ROW
+const NORTHWEST = NORTH - D
+const WEST = SLICE - D
+const SOUTH = SLICE - ROW
+const SOUTHEAST = SOUTH + D
+const O0 = EAST + 0
+const O1 = NORTH + 1
+const O2 = NORTHWEST + 2
+const O3 = WEST + 3
+const O4 = SOUTH + 4
+const O5 = SOUTHEAST + 5
+
+fn evolve(a: write f64[n], n) -> u64
+    if n != TOTAL -> bad
+    i = 0
+    zero: f64 = 0.0
+  link clear
+    if i >= n -> launch
+    a[i] = zero
+    i += 1
+    -> clear
+  link launch
+    i = CENTRE
+    end = CENTRE + D
+    one: f64 = 1.0
+  link place
+    if i >= end -> depart
+    if i >= n -> bad
+    a[i] = one
+    i += 1
+    -> place
+  link depart
+    i = FIRST
+    x = 1
+    y = 1
+  link more
+    if i >= LAST -> done
+    if i > STOP -> bad
+    p: f64 = a[i]
+    q: f64 = a[i + 1]
+    r: f64 = a[i + 2]
+    s: f64 = a[i + 3]
+    t: f64 = a[i + 4]
+    u: f64 = a[i + 5]
+    z: f64 = p + q
+    z = z + r
+    z = z + s
+    z = z + t
+    z = z + u
+    z = z / 3.0
+    s = z - s
+    t = z - t
+    u = z - u
+    p = z - p
+    q = z - q
+    r = z - r
+    a[i + O0] = s
+    a[i + O1] = t
+    a[i + O2] = u
+    a[i + O3] = p
+    a[i + O4] = q
+    a[i + O5] = r
+    i += D
+    x += 1
+    if x < SIDEM1 -> more
+    x = 1
+    i += TURN
+    y += 1
+    if y < SIDEM1 -> more
+    y = 1
+    i += PAD
+    -> more
+  link done
+    return n
+  link bad
+    return 0

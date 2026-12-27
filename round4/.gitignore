@@ -14,3 +14,5 @@ model/frames.bin
 *.rgba
 .lake/
 *.partial.mp4
+!*.hn
+!*.hb

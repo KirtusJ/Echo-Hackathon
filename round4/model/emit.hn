@@ -1,0 +1,8 @@
+# Humboldt handles byte allocation, length agreement and transport only.
+fn main() {
+    b = bytes(73671600)
+    count = host(5,"evolve",b)
+    if count*8 != len(b) { return 2 }
+    put(b)
+    return 0
+}
