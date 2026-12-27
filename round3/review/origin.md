@@ -27,7 +27,7 @@ Existence is compatible with severe conditioning. For context, [Batenkov, Demane
 
 ### Price for the specified line
 
-Write the three target coefficients on the positive x-axis as $a,b,c$ in fractional units. A rerun of the original seed yields the following entries expressed in **ppm**.
+Write the three target coefficients on the positive x-axis as $a,b,c$ in fractional units. A double-precision rerun of the original seed yields the following entries expressed in **ppm**. The separate [fractional transcriptions](../proof/readings.json) start from the rounded single-precision input. One conjugate pair elsewhere in the band disagrees by 1.4210855 × 10⁻¹⁴ ppm or less. Symmetrization uses half the sum with the conjugate of the opposite mode. The four coefficients used in these tests are unchanged.
 
 | Mode | Real | Imaginary |
 |---|---:|---:|
@@ -54,3 +54,26 @@ $$
 Consider any normalized unit cell and a seed $f$ supported in a coordinate box with half-width at most 0.001 periods per axis. Its fractional volume is at most $8\times10^{-9}$. Multiplication by a Fourier phase leaves the pointwise magnitude unchanged. The integral is therefore bounded by the volume fraction times any uniform upper bound on $|f|$. Matching just 0.35 ppm forces such an upper bound to be at least 43.75 **in fractional units**. The observed coefficient magnitude at $(−1,0,1)$ is about 0.356435 ppm. The theorem support_cost takes the volume and magnitude as hypotheses, and assumes the Fourier integral is over that support. There is no sign or line restriction on this bounded-function argument.
 
 The numerical hypotheses are supported by separate sampled and analytic seed calculations in [trajectory.json](trajectory.json). The code compares two floating-point descriptions. It supplies no interval certificate for the measured coefficients. In particular the proof of an interpolation vector is not a computation of its entries, and neither rival is a regular small-amplitude origin mechanism.
+
+### Where the amplitude bound breaks
+
+The bound 43.75 requires a **continuous Fourier integral with normalized volume** and a fitted modulus of at least 0.35 ppm. The theorem in [Readings.lean](../First/Readings.lean) requests exact equality with the off-axis reading. The allowance of 0.01 ppm in the three *axial* coefficients cannot be transferred to that requirement unchanged. Our review challenged both assumptions.
+
+* A complex seed on a set of volume 8 × 10⁻⁹ can cancel the phase of the Fourier multiplier and align with the target. Constant modulus 43.4 on the set yields 0.3472 ppm. Its error is about 0.00924 ppm. This would defeat the same lower bound under that relaxed criterion in the permitted complex class.
+* A 128³ point sampler with normalized forward DFT gives each point weight 1/128³. A single node of height 0.7340032 produces modulus 0.35 ppm at every mode. A continuous bump of half-width 0.001 periods centred on a node can have precisely those samples. Its integral obeys the continuous bound. Its samples need not. A real value of 0.7474992330200189 at XYZ (17,0,0) gives an error below 0.00252 ppm at the indicated complex target with the negative-exponent transform.
+
+Each control fits just one magnitude or coefficient. It does not fit the retained spectrum. A grid-site coefficient, a signed measure, a bounded function and a one-site bank with internal frequencies are four different hypotheses.
+
+## A bound that survives translation
+
+The measurement in [Site.lean](../First/Site.lean) uses magnitudes alone, with tolerance 0.01 ppm each. The target first three axial magnitudes are at most 0.246, at least 0.211 and at most 0.023 ppm respectively, as checked by squaring the exact transcriptions. A single Dirac mass with any complex weight at any position has the same magnitude in every frequency. Just the second and third intervals are disjoint. A point with many internal channels and supplied mode-dependent couplings evades this argument.
+
+Translate the coordinates to a candidate centre. Translation multiplies the three moments by phases, leaving those inequalities intact. Even with unrelated phases, the triangle inequality gives
+
+$$
+|A-2B+C| \ge 2|B|-|A|-|C|\ge (2\cdot0.201-0.256-0.033)\,10^{-6}=0.113\,10^{-6}.
+$$
+
+The finite-difference chord estimate therefore requires total absolute weight **above 2,200,000** for *every* finite complex atomic cluster with x offsets of absolute value at most 356635 × 10⁻¹³ periods. It has no y or z restriction. The estimate survives a choice of centre. A wider support, unconstrained weights or a different source law can escape it. The stronger 10⁷ estimate above uses the actual phases of the specified line.
+
+The magnitudes, the obstruction for a single weight, the invariance of the magnitude-fit predicate under a unit multiplier and the cost for given offsets are formal. Reading translated Fourier data as those moments uses the supplied Fourier convention. The extra test was designed after exposure to the fixture.
