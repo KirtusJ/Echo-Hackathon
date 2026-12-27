@@ -1,0 +1,13 @@
+# Can a selected signal identify dimension?
+
+**NOT_IDENTIFIED_IN_SCOPE** for the data below. This G3–G4 contribution to [opening challenge 3](opening.md) accompanies my proof in [Geometry.lean](../First/Geometry.lean) under the relayed commission. The separate QA reviewer can inspect both.
+
+**Given.** On a cubic torus in box periods, take any finite list of integer wavevectors, real amplitudes and phases. The sound radius $c$ at $u=1$ corresponds to ELL in [physics.py](../src/physics.py). The observer gets all selected frequencies $2\pi c\|k\|$, the entire [pilot transition](../First/Pilot.lean) and the signed sum of [Waves.delta](../First/Waves.lean) times $\cos(\phi+2\pi k\cdot x)$ at every probe and every $u$. Ambient labels and completeness are unknown.
+
+**Test.** Prefixing zero to every wavevector preserves all these data for any extra probe coordinate. A decoder would need two answers on identical input (`no_dimension_decoder`).
+
+**Can all four directions matter?** Yes, if probe distances are uncalibrated. Split the first wavevector component between two axes by assigning it wholly to either one per mode. Sampling at $(x,x,y,z)$ preserves every phase and frequency (`routed_data`). Route $(1,0,0),(0,1,0),(0,0,1),(1,1,0)$ to $(1,0,0,0),(0,0,1,0),(0,0,0,1),(0,1,1,0)$. For positive amplitudes, zero phases and $0<2\pi cu\leq1$, the signed field varies along every nonzero direction through the origin (`four_direction_witness`). The kernel bound makes every weight positive. Staying at the peak along a line requires all four wavevectors perpendicular to it, impossible here.
+
+**How to distinguish.** The diagonal stretches one direction by $\sqrt2$. On an ordinary coordinate slice, matching each unreduced linear phase and radius forces padding (`coordinate_rigidity`). A complete cubic shell of squared radius one counts exactly $2d$ signed wavevectors (`complete_shell_size`). Even without multiplicities, squared radius seven occurs in four dimensions via $(2,1,1,1)$ and is impossible in three (`seventh_shell`). ECHO's mask covers the first shell of its chosen grid. Ambient completeness requires independent support.
+
+**Boundary and replay.** The radial transfer is stipulated. These exact witnesses establish no higher-dimensional cosmology or numerical fidelity. The four-mode example uses its own inputs. Run `lake build First.Geometry` with the [pinned mathlib](../lakefile.toml). Local Lean 4.19.0 accepted the file with cached dependencies. All 12 printed axiom closures use only propext, Classical.choice and Quot.sound. Earlier drafts failed at vector simplification, an integer sum and algebraic cancellation. The repairs preserved the observation rule.
